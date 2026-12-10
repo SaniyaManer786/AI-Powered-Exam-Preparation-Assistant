@@ -1,0 +1,275 @@
+sould help. organiz,
+threats with more a.
+been available before
+
+© information before it happens which
+ations prevent cyberattacks or insider
+Gvanced analytics tools than have ever
+
+* Some key points for model parameters are as follows.
+
+> They are used by
+predictions.
+
+> They are learned by the model from the data itseyy
+
+> These are usually not set manually.
+
+fue HYPERPARAMETERS
+
+]
+
+represented by its. parameters.
+
+Process involves selecting the best
+
+hyperparameters that are used by learning
+to provide the best result
+
+Process.”
+
+model.
+
+* Some examples of Hyperparameters
+
+Leaming
+>= The k in kNN or K-Nearest Neighbour algorithm,
+> Leaming rate for training a neural network.
+> Train-test split ratio.
+> Batch Size.
+= Number of Epochs.
+> Branches in Decision Tree,
+
+Number of clusters in Clustering Algorithm
+
+16.1 Difference between Model Parameter and
+Model Hyperparameter
+
+Model Parameters
+
+* Model parameters are configuration variables that are
+
+internal to the model, and a model learns them on its
+own.
+
+* For example, W Weights or Coefficients of independent
+variables in the linear regression model or Weights or
+Coefficients of independent variables in SVM, weight,
+
+and biases of a neural network, cluster centroid in
+clustering.
+
+In Machine Learning / Deep Learning, a model is
+In contrast, a training
+7 optimal
+algorithms
+
+So, what are these hyperparameters? The answer is,
+“Hyperparameters are defined as the parameters Ea
+2re explicitly defined by the user to control the learning
+
+* Here, the prefix “hyper” suggests that the panes
+are top-level parameters that are used in controlling
+the learning process. The value of the hyperparameter
+is selected and set by the machine learning engineer
+before the leaming algorithm begins training the
+
+* Hence, these are external to the model, and their
+values cannot be changed during the training process.
+
+in Machine
+
+machine learning Algorithm.
+
+Model Hyperparameters
+Hyperparameters are those parameters that are explic
+defined by the user to control the learning process, so
+key points for model parameters are as follows:
+
+tly
+me
+
+* These are usually defined manually by the maching
+learning engineer.
+
+* One know the exact best value fo,
+
+hypenparameters for the given problem. The best vaiy,
+
+can be determined either by the rule of thumb or by
+
+cannot
+
+trial and error.
+
+* Some examples of Hyperparameters are the learnin,
+rate for training a neural network, K in the KNW
+algorithm,
+
+1.6.2 Categories of Hyperparameters
+bs be divided
+
+Broadly hyperparameters can two
+
+categories, which are given below:
+
+into
+
+1. Hyperparameter for Optimization
+
+2. Hyperparameter for Specific Models
+1. Hyperparameter for Optimization
+* The process of selecting the best hyperparameters to
+use is known as hyperparameter tuning, and the tuning
+Process is also known as hyperparameter Optimization,
+Optimization parameters are used for Optimizing the
+
+model.
+Hyperparameter
+
+tuning. pn
+©; ——> | Best hyperparameters)
+
+Model training
+
+——> | Model parameters
+
+Fig. 1.19
+
+FOUNDATIONS OF DEEP LEA)
+NING
+
+the model for Making
+
+> These are the part of the model and key to ,
+
+DEEP LEARNING
+
+some of the popu:
+below:
+(i) Learning Rate
+
++ The learning rate is the hyperparameter in optimization
+algorithms that controls how much the model needs rp
+change in response to the estimated error for each
+time when the model's weights are updated,
+
++ Its one of the crucial parameters while building a
+neural network and also it determines the frequency of
+cross-checking with model parameters Selecting the
+optimized learning rate is a challenging task because if
+the learning rate is very less, then it may slow down the
+training process. On the other hand,
+is too large,
+properly.
+
+if the learning rate
+then it may not optimize the model
+
+Note: Learning rate is a crucial hyperparameter for
+optimizing the model, so if there i
+tuning only a single hyper,
+tune the learning rate.
+
+Batch Size
+
+is @ requirement of
+Parameter, it is suggested to
+
+(ii)
+
+1.6.3 Learning Rate
+
+layers and output layers
+
+® 3-layered neural network gives a batt
+
+ter performance
+than @ 2-layered network For a convolutional neural
+
+network, a greater number of layers make a better
+model.
+
+* To enhance the speed of the le °
+
+arning process, the
+
+training set is divided into different subsets, which are
+
+known as a batch
+(iii) Number of Epochs
+
+* An epoch can be defined as the
+training the machine learnin
+an iterative learning process
+
+complete cycle for
+ig model. Epoch represents
+
+The number of pochs varies from. Model to model and
+various models are created with m
+
+error is taken into account.
+
+¢ The number of epochs is increa:
+
+sed until there is a
+teduction
+
+in a validation error. If there is no
+Improvement in reduction error for the consecutive
+
+epochs, then it indicates to stop increasing the number
+of epochs,
+2. Hyperparameter for Specific Models
+
+Hyperparameters that are involved in the structure of the
+model are known as hyperparameter
+
+S for specific models.
+These are given below:
+
+A Number of Hidden Units
+
+* Hidden units are part of neural networks, which refer to
+
+the components comprising the layers of Processors
+
+between input and Output units in a neural network,
+
+The rate of learning or speed at which the model learns
+is controlled by the hyperparameter. |
+amount of allocated error with
+weights are updated each time
+as at the end of each batch of trai
+
+which the model's
+ey are updated, such
+ining instances.
+
+The model will learn to best estimate the function
+given available resources the number of layers and
+Nodes per layer in a particular number of training
+epochs -passes through the training data if the
+learning rate is Perfectly calibrated.
+
+A desirable learning rate is low enough for the network
+to converge on something useful while yet being high
+enough to train in a reasonable length of time.
+
+Smaller learning rates Necessitate more training epochs
+because of the fewer changes. On the other hand,
+larger learning rates result in faster changes.
+
+Moreover, larger learning rates frequently result in a
+suboptimal final set of weights.
+
+An analytical method cannot be used to calculate the
+weights of a neural network Instead, the weights must
+be discovered using stochastic gradient descent, an
+empirical optimization approach
+
+* In simpler terms, the stochastic Gradient descent
+
+algorithm is used to train deep learning rate neural
+Networks,

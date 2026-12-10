@@ -1,0 +1,127 @@
+DEEP NEURAL NETWORKs (on,
+
+DEEP LEARNING p LEARNING
+i off
+rooms per dwelling (X) - to predict the dependent | » Here is a el a SEH sh ee +s opi the code for the update weight onc, (219) DEEP NEURAL NETWORKS (ONNs)
+vanable - Median Value (¥) of houses in $1000’ s, learning rate of mgaithiery i MS. Let Here HOM With May isi -
+ee jour observations and any Possible expign ™ | gt she E | tis identified by its delta parameter
+now Yi tion, ge update welshts MAE GR Bre . naisciae
+in the comments section. ig pate): UNE i a
++ Let us taka bit more about the MSE loss functig, ERE Gs 1, JEU -10F. tytn cs
+itive quadratic function (of the form ax? 4 , "tis me sy — toy
+a positive quadratic fun oie xt Ove Pet OY -1ON-F iP otherwice
+where a > 0). Remember how it looks graphically, be
+OF N= len) Linear
+a for iin range(N): _.. Fig-230 y
+Calculate partial derivatiy, def update_weights_Huber(m, 6, X,Y, deita,
+# es learning_rate):
+# x — (M+ b))/ |mx +b) m_deriv=0
+te = XU yee i
+m_deriv xt] OUI - (mextiy. 5) /ebseypy b_deriv=0
+Average number of rooms = (m*XTi] + b)) N= len(x)
+
+for i in range(N):
+# derivative of quadratic for small values and of
+
+linear for large values
+
+if abs(Y{i] - m*X{i] - b) < delta:
+
+m_deriv += -X{i} * (YfiI - (m=X{i) « 6)
+
+b_deriv += - (Y[i] - (m*xtiJ + 6))
+
+else:
+
+m_deriv += delta X{i} * ((m*X{i} + b) - ¥pip /
+abs((m*X[i] + b) - Y[i})
+
+b_deriv += delta * ((m*X{i] + b) - YE) / abs((m*X{i}
+*b)-Yfi)
+
+Fig. 2.27
+# y - (m+ b))/ [mx +b}
+
+b_deriv += -(VLi}-(m*X{i] + WabsCytit-(me x;
+
+* We will use Gradient Descent as an optimization
+Strategy to find the regression line. I will not go into
+the intricate details about Gradient Descent, but here is
+2 reminder of the Weight Update Rule
+
+1+ b))
+
+Fig. 2.28
+# We subtract because the
+
+direction of steepest ascent
+m-= (m_deriv / float(N)) * learning rate
+= (Redeniv / float(N))* learning pate
+
+* A quadratic function only has a global minimum, s derivatives point in
+
+there are no local minima, we will never get stucy :
+one. Hence, it is always guaranteed that Gracin
+Descent will converge (if it converges at all) ., the
+global minimum.
+
+Repeat until convergence { 6, < 6,
+
+* Here, @ is the weight to be updated, alpha is the
+leaming rate and J is the cost function. The cost
+function is parameterized by theta, Our aim is to find
+the value of theta which yields minimum overall cost The MSE loss function penalizes the model fon Fe | Santi 6
+
+large errors by squaring them. Squaring a hag
+
+quantity makes it even larger, right? But there are
+caveat. This property makes the MSE cost functio,
+
+robust to outliers. Therefore, it should Not be u.
+
+# We subtract because the derivatives point in
+direction of steepest ascent
+
+m= (m_deriv / float(N))* learning_rate
+B= (b_deriv / float(N))™ learning rate
+
+* I have defined the steps that we will follow for each
+Joss function below.
+
+We get the below plot after running the ae
+500 iterations with different learning rates
+N less
+
+Seq jf
+
+1. Write the expression for our predictor function, {(X)
+
+-
+and identify the parameters that we need to find. 22.57
+
+; 2 Identify the loss to use for each training example uy cata Fs prone:to,many, outliers poe
+7 3. Find the expression for the Cost Function - the | 2° Absolute Error Loss eel: | aioe
+j average loss on all examples * Absolute Error for each training example is the dist x $1504 | = Aare coat We obtain the below plot for S00 iterations of weight
+ance 2 : & ~~ Alpha = 0.001 update at a learn f erent i
+j 4. Find the gradient of the Cost Function with respect between the predicted and the actual Values B25) ~=_Aipha = 0.04 the delta parameter es
+| fo each unknown parameter. Itrespective of the sign. Absolute Error is also known as 10.0 4
+8 Decide on the leaning rate and run the weight the L1 loss, 751 Se |
+. , ene =
+Update rile for a fxed number of iterations L= |y-fo)| a i Se es
+1 Squared Error 1, i 0 20¢ 3
+| Oss * As I mentioned before, the Cost is the Mean of these u noe oon sod oa
+: 5 2
+sausred Frror loss for each training example, also Absolute Errors (MAE) ! fereton 3200
+NOWN as 12 Loss js the s i §
+5, ‘Quare of the difference ° Ti : “3
+between the actual and the predicted value he MAE cost is more robust to outliers as compared fi9:2.29 48
+ee to MSE. However, handling the absolute or Modulus 3. Huber Loss ie
+. Operator in mathematica
+° The corresponding cost functions the eons He | equations is Not easy, | am The Huber loss combines the best Properties of MSE and 50:
+Square sure a lot of you must agree wi i i 5 0 5 : x
+quared Errors (Msp), : y gree with this! We can Consider MAE, It is quadratic for smaller errors and is linear ° 3 co 9 me or
+this asa disadvantage of MAE. Nteration
+
+otherwise and similarly for its gradient,
+
+Fig, 2.31

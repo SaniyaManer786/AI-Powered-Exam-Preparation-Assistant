@@ -1,0 +1,211 @@
+j 1
+
+tradi
+
+Kohonen in 1982 and was popularly known as the
+Kohonen map,
+
+° SOM is an unsupervised neural
+clusters of the
+dimensionality of
+
+FOUNDATIONS OF Deep u
+
+GRU cell Self-organizing map,
+
+Update gate
+
+Fig. 1.13
+* The GRU is simpler than the LSTM, can be trained more
+quickly and can be more efficient in its execution
+However, the LSTM can be more expressive and with
+‘more data can lead to better results
+
+Fig. 1.14
+
+Example Applications: © The first significant variation is that wei
+
+ghts serve a.
+characteristic of the node. After f
+
+> Natural language text compression the
+
+Inputs ar_
+
+dom i e
+
+> Handwriting recognition normalized a random input is first chosen Random
+weights close to zero are initialized to eact
+
+> Speech recognition 9 ch feature of
+
+the input record. These weights Now represent the
+> Gesture recognition input node. :
+
+> Image captioning
+
+Several combinations of these random Weights
+
+15.2 Architecture in Unsupervised Deep represent variations of the input node. the
+
+e euclidean
+Learningiaa _ | __istanée between each of these output nodes with «
+
+* Unsupervised leaming refers to the problem space input node is calculated. The node with the leas,
+wherein there is no target label within the data that is distance is declared as the MOst accurate
+
+used for training. representation of the input and is marked as the Best
+
+Matching Unit or BMU.
+* This section discusses three unsupervised deep latching Unit
+
+learning architectures * With these BMUs as center points, other units
+similarly calculated and assigned to the Cluster that j
+
+the distance from. Radius of points
+
+are
+@, Self-organized maps tis
+around BMy
+weights are updated based on proximity. Radius iE
+
+shrunk.
+
+(ii) Autoencoders
+(ii) Restricted boltzmann machines.
+
+We also discuss how deep belief networks and deep | +
+Stacking networks are built based on the underlying
+unsupervised architecture.
+
+Next, in an SOM, no activation function is applied, ang
+because there are no target labels to compare against
+there is no concept of calculating error and back
+
+Self-Organized Maps Propogation,
+
+Self-Organized Map (SOM) was invented by Dr. Teuvo Example Applications:
+
+> Dimensionality reduction
+
+> Clustering high-dimensional Inputs to 2-dimens-
+
+network that creates ional output
+
+input data set by reducing the
+the input. SOMs vary from the
+litional artificial neural network in quite a few ways.
+
+> Radiant grade result
+
+> Cluster visualization
+
+FARNINg
+
+2, Autoencoders
+
+nn autoencod®
+of auto’
+iant
+i) Hidden
+
+i he
+Though the history of wt "
+invented is hazy, the first known ved eS
+was found to be by LeCun in 1987. ae
+ANN is composed of three layers: ()) Inp'
+(ii) Output layers
+
+: idden layer
+First, the input layer is encoded into the hidd
+
+a mber
+using an appropriate encoding function. The NU! i
+cof nodes in the hidden layer is much less than
+number of nodes in the input layer
+
+This hidden layer contains the compressed
+representation of the original input. The output layer $
+aims to reconstruct the input layer by using a decoder
+function.
+
+Autoencoders
+
+Input layer
+
+Hidden layer
+
+Output layer
+Fig. 1.15
+
+During the training phase the difference between the
+input and the output layer is calculated using an error
+function and the weights are adjusted to minimize the
+error.
+
+Unlike traditional unsupervised learning techniques
+where there is no data to compare the outputs against
+autoencoders learn continuosly using backward
+Propagation. For this reason autoencoders
+
+classified as self supervised algorithms.
+
+are
+
+Example Applications:
+> Dimensionality reduction
+
+> Data interpolation
+
+tzmann
+
+RBMs calculate the
+i a
+
+training set using
+
+training phase: x
+training begins. €9¢
+
+stribution of the
+fp. When the
+random. _
+ctive hidden and visible
+ed in the forward pes
+ble bias helps in
+
+During the
+probabilty di
+stochastic approse :
+neuron gets activated 2
+
+the model contains respe!
+
+Also, re
+
+bias. While the hidden bia ot a
+to build the activation the
+
+it.
+reconstructing the inpu Hidden layer
+
+Input layer
+
+Fig. 1.16
+
+* Because in an RBM the reconstructed input is always
+different from the original input they are also known as
+generative models.
+
+* Also, because of the built-in randomness, the same
+Predictions result in different outputs. In fact, this is the
+Most significant difference from an autoencoder, which
+is a deterministic model.
+
+Example Applications:
+
+> Dimensionality reduction
+
+> Data compression / decompression
+
+> collaborative filtering

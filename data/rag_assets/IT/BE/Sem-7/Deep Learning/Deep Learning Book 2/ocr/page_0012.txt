@@ -1,0 +1,211 @@
+DEEP LEARNING (1.18)
+
+ent’ Is an optimization | Techniques of Regularization
+nique that use heat pa the training dataset | there are mainly two types of regularization technique,
+estimate the error gradient for the current state of which are given below:
+oh) ena eerie (ii) Lasso Regression
+ght aa Ridge Regression (i). La 91
+| (Ridge Regression
+7 | sl Riek is one of the types of fing
+—— | * Ridge regression is i
+: mount of bj
+: Sey eo accra regression in which a small amount of ‘bias
+sree lel Ct introduced so that we can get better long-te,,
+f adding extra information tc
+
+predictions.
+
+Ridge regression is a regularization technique, which ,
+
+he complexity of the model. It js
+used to reduce the complexity o
+
+ Berrorm sw ee alled as L2 regularization.
+y Merete ras s technique, the cost function is altered by adgj,
+Beds eel ity term to it. The amount of bias added to 4,
+model is called the penalty ter :
+th the help of a model is called Ridge Regression penalty. We <,
+= kes aiculate it by multiplying with the lambda to y
+| quared weight of each individual feature
+i Als tech jue an b ec uch a way that it will ¢ ‘9
+fo maintain all variables or features in the model | » The equation for the cost function in ridge regress
+by reducing th ables. Hence, it | wi be
+r ins accuracy alization of the ts
+imi BX [40D B
+sital dice ane meentnide-oF In the above equation, the pena
+see Ca ie " | coefficients of the model, and hence ridge regressio,
+( ; reduces the amplitudes of the coefficients th.
+: glow, Doss Resiserization World. decreases the complexity of the model.
+~ * Regularization works by adding a penalty or comp! SN Dll oy WAe econ cee from theabors eauavon TF the vali ;
+
+A tend to zero, the equation becomes the cost
+
+funct
+
+f the linear regression model. Hence, for the minir
+
+se of 2,
+
+the model will resemble the lines
+
+* In th
+
+predicted x;, x
+
+above equation, y represents the value to be regression model.
+
+¥, are the features for y.
+
+* A general linear or polynomial regression will fail
+
+Bo B: B there
+
+the fe
+
+nitude attached to
+Here represents the bias of Variables, so to solve such problems, Ridge regressi
+By and b ;
+
+are the weights or mai
+
+is high collinearity between the independent
+
+tures, respecti
+
+the model, and b represents the intercept
+
+can be used
+* Linear regression models try to optimize the f
+
+ei!
+
+ps to solve the problems if we have mor
+fo minimize the cost function, The equation for the |
+
+cost function for the linear model is given below: | Parameters than samples
+
+M M \2 (ii) Lasso Regression
+
+ZU Y)i= = B*% | | * asso regression is another regularization technique
+j= pea }
+
+reduce the complexity of the model, It stands for
+
+Absolute and Selection Operator.
+
+* Now, we will add 4 loss function
+Parameter to make the
+
+accurate
+
+and optimize
+model that can predict the
+value of y. The loss function for the linear
+fegression is called as RSS or Residual Sum of S
+
+cae! peee tere j geares |__Instead of a square of weights
+
+It is similar to the ridge regression except that
+
+penalty term contains only the absolute w
+
+we
+
+FOUNDATIONS OF DEEP LEARNING
+
+peep LEARNING as) sounparions ov
+«Since it takes absolute values, hence; it’can shrink the Repeat Until Convergence,
+slope to 0, whereas ridge regression can only shrink it ri
+near to 0.
+«It is also called as L1 regularization. the equation for w-(aeul-a- 05 Ly
+the cost function of lasso regression will be: Z
+M M weyew,
+XE (v-y¥) = 2 7 )
+fa “a where, 1 = Coefficient of Momentum
+« Some of the features in this technique are completely Wye Batali
+nagiectes Tonite evaluation * If we set the initial value for v to 0 and chose our
+Hence, the Lasso regression can help us to reduce the coefficient as 0.9, the subsequent update equations
+coverfitting in the model as well as the feature selection would look like. =
+Key Difference between Ridge Regression and Lasso vi = -G;
+Regression V2 = -09*G,-G = 5
+« Ridge regression is mostly used to reduce the v 09* (09* G,-G)-~G,=—9
+overfitting in the model, and it includes all the features | « We see that the previous gradients are also ir n
+
+1.6.5 Momentum
+
+present in the model. It reduces the complexity of the |
+
+model by shrinking the coefficients |
+
+subsequent updates, but th
+
+recent previou dients is
+
+Lasso regression helps to reduce the overfitting in the |
+
+|
+model as well as feature selection.
+
+‘ones. (For the mathema
+
+exponential av
+
+erage
+
+w does this help
+
+that most
+
+A very popular technique tha
+
+used along with S
+
+‘um. Instead of us’
+
+is called Momer
+
+ig only the grad
+
+ent
+
+of the current step to guide t arch, momentum
+
+also accumulates gradient the past steps to
+determine the direction to g |
+The equations of gradient are revised as |
+follows: |
+Repeat Until Convergence, |
+{
+m
+
+yen*y-a*y > L | ~
+
+HRY +O
+}
+
+| Fig. 1.20
+
+The first equations has two Parts. The first term is the ‘
+
+For an update, this adds to the componer
+gradient that is retained from pr while zeroing out the component in
+helps us move more Quickly towards the minima. For
+this reason, momentum is also referred
+
+technique which dampens oscillations
+
+evious iterations. This
+retained gradient is multiplied by a
+"Coefficient of Momentum” which is
+
+Ng We,
+
+Wi direction, This
+value called
+
+the percentage of |
+
+to as a
+the gradient retained every iteration |
+
+in our search,

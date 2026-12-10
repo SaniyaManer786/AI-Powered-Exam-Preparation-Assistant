@@ -1,0 +1,193 @@
+| DEEP LEARNING on et
+H eine ae iy f entropy for a probability distri, >
+
+Uber loss is more robust to outliers than MSE. Itis used in | * A greater value of et ncertainty in the distyyt®
+Robust Regression, M-estimation and Additive Modelling Indicates ya resi be
+
+tig
+ay
+‘ lue indicates a more
+
+A variant of Hub Likewise, a smaller val Cena,
+
+er Loss is also used in classification
+
+2.7.3 L Pearls distribution.
+27:3 _Loss Functions for Classification «Pl alles ype em enee) aesiaras
+
+lor,
+
+* The mame is pretty self-explanatory. Binary function you want to sid value: We Use bj, 5
+
+Classificat . ification mod
+
+Classification refers to assigning an object into one of cross-entropy loss for classi eS why
+two classes.
+
+This classification is based on a rule output a probability p.
+
+Probability that the element belongs to class 1 (on
+
+positive class) = p
+
+Then, the probability that the element belongs to cj...
+
+0 (or negative class) = 1- p
+
+* Then, the cross-entropy loss for output label y (@
+take values 0 and 1) and predicted probability »
+
+defined as,
+
+epplied to the input feature vector. For example,
+Classifying an email as spam or not spam based on, say
+its subject line, is binary classification
+
+* {will illustrate these binary classification loss functions
+
+On the Breast Cancer dataset
+
+* We want to classify a tumor as ‘Malignant’ or ‘Benign
+based on features like average radius, area, perimeter,
+etc For simplification, we will use only two input
+features (x, and X;) namely ‘worst area’ and ‘mean
+
+L = ~y*log (p)- (1 —-y) * (1 - p)
+
+f-log(i-p), ify=o0
+symmetry for classification. The target value Y can be 0 |
+
+(Malignant) or 1 (Benign), ify =
+
+L- log (p).
+
+Here is a scatter plot for our data
+
+* This is also called Log-Loss. To calculate the proba;
+P, we can use the sigmoid function. Here, 2
+function of our input features,
+
+S@) = i762
+
+* The range of the sigmoid function is [0, 1] which ma
+it suitable for calculating probability.
+
+3000-4000
+Worst area
+
+Fig. 2.32
+1. Binary Cross Entropy Loss
+
+let us start by Understanding the term entropy’,
+Generally, we use entropy to indicate disorder or
+uncertainty. It is measured for a random variable X with
+probability distribution p(x):
+
+Fig. 2,33
+
+* Try to find the gradient yourself and then look at the
+
+code for the update weight function below.
+= fplx) log pix) dx, ifxis continuous
+
+i def Update_weights_BCE(m1, m2, b, X1, X2, y,
+| Ss learning_rate);
+A -Z pix) log p(x), if xis discrete ml_deriy = 0
+° The negative sign is used to make the overall quantity m2_deriv = 0
+ta! Positive. b_deriy= 0 |
+
+LEARNING
+
+git
+
+Ze sten(Xt) =
+gor tinrange(N): ’
+ge1/ 7 Ge mathexpCmisxiniys M2X2Ei}- by)
+
+calculate partial derivatives
+nt aeriv += X10)" (8 yfiy)
+ma_deri¥ X2li}* (s - yfijy
+p deriv += -(5- YL)
+
+We subtract because the derivati
+ction of steepest ascent
+ire
+
+mni=(mideriv / float(N))* learning pate
+mnd = (m2_deriv/ fleat(N))* learning ate
+p= (b_deriv / float(N)) * learning rate
+
+Ves point in
+di
+
+return m1, m2,b
+
+got the below plot on using the weight Update rule for
+
+1000 iterations with different values of alpha
+
+“| H — Alpha=0.00007
+354 t Alpha = 0.0001
+Jt = Alpha = 0.001
+3.04 | |
+\
+{4
+
+N
+
+Cost-binary cross entropy
+FY
+5
+
+but also the right predictions that are not confident
+
+Hinge loss for an input-output pair (x, y) is given as,
+
+Hinge Loss not only penalizes the wrong predictions
+
+N= len(xt)
+for i in range(N)-
+# Calculate partial derivatives
+if YLiJ"(mI*X1fi] + m2"X2{i] + 6) <= 1
+mi_deriv += -Xifi}* Yfi}
+m2_deriv += -X2{i}* Y{i]
+b_deriv += -Y{i}
+# else derivatives are zero
+
+# We subtract because the derivatives point in
+direction of steepest ascent
+
+m1 -= (ml_deriv / float(N)) * learning_rate.
+m2 -= (m2_deriv / float(N)) * learning_rate
+b= (b deriv / float(N)) * learning_rate
+
+return mi, m2, b
+
+° After running the update function for 2000 iterations
+
+with three different values of alpha, we obtain this
+
+plot:
+18 NE r
+4.0 “Se 104
+05 7 0.94 |
+0 200 400 6008004000 8 \
+Iteration goa) \ ee \
+Fig. 2.34 aoe ‘ She \
+£06 N
+2, Hinge Loss 805 < Alpha = 0,01
+4 04 ~ /-- Alpha = 0.1
+« Hinge loss is primarily used with Support Vector ss,
+Machine (SVM) Classifiers with class labels -land 1. So es —
+make sure you change the label of the ‘Malignant’ class © 250 500 750 1000 1250 1500 1750 2000
+‘ Mteration
+in the dataset from 0 to -1.
+Fig. 2.35
+
+* Hinge Loss simplifies the mathematics for SVM while
+maximizing the loss (as compared to Log-Loss), It is
+used when we want to make real-time decisions with
+
+L = max 0, 1-y * f(x)
+
+Not a laser-sharp focus on accuracy.

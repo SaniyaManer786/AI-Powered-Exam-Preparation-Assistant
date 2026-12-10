@@ -1,0 +1,236 @@
+DEEP LEARNING
+
+every input gets multiplied by
+
+@= Wd
+* We need to find what w is first We
+
+using the normal equations. Normal e
+analytical way to solve for the parameters
+
+what w and b are too,
+Design Matrix
+
+Remernber the tein Design’ Matrix
+
+of space
+Rix?
+
+x
+for each example, for some we can rela)
+
+requirement by using sets of matrices
+We denote the design matrix of feature observations as
+¥ orx
+
+2nd the labels or outputs in supervised learning as: y
+
+Where. the y, element is the label for i" example.
+
+4 00 0
+10 1
+o1/~} 4
+ii 0
+
+Koy
+Linear Regression
+* The goal of the final product is to be able to take in
+input vector x.
+eeafo
+
+outputs scalar y,
+
+and
+
+YER
+* Let ¥ be the value that our model predicts y should
+take on:
+
+a 75
+Y=w x
+
+Where, We R?
+Is a vector of Parameters. Parameters are values that
+contro! the behavior of the system, In this case, w, is
+
+® weight and adjusted
+by a bias teem this means that our Parameters are
+
+will do that by
+uations are an
+
+It is our input
+Space. A sample of 4 examples with statement A and B
+Mould have 2 features and wobld have a design matrix
+
+For some algorithms we need vectors of the ies
+a
+
+the coefficient that we multiply by feature *
+
+summing up the contributions from all the features
+Also called, weights. If the absolute value
+
+dividual weight is high, it has a high net effect
+
+a eas being close to 0 has little to no effect
+
+wher
+
+f the value is positive, then it has an adding effecg 6
+
+: prediction, If the value is negative, then it
+
+our
+
+subtracting effect on our prediction,
+
+has 4
+
+Next we develop our definition of Performancg
+jeasure P. Suppose We have a design’ matrix. of
+saniplee that we use to test with and we also have the
+
+e
+actual labels or outputs, y.
+
+So we have,
+
+x and y
+The Mean Squared Error
++ Let us’ solidify what we mean by MSE. One way
+
+of
+measuring the performance of the model js to
+compute the mean squared error of the model on the
+
+test set, We define the computed results of the traineg
+model:
+
+» (test)
+
+y
+Then the mean squared error is:
+
+4 (test) + (test
+
+1 2
+MSE = 5 (¥ ye
+* This is the function that we decided to use for our task
+Intuition suggests that when the computed Fesults
+= the labels/outputs, we have 0 MSE
+
+= (tes) >
+
+Sy Ib
+
+1 tex
+
+MSE = Ily
+
+So the error increases whenever the Euclidean distance
+between the results and labels increases. Think of it like
+drawing a line of best fit through a bunch of data
+Points. And we do this analytically by Minimizing the
+distance between the line and every data point,
+
+Optimization Procedure
+
+Before we go back to our task.
+
+Let us just review what
+this part is all about.
+
+In general, we want to improve the weights, w, in @ Way
+that reduces MSE with more training data. One intuitive
+approach is to minimize the MSE or the distance
+between the line and the points.
+To minimize MSE, we solve for where its Gradient is 0,
+
+Yw MSEvain = 0
+
+FOUNDATIONS OF Deep LEARNING
+
+befory
+
+OF the
+
+|
+
+peer LEARNING
+
+Ly geese eniy 5
+Vw mily -y Ib = 0
+if 2 tt <5 ray
+= Vw Xn wee =
+m Yl ¥ Ie = 0
+Let, alpha be the term inside the bracket.
+alpha = a= KOM gy orm
+then,
+Yw Ilells = 0 “reins i rece ns we | ©
+use some linear algebra, oF
+Vw a a = 0 ° +
+nee: l=,
+ieee ie ec yon ma
+> Wainy 5 prin and for,
++y ~y =0 se
+gradients W.rt w so\drop the last term, exactly the same process and we get
+2x W ~2w y Fx
+1]
+solve for w and finally for, | J |
+= g Want (ra) Strat ty (rain) a
+w = (x xe wy rit
+The system of equations for vector w, is known as the o=| 4) "5
+normal equations. Normally linear Tegression is of the weaee
+form: o= at
+AON Has 1}
+Y=Wx4b be
+where, b is the y-intercept and also called the bias. This b= 3
+term is not the statistical bias, just a Machine learning * This is very inconsistent, it does not work Primarity
+term.
+
+Back to our Model
+
+We chose a model,
+
+(AWB) = 3 wth
+Example:
+
+Let us plug some Numbers in, first the fals
+
+[]
+
+e-false case.
+
+into: f(x; w,b)= x ab
+al be
+
+“ Oey
+
+iii =[o] en
+
+because you can not map
+with a line,
+
+* But notice that the first 3 Mputs seem to work with
+b = 0 and w = 1. 1). However the last one Needs extra
+adjustments
+
+2 discrete matrix map Space
+
+Statement B
+
+1 0
+‘[o]s]
+Statement A
+‘ae olafo|
+
+Let us, start at the end and work Backwards?
+
+Our complete Network can be represented by.
+
+a f
+CW.B)=W max(o, W x4 2) +b
+
+this equation’s Got a lot of parts. We know w, b and x so
+far. But what are W and c.

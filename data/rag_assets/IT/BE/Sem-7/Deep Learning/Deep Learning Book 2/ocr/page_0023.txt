@@ -1,0 +1,200 @@
+DEEP LEARNING
+
+else
+return 0
+# design Perceptron Model
+def perceptronModel(x, w, b):
+v= np.dot(w, x)+b
+Y= unitStep(v)
+returny
+# AND Logic Function
+#wl=1,w2=1,b=415
+def AND_logicFunction(x)
+W=nparray((1, 1})
+b=-15
+return perceptronModel(x, w, b)
+
+# testing the Perceptron Model
+testl = np.array({0, 1])
+test2 = np.array([1, 1])
+test3 = np.orray([0, 0})
+test4 = np.array((1, 0})
+
+print(“AND(G, 8) = 0" format(0, 1
+AND_logicFunction(test1)))
+
+print(“AND(Q, Q) = 0" format(1, 1
+AND_logicFunction(test2)))
+
+print(“AND(G, 0) = 6.format(0, 0,
+AND_logicFunction(test3)))
+
+Print("AND(O, 0) = 0".format(1, 0,
+AND_logicFunction(test4)))
+
+Output:
+
+AND(O, 1) = 0
+AND(1, 1) = 1
+AND(O, 0) = 0
+AND(L, 0) = 0
+a
+Here, the model predicted output y for each of the test
+
+imputs are exactly matched with the AND logic gate
+conventional output y according to the truth table for
+2-bit binary input
+
+Hence, it is verified that the Perceptron algorithm for AND
+
+logic gate is correctly implemented.
+
+| 22.4 or i ena
+int —A+B
+| 8
+Fig. 2.9: OR Gate
+| Table 2.3
+|
+|
+| Hs ay
+Fig. 2.9, the OR gate is 0 only if both inputs are
+| Row1
+[Pese reMealea s Cainitsbeco waive astond 6 aA
+Passing the fi w of the OR logic table (x: = 0, x
+0+0-1 1
+| From the Perceptron rule, if Wx + b < 0, then y
+
+nerefore, this row is correct
+
+and x2 = 1), we get,
+
+1
+
+From the Perceptron rule, if Wx + b <= 0, then y
+
+Therefore, this row is incorrect.
+
+int values that will make inputs x, = 0 and x
+2, we have
+
+So we \
+give y’a value of 1. If we change
+
+Perceptron rule, this is correct for
+
+| Row3
+| Passing (x; = 1 and x, = 0)
+we get
+1+0-1=0
+| From the Perceptron rule, if Wx + b <= 0, then y
+Therefore, this row is incorrect. |
+Since it is similar to that of row 2, we can just cha
+W; to 2,
+we have,
+2+0-1=1}
+From the Perceptron tule, this is correct for both the row |
+2 and 3.
+
+Row 4 |
+
+NING
+est EA ay
+
+(my = Land x) =a)
+
+asd
+we 9%
+
+2+2-1=3
+gain from the PRFCEPITON Te, this ic stit vag
+A
+
+we can conclide that the: model ta
+
+f0N algorithm j
+
+therefore achieve an
+
+ate, using the Per
+
+2x, + 2x2 - 1
+
+OO
+aS
+om
+
+Fig. 2.10
+
+ring, the Par
+
+the field of Machine Le;
+> pervised Learning Algor
+su :
+eptron Model implements the follonigy ¢
+
+where, @(v) ‘
+
+a
+
+Fig. 231
+
+For the implementation, considered weight parameters are
+
+1, w2 = Land the bias parameter is b
+
+Python Implementation
+# importing Python library
+
+import numpy as np
+
+# define Unit Step Function
+def unitStep(v):
+| ifvo= 0:
+return 1
+else:
+
+| return 0
+
+# design Perceptron Model
+def perceptronModel(x, w, b):
+
+For a particular W and bias np.dot(w, x) +b
+parameter x : (x, x2), the model pr utput Y for the | yEUnnSTente)
+responding input v
+return y
+OR logical function truth ait binary
+
+the
+
+variables, i.e. input
+
+corresponding output
+
+Table 2.4
+
+Now for the corresponding a
+
+input Vector x: (x, x2), the associated ptron fun
+
+can be defined as,
+
+Y = Ox + wx +b
+
+# OR Logic Function
+#wl=1,w2=1,.b=-05
+
+def OR_logicFunction(x);
+
+W = np.array([1, 1})
+
+b=-05
+
+return perceptronModel(x, w b)
+
+# testing the Perceptron Model
+testi = np.array({0, 1})
+test2 = np.array({1, 11)
+test3 = np.array([0, 0})
+test4 = np.array({1, 01)
+
+ction

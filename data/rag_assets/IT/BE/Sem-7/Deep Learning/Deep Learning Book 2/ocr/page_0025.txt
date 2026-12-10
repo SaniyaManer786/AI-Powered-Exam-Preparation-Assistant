@@ -1,0 +1,236 @@
+DEEP LEARNING 39)
+
+Wa Wi
+
+So, what we will do we use our non-linear mog
+[probability probability Ux] Wa Wa | = [score]
+
+Point being in the positive region. The point
+Tepresented by 2 and 2. Along with bias, we will ePresen,
+the input as,
+
+Wa Wap
+And as we know to obtain the probability of the point
+being ih the positive region of this model, we take the
+sigmoid and thus producing our final output in a feed-
+forward process
+
+220
+
+The first linear model in the hidden layer recall ang the
+equation defined it
+
+Pea (score) = [probability) ~4x,—x2 + 12
+
+Let takes the neural network which we had previously with
+the following linear models and the hidden layer which
+combined to form the non-linear model in the output layer.
+
+Which means in the first layer to Obtain the ing,
+combination the inputs are multiplied by -4,-1 and the y,.
+value is multiplied by twelve.
+
+4 wp
+
+-1 Wr
+12
+
+[22x
+W32
+
+The weight of the inputs are multiplied by -1/5, 1, and tj,
+bias is multiplied by three to obtain the linear combinatio,
+of that same point in our second model.
+
+4 -1/5
+[222rA x | ateeet
+12 3
+
+[ 2(-4) + 2(-1) + 1(12) ]
+L 2¢4) + 2¢-1) +102) |
+
+[2 0.6}
+
+DEEP NEURAL NETWORKs Onn,
+
+ls,
+produce an output that describes the probability « ,'9
+
+as
+
+Now, to obtain the probability of the point is in the posit
+
+tive
+region relative to both models we apply sigmoid to both,
+points as,
+
+y rez 1
+|
+
+a Ai = [0.88 0.64)
+
+| 1
+Jl +a 1+ 1+
+lve e e
+
+The second layer contains the weights which dictated the
+
+combination of the linear models in the first layer to obtain
+
+the non-linear model in the second layer. The weights are
+15, 1, and a bias value of 0.5, :
+
+Now, we have to multiply our probabilities from the first
+layer with the second set of weights as,
+
+15
+1
+0.5.
+
+[0.88 0.64 1) x = [0.88(1.5) + (0.64)(1) + 1(0.5))
+Fig. 2.17
+
+= 2.46
+
+2, Hidden Layer : This layer lies after the input layer and
+
+NING
+p LEA
+of
+
+(2.44)
+
+DEEP NEURAL NETWORKS (DMs)
+
+we will take the siamo of our fina) scare,
+low .
+
+oT 0.92
+
+1+ge
+complete math behind the feed fo,
+8
+
+inputs from the input traverse th,
+the 7 | network. In this example, the
+if
+
+Tward process where
+© entire depth of the
+re Is only one hidden | «
+n layer or twenty, the
+wa me for all hidden layers
+
+ga MULTILAYER FEED-FORWaRD
+NETWORKS
+
+4 Introduction of Multila
+Neural Networks
+
+tional processes are the sa
+
+on er Feed-Forward
+
+Multilayer Feed-Forward Neural Network(MFENN) is
+interconnected Artificial Neural Network with muti
+layers that has neurons with weights associated
+them and they compute the result using activ:
+
+functions.
+
+an
+ple
+with
+
+ation
+
++ Itisfone of the types of Neural Networks in which the
+flow of the network is from input to Output Units and it
+does have any loops, no feedback and no signal moves
+in backward directions that is from out
+
+Put to hidden
+and input layer.
+
++The ANN is a self-learning network that learns from
+sample data sets and signals it is based on the function
+of the biological nervous system, The type of activation
+
+function depends on the desired Output.
+
+e It is a part of machine learning and Al, which are the
+fastest growing fields and lots of fesearch is going on
+to make it more effective
+
+2.4.2. Architecture of Multilayer Feed-Forward
+Neural Network
+
+This Neural Network or Artificial Neural Network has
+multiple hidden layers that make jit a multilayer neural
+Network and it is feed-forward because it is a network that
+follows a top-down approach to train the network. In this
+network there are the following layers:
+
+1, Input Layer : It is starting layer of the network that has
+a weight associated with the signals.
+
+contains multiple neurons _ that perform all
+
+3. Output Layer ; It is a layer that contains output units
+
+or neurons and receives processed data from the
+
+hidden layer, if there are further hidden layers
+
+connected to it then it passes the weighted unit to the
+
+connected hidden layer for further processing to get
+the desired result.
+
+The input and hidden layers use sigmoid and linear
+activation functions whereas the output layer uses a
+Heaviside step activation function at nodes because it
+
+is a two-step activation function that helps in ue
+Predicting results as per requir
+
+Input Hidden Output
+
+layer layer
+x
+
+Fig. 2.18
+
+All units also known’ as neurons have weights and
+
+calculation at the hidden layer is the summation of the
+
+dot product of all weights and their signals and finally
+
+the sigmoid function of the calculated sum. Multiple
+hidden and output layer increases the accuracy of the
+output.
+
+Application of Multilayer Feed-Forward Neural Network
+° Medical field
+
+* Speech regeneration
+
+* Data processing and compression,
+
+* Image Processing
+Disadvantages
+
+* This ANN is a basic form of Neural Network that has no
+
+cycles and computes only in the forward direction.
+
+It has some limitations like sometimes information
+about the neighborhood is lost and in that case, it
+becomes difficult to Process further all steps are
+needed to be performed again and it does not support
+back propagation so the Network cannot learn or
+
+computations and pass the result to the output unit.
+
+correct the fault of the previous stage.

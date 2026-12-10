@@ -1,0 +1,196 @@
+FOUNDATIONS OF DEEP LEARNING
+
+pet LEARNING
+One subi
+
+signals
+
+le thing to note is that the layer L, error
+
+7,.6_Implementing Gradient Descent
+47: — 9 Gradient Descent
+are compi —
+
+impart numpy aS np
+i
+
+fed before layer Ly parameters apg
+Updated.
+
+te layer param gradie def grodient_descent(start, gradient, learn_pate,
+AS explained before, to compute layer param gradient, iter, tol=0.01);
+| by the input signal for. th ax!
+we multiply error signal by th ents ands eet a reps = [stort] # history tracking
+ayer. I will call G, gradients a Se bias ¢
+Matrix obtained from ¢} aH Fo kK A is (K x N), an
+
+1 inpur |
+
+x= start
+NXP). |
+
+for — in range(max_itery
+diff = learn_rate*gradient(x)
+if np.abs(dif F)to}
+break
+x=x- diff
+steps.append(x) # history tracing
+return steps, x
+
+gnal I
+
+sums over N, the effa,.
+
+adients over a batch
+
+1.7.5 Gradient-Based Learning
+
+* Gradient descent algori
+
+atedly calculates tp
+
+t point using gradi Current location, then var ; ;
+N i scales it by a learning rate and subtracts achieved vay 5 As ine ibe
+from the current position makes a enero
+It subtracts the vale we want to d paler enlepcronia,
+function to increase it would dding to maxi Rgnorhecn
+would be adding.
+
+As a result, the gradient
+the optimum. This
+
+This procedure may be written as,
+
+is kn as th
+P = P,-nV fip,) problem
+in,
+re I's @ crucial parameter 1 which adjusts Exploding :
+ent and hence affects the step size. In machi, * On the gs trary, in ore case
+, rt larger and Jar as
+
+d, 0 learning, it is termed learning rate and has a subs ant getting ‘ger
+
+< f : rf algorithm progresses
+| effect on perfor
+( ‘ ¢ This in turn, causes
+( 0 0 c te the longer GD conve
+
+Or may approach maxim
+
+causes the gradient
+as the exploding
+
+im iteration before findin J the
+
+diverg
+9radients problem
+How to know if our Model js Suffering from the
+| _ Exploding/Vanishing Gradient Problem?
+
+| optimal point
+
+| ° If the learning rate is too gre
+| converge
+
+at the algorithm ma
+to the ideal point jum
+| diverge altogether
+
+P around or per Following are some signs
+
+gradients are exploding and y
+
+as Tabi
+| Exploding I
+ginning point initialization, =e
+
+| There is an exponential growth in
+
+that can
+‘anishii
+
+13
+
+indicate that
+
+our
+
+° How
+
+ing
+
+In summary, the Gradient Descent method's steps are
+
+1 Pick a be
+see one Way of doing this in the code s
+
+2. Compute
+there are more efficient Ways that does not involve ki
+looping, let me know if you know this :)
+
+____Vanishii
+
+the gradient at this spot.
+
+| The Parameters ofthe higher layers
+
+|_| the model parameters Change significantly whereas the
+3. Produce a scaled step in the Opposite direction | Pamela of lower ayers would not
+| change muc
+Sing the gradient objective : minimize — eet oot ata |
+ow these error signals are passed on to the previous | The model Weights may become | The Model weights may bec
+layer, ly to Update its parameters, The current layer, 4. Repeat points 2 and 3 until one of the Conditions js | NaN during training, | during training
+4, parameters are Updated by the error signals that met. The mode! experiences avalanche | The model leams very slowly and
+have been passed on {0 this layer using its Backprop* | « Maximum number of repetitions reached | teaming Perhaps the training stagnates at a
+function, |
+* Step size is smaller than the tolerance.
+
+Very early stage just after afew
+| iterations.
+
+———— ___h.29y
+
+Certainty,
+saturate nor
+
+flow property bath in 1
+Prediction
+
+calc
+
+Neither do ww
+
+40 we want
+
+lati
+
+ally, the
+
+Stochastic Gradient Descent
+tochastic Gradient
+gradient d,
+
+(sep)
+
+t of t
+
+Ptimizing
+machine es the
+
+gradient
+
+learning
+
+omputational
+
+descent methods
+
+when dealing
+Machine learning proje
+
+hence the term
+descent,
+
+“stochastic”
+
+'N stochastic gradient

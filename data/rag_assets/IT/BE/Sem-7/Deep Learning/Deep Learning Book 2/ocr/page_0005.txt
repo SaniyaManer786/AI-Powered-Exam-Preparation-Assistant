@@ -1,0 +1,277 @@
+FOUNDATIONS OF DEEP LEARNING
+
+(14)
+
+-training and th
+* This time is also when the second Al winter (1985-90s) were layer-by-layer pre-training and the development
+
+kicked in, which also effected research for. neural
+networks and deep learning. Various overly-optimistic
+individuals had exaggerated the “immediate potential
+of Artificial Intelligence, breaking expectations and
+angering investors.
+
+of long short-term memory.
+In 2001, a research report by "META" Group (now
+called Gartner) described he challenges ang
+opportunities of data growth as three-dimensional, The
+report described the increasing volume of data and the
+increasing speed of data as increasing the range of
+data sources and types. This was a calll to prepare for
+the onslaught of big data, which was just starting
+
+* The anger intense, the phrase Artificial
+
+Intelligence reached pseudoscience status. Fortunately,
+
+was so
+some people continued to work on Al and DL and
+
+Sone In 2009, Fei-Fei ti, an Al professor at Stanforg
+
+launched ImageNet, assembled a free database of
+more than 14 million labeled images.
+
+gnificant advances were made.
+
+* In 1995, Dana Cortes and Vladimir Vapnik developed
+the support vector machine (a system for mapping and
+recognizing data). LSTM (Long Short-Term
+Memory) for recurrent neural networks was developed
+in 1997, by Sepp Hochreiter and Juergen Schmidhuber.
+
++ The internet was full of unlabeled images. Labeleg
+eunuleg images were needed to “train” neural nets, Professor {;
+
+data would change
+
+said, "Our vision was that big the
+for deep learning way machine learning works, Data drives learning.”
+* The next significant evolutionary step fc
+took place in 1999, when computers started becoming
+
+faster at processing data and GPU (Graphics Processing
+
+2011-2020
+By 2011, the speed of GPUs had increased significantly
+
+arvalut
+Units) were developed. making it possible to train convolutional n
+
+2 ing, with GPUs processing pictures networks ‘without" the layer-by-layer pre-traini
+Tee With the increased computing speed, it became
+
+increased computational speeds by 1000 times over a
+10 year span. During this time, neural networks began
+
+to compete with support vector machines.
+
+| obvious deep learning had significant advantages
+terms of efficiency and speed.
+One example is AlexNet,
+network whose architecture won several internationa|
+competitions during 2011 and 2012. Rectified linear
+units were used to enhance the speed and dropout.
+
+@ convolutional neural
+
+* While a neural network could be slow compared toa | «
+support vector machine, neural networks offered better
+results using the same data. Neural networks also have
+the advantage of continuing to improve as more
+* Also in 2012, Google Brain released the results of an
+
+DEEP LEARNING
+
+CLS
+
+« The Generative Adversarial Neural Network (GAN) was | «
+introduced in 2014. GAN was created by tan
+Goodfellow. With GAN, two neural networks play
+against each other in a game.
+
+photo, and trick its opponent into believing it is real.
+The opponent is, of course, looking for flaws:
+
+The goal of the game is for one network to imitate a | «
+
+amount of data are huge
+
+The deep learning architecture is flexible to be adapted
+to new problems in the future.
+
+1.2.3 Disadvantages of Deep Learning
+
+The game is played until the near perfect photo tricks
+the opponent. GAN provides a way to perfect a
+product and has also begun being used by scammers
+1.2.1_Future and Business of Deep Learning
+
+© Deep learning has provided
+searches — Ebay, Etsy and efficient ways to inspect
+products on the assembly line. The first supports
+consumer convenience, while the second is an example
+of business productivity.
+
+image-based product
+
+the evolution of artificial _intelligenceis
+
+* Currently,
+dependent on deep learning. Deep learning is still
+
+evolving and in need of creative ideas
+
+* Semantics technology is being used with deep learning
+providing
+
+to take artificial intelligence to the next lev
+more natural sounding, human-like conversations
+* Banks and financial services are using deep learning to
+automate trading, detect
+provide Al/chatbot advice to investors.
+
+reduce risk, fraud, and
+
++ A report from the EIU (Economist Intelligence Unit)
+
+Following are the disadvantages of Deep Learning:
+
+* It requires very large amount of data
+perform better than other techniques
+
+in order to
+
+* Its extremely expensive to train due to complex data
+models. Moreover deep learning requires expensive
+GPUs and hundreds of machines. This
+the users
+
+* There is no standard theory to
+right deep learning tools as it requ
+topology, training method and
+result it is difficult to be ado;
+
+gui
+
+* It is not easy to comprehend
+learning and requires classifi
+
+neural network based alge asks.
+
+1.3 LEARNING REPRESENTATIONS FROM
+DATA
+
+* Representation learning is a class of mach
+
+that allow a
+
+training data is added.
+
+2000-2010
+«Around the year 2000, The Vanishing Gradient Problem
+appeared. It was discovered “features” (lessons) formed
+
+in lower layers were not being learned by the upper
+layers because no learning signal reached these layers.
+This was not a fundamental problem for all neural
+networks, just the ones with gradient-based learning
+methods,
+
+The source of the problem turned out to be certain
+activation functions. A number of activation functions
+Condensed their input in turn reducing the output
+range in a somewhat chaotic fashion. This produced
+large areas of input mapped over an extremely small
+range.
+
+* In these areas of input, a large change will be reduced
+
+to a small change in the output resulting in a vanishing
+gradient. Two solutions used to solve this problem
+
+unusual project known as the Cat Experiment. The free-
+spirited project explored the difficulties
+unsupervised learning.”
+
+of
+
+Deep learning uses “supervised learning,” meaning the
+convolutional neural net is trained using labeled data
+(think images from ImageNet). Using unsupervised
+learning a convolutional neural net is given unlabelec
+data and is then asked to seek out recurring patterns,
+The Cat Experiment used a neural net spread over
+1,000 computers, Ten million “unlabeled” images were
+taken randomly from YouTube, shown to the system,
+and then the training software was allowed to run
+
+At the end of the training, one neuron in the highest
+layer was found to respond strongly to the images of
+cats. Andrew Ng, the project's founder said, “We also
+found a neuron that responded very strongly to human
+faces.” Unsupervised learning remains a significant goal
+in the field of deep learning.
+
+suggests 86% of financial services are Planning to
+
+increase their artificial intelligence investments by 2025.
+
+* Deep learning and
+the creation of new business models. These businesses
+are creating new corporate cultures
+
+artificial intelligence are influencing
+that embrace deep
+
+learning, artificial intelligence, and modern technology.
+
+approaches
+
+r
+
+syst
+
+epresentations required for
+
+classification from raw data
+
+The requirement for manual fe: engineering is
+
+reduced by allowing a machine to learn th features
+and apply them to a given activity
+* In representation learning, data is sent into the
+
+1.2.2 Advantage and Challenges of Deep
+Learning
+
+Following are the advantages of Deep Learning
+
+* Features are automatically deduced and optimally
+tuned for desired outcome. Features are not required
+to be extracted ahead of time. This avoids time
+consuming machine learning techniques.
+
+* Robustness to natural variations in the data is
+automatically learned,
+
+The same neural network based approach can be
+
+.
+
+applied to many different applications and data types.
+
+machine, and it learns the representation on its own. It
+is a way of determining a data representation of the
+features, the distance function and the similarity
+function that determines how the Predictive model will
+perform,
+
+Representation learning works by reducing high-
+dimensional data to low-dimensional data Taking it
+easier to discover patterns and anomalies while also
+providing a better understanding of the data's overall
+behaviour.
+
+Basically, Machine learning tasks such as classification
+frequently demand input that is mathematically and

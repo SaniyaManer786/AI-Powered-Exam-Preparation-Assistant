@@ -1,0 +1,228 @@
+DEEP LEARNING
+
+1.00: a= "
+0.754|— teomnn
+oso
+
+0254
+0.00}
+
+From the plot of e*, you can see that, regardless of Whethe,
+
+or zero, e* is aly,
+the input x is positive, negative, ays 5
+
+positive number
+
+Fig. 2.22
+
+Plot of exp(x)
+
+* Recall that in our example, N = 3 as we have 3 class,,
+
+(seal, panda, duck), and the valid indices are 0, 1, ang,
+
+* Suppose you are given the vector z = (0.25, 1.23, 9,
+of raw outputs from the neural network.
+
+ws
+
+* Let us apply the softmax formula on the vector 2, Using
+
+the steps below:
+
+1. Calculate the exponent of each entry,
+
+* The softmax activation function takes in a vector of raw
+outputs of the neural network and returns a vector of
+i probability scores.
+
+2. Divide the result of step 1 by the sum Of the
+
+exponents of all entries
+
+Pr [y; = seal] = softmax (z)o
+025
+Oey ett
+
+* The equation of the softmax function is given as
+follows:
+
+0.249
+
+softmax (z), = Priy; = panda] = softmax(z),
+1.23
+
+Oy el, atk = 0.664
+
+Here,
+
+* zis the vector of raw Outputs from the neural network
+
+“ON
+
+Pr [y; = duck] = softmax (2)2
+0.8
+
+e
+= 05, 1, 508 = 0.087
+
+* The value of e = 2.718
+
+© The i” entry in the softmax Output vector softmax(z)
+can be thought of as the Predicted probability of the
+test input belonging to class i,
+
+Fig. 2.11: Computing softmax Scores for the three classes
+
+« Inthe vector softmax(z) = [
+
+« And the input image has a 29.4%
+
+«This is exactly why you can think of
+
+aputil
+com ve computed the softmay scar,
+e
+
+5, let us cof,
+fect
+wg vector fOr SUCCINCE representa Hen
+108
+
+8 °F. 85 shown below,
+0.25 0249
+-08 .
+0.08:
+Softmax Output 2
+the Softmax Output Above, w,
+From wing Observations ‘© Can Make the | .
+
+allo’
+In the vector z of raw outputs
+
+4.23, which on applying Softmnay activation maps ti
+0,664 : the largest entry in the Softmax output Mas
+Likewise, 0.25 and - 0.8 Map to 0.249 and 0.087 - the
+second and the third largest entries in the softmax
+output respectively. Thus, applying Soft;
+the relative ordering of scores
+
+the Maximum, value is
+
+aX preserves
+
+All entries in the softmax output
+oand 1
+
+y Vector are between
+ina multiclass classification probe
+are mutually exclusive,
+softmax output sum up
+
+i mM, where
+Notice how the enti
+
+to 1:0.664 + 0.249 ,
+
+the classes
+ries of the
+0.087 = 1
+
+Softmax output as a
+
+probability distribution over the i
+
+makes it readily interpretable a
+examine the softmax output
+
+Input classes, that
+@ next step, let us
+for our example,
+0.664, 0.294, 0.087], 0.664 at
+Value. This means there are a
+given image belongs to class 1
+t encoding is a class Panda.
+
+index 1 is the largest
+66.4% chance that the
+which from our one-hot
+
+chance of being a
+seal and around 8.7% chance of being a duck.
+
+Therefore, applying softmax gives
+interpretability, as you know how likely the test
+is to belong to each of the 3 classes. In this Particular
+
+example, it is highly likely to be a Panda and least likely
+to be a duck.
+
+Instant
+image
+
+It now makes sense to call the argmax function on the
+Softmax output to get the predicted class label As the
+Predicted class label is the one with the highest
+probability score, you can use argmax (softmax(z)) to
+obtain the Predicted class label. In our example, the
+highest Probability score of 0.664 occurs at index 1,
+
+The rectified finear sctivation function or Rell) i a
+non-linear function of piecewise linear function that
+will Output the input directly if # is positive, otherwise,
+it will output zero,
+
+tis the most commonly used activation function in
+neural networks, especially in Convolutional Neural
+Networks (CNNs) and Multilayer perceptrons.
+
+It is simple yet it is more effective than &
+Bredecessors like sigmoid of tanh
+
+Mathematically, it is expressed as
+{&) = max (00)
+Graphically it is represented as,
+
+e
+
+Fig. 223
+
+Implementing ReLU function in Python
+We can implement a simple R,
+code using an if-else statement
+
+Python
+def ReLU(x):
+if 00;
+
+return x
+
+as,
+
+else:
+return 0
+
+OF using the max() in-built function over
+tox
+
+Python
+def relu(x):
+
+ie range from 0.0
+
+return max(0.0, x)
+
+The positive value is Teturned as it is and for values less
+than (negative values) or equal to Zero, 0.0 is returned.
+Now, we will test out function
+
+by giving some Input values
+and plot our result
+
+Using pyplot from matplotlibd library. The input range of
+Values is from -5 to 10. We apply our defined function on
+
+corresponding to class 1 (panda).
+
+this set of input values.

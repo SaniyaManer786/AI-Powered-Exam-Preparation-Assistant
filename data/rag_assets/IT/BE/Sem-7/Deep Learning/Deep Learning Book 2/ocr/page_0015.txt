@@ -1,0 +1,148 @@
+DEEP LEARNING
+
+(2.24) FOUNDATIONS OF Deep LEARNING
+
+a
+here, our ReLU gets rid of the
+
+)
+
+won ON whatever space it is applied to 2
+
+and the space retains most of it is geometric similarity. aan if i ;
+
+We know our inputs are of size 2 10 « Normally we wil aie Lit t oe ae Points, a bi The term “hidden” does At imply secrecy but signifies that
+SO we need to develop a better SEMEN) (RA NOt directly observed in th,
+
+: ; i more. laye Soe Sp ered in the input oF output
+Since it is an affine transformation, we know that W has 2 | things. Cue gradient based learning. data. The Primary purpose of hidden layers ang their units
+9et to be square. so iis a 2x 2 matrix. The elements we are removing the linear dependence from the | 7.2 Hidden Units '5 to transform input data into a form that facilitates
+of W can not be 0 because that would just null the | tq pies a because we know the first column is Close to 4172 effective learning and fepresentation of Pattems. Hidden
+'MPUtS, So We leave them as Vs aia that we want Introduction Units collectively form a distributed and hierarchicat feature
+
+“We know that our input space fg 4x 2, and that an | the choose w, such that (2 1] maps to 0: Deep leerring, & subfield ‘of machine teaming, has Crees | S82; enabling the nets to understand and generaiive
+individual input is 2 x 1 Or it is transpose 1 x 2 (the Upenive x immense popularity due to its ability to automatically learn complex relationships
+Important thing here is that it is size 2 vector), [2 y) [ ] = 2x+y=0 hierarchical representations from data. Central to deep Learning Representations
+
+. re, or 2x 2, which G learning models are neural networks, and within: these ae =~ > soph
+* 80 our W has to be size 2 and Te 4 by 2 is our ck y = 1 and get x = ~2. This finally gives yg the petworks; hidden units Play a critical role. in this | One of the ®Y strengths of deep ing lies in its ability
+= ; i y Nerarchical representations, Eo,
+gives us (4 x 2\(2 x 2) = (4 x we Disk exploration, we will deive inte tre Significance, function, | t© automatically learn erarchica epresentations. Each
+transformed space right outp nd implications of ‘hidden unto on deep learning | hidden layer progres Y refines the features learned in
+STs 4 ‘ss ete: the preceding layer allowing etwork
+Wax cir? 1 archi
+The way it multiplies is like so, 7 Neural Network Overview
+feck iz
+f2 b)| PEs etry)
+
+intricate patterns and
+representation learnin
+tasks such as image
+
+abstractions
+cCywd
+
+g 'S essential for: handling: complex
+
+Fecognition, natural
+
+This hierarchical
+0 A neural network is a computati
+
+structure and functioning of the
+here is a representation of how the equation become, interconnected nodes Organized
+a neural network.
+a graph and i.e
+
+onal model inspired by the
+
+human brain. It consists of
+For the last example of 1 and 1 we then get,
+
+language
+f1zij
+
+j= [1+1 1+4
+| aere|
+
+fi
+/ 2)
+a yy 1
+
+to get
+
+a)
+11
+oh ki
+a2
+
+Here we pay attention to the first column, Particularly the
+top 3 values of 0, 1, 1. Those are the correct oragis We
+adjust only the second column such that later we will map
+the negatives to 0 and the bottom term has to be 1.
+
+here we choose c
+
+els
+
+which gives us,
+
+$0 in 2 similar fashion we calculate all the examples
+
+into layers. The three main
+
+types of layers are the input layer, hidden layers,
+
+patterns and representations
+
+Anatomy of a Hidden Unit
+
+Processing, and speech recognition
+Hyperparameter Tuning
+The number of hidden units in a
+
+fayer and the depth of
+hidden layers are hyperparameters
+
+that significantly impact
+@ model's performance Finding an optimal architecture
+often involves experimentation with these
+
+hyperparameters. Too few hidden units oF layers may limit
+the network's capacity to learn intricat
+many may lead to Overfitting, wher.
+the training data with
+data.
+
+‘© patterns, while too
+
+‘= Model memorizes
+
+lout Generalizing well to new unseen,
+
+Activation Functions and Non-Linearity
+
+The choice of activation function determines the type of
+
+non-linearity introduced to the Model Non-linearity is
+
+Crucial for enabling neural Networks to learn and represent
+complex telationships within the data. Sigmoid and
+hyperbolic tangent functions Squash values to a specific
+fange, while ReLU, by allowing Only positive values,
+Promotes SParsity and efficient training. The choice of
+activation function depends on the Specific characteristics
+
+Of the task and the Nature of the data.
+Activation Function Training and Backpropagation
+i The activation function introduces non-linearity to the Training a neural network involves adjusting the weights
+network, enabling it to learn and represent complex | and biases associated with hidden units to Minimize the
+10 Mappings between inputs and Outputs. Popular activation
+a functions include si
+2 it
+
+difference between Predicted o
+i9moid, hyperbolic tangent (tanh), and i
+Rectified Linear Unit (ReLU).
+
+The choice of activation

@@ -1,0 +1,35 @@
+{
+  "scope": {
+    "department": "IT",
+    "degree": "BE",
+    "semester": "Sem-7",
+    "subject": "Deep Learning"
+  },
+  "embedding_model": "all-MiniLM-L6-v2",
+  "embedding_dimension": 384,
+  "chunk_size": 600,
+  "chunk_overlap": 60,
+  "faiss_index": "IndexFlatL2",
+  "image_retrieval": "text_chunks_with_image_asset_metadata",
+  "visual_understanding": false,
+  "created_at": "2026-12-04T17:23:52.164386+00:00",
+  "documents": 43,
+  "chunks": 9013,
+  "markdown_files": 40,
+  "website_files": 40,
+  "web_resource_files": 0,
+  "pdf_files": 3,
+  "duplicate_documents_skipped": 0,
+  "embedded_images": 337,
+  "images_saved": 337,
+  "ocr": {
+    "mode": "auto",
+    "available": true,
+    "missing": [],
+    "pages_ocr_applied": 56,
+    "pages_unresolved": 0
+  },
+  "errors": [],
+  "chunk_count": 9013,
+  "sources_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/sources.json"
+}

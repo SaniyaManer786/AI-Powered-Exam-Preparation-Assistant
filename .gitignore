@@ -1,0 +1,71 @@
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Python environments and cache
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node dependencies and builds
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# SQLite databases and runtime data
+*.db
+*.sqlite
+*.sqlite3
+database/
+*.db-shm
+*.db-wal
+
+# University PYQ dataset (keep local; external storage for deployment)
+University Question Papers/
+
+# RAG generated backups (preserve active indexes)
+*.faiss.bak
+*.meta.json.bak
+*.manifest.json.bak
+
+# Logs
+*.log
+logs/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Python coverage
+.coverage
+htmlcov/
+
+# Temporary and backup files
+*.tmp
+*.bak
+*.old
+
+# Frontend build output
+coverage/
+
+# Only selected departments for initial deployment
+Syllabus/*
+!Syllabus/IT/
+!Syllabus/MECH/
+!Syllabus/CIVIL/
+
+# Incomplete browser downloads
+*.crdownload

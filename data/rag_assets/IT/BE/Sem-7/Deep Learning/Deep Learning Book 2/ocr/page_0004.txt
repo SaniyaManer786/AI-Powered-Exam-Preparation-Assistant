@@ -1,0 +1,336 @@
+DEEP LEARNING (1.2)
+
+FOUNDATIONS OF DEEP LEARNING
+
+Some popular deep learning models are
+
+Deep Learning
+
+Parameter | Machine Learning
+
+> Convolutional Neural Network | Machine leaming models
+| noed a stop of feature
+
+| extraction by the expert,
+| and then it procoeds
+further
+
+|
+|
+
+Feature
+
+5 Engineering
+> Recurrent Neural Network ¥
+
+> Autoencoders
+> Classic Neural Networks, etc
+
+How Deep Learning Works?
+
+Deep learning ls the
+‘enhanced version of
+machine leaming, s0 I does
+not need to develop
+foature extracior for each
+problem; Instead, I tries to
+Jeam high-level features
+from the data on Its own,
+
+t
+| the traditional ML model
+
+s the problem in sub- |
+| final result.
+
+| |
+
+| |
+
+We can understand the working of deep learning with
+the same example of identifying cat vs. dog. The deep
+learning model takes the images as the input and feed
+t directly to the algorithms without requiring any
+
+manual feature extraction step.
+
+* The images pass to the different layers of the artificial
+
+The problem-solving
+approach of a deop leaming
+‘model is different from the
+traditional ML model, as it
+takes input fora given
+rablem, and produce the
+end result. Hence it follows
+the end-to-end approach,
+
+= =
+neural network and predict the final output. Consider | |
+
+the below Fig. 1.3. |
+
+| Interpretatio
+| of result
+
+easy. As when we work |
+
+The interpretation o
+result for a given prob
+very difficult. As when
+
+OnZORZO Car | with machine learning, we |, work with the deep learnin
+— es | model, we may get
+= fr | | model, we may get
+GS KOKO notcar| | | | ieee
+‘ | | than the machine leaming
+Input Feature extraction + Output | lies model, but we cannot find |
+Classification | | why this particular outcome
+Fig. 1.3 i :
+hb f ( Type of data} Machine learning models. | Deep Leaming models can
+* 1.1.3 Difference between Machine Learning and | | Type of dat pat ieee area
+Deep Learnii | structured form | unstructured data both
+ess — | | they rely on the layers of th
+Key comparisons between Machine Learning and Deep | | | | Arial neural networ)
+Learning. Let us understand the key differences between | ese lo = =
+
+these two terms based on different parameters | | are si
+
+| | simple or bit-complex
+Table 1.1 | | problems.
+
+sui
+
+| problems
+
+l Machine Learning |
+
+Deep Learning
+
+== Which One to Select Among ML and
+Data
+
+aming | Deep Leaming algonthms |
+
+| Al
+
+Dependency | depends on the huge
+
+ugh machine
+
+| highly depend on a large
+
+‘amount of data, it can ‘amount of data,
+
+0 we need to be chosen to solve a particular
+
+be understood by the given Fig. 1.4
+
+work with a smaller
+
+* As we have seen the brief introduction of ML and
+with some comparisons, now why and which one ni
+
+Deep Learning?
+
+problem. So, it car
+
+amount of data. | cata for good performance. ir
+— |
+Execution Machine leaming iim Leaming takes a lon
+E =|
+time algorithm takes less time | execution time to train the EES
+
+{0 train the model than
+
+‘model, but less time (o test Lots of
+
+[Good hardware
+
+f data
+
+deep leaming, butit takes | the model
+
+a
+
+a long-time duration to test
+the model.
+
+¥ ¥
+
+Hardware | Since machine leaning _| The deep leaming model LiNe &
+Dependencies | models do not need much | needs a huge amount of Wa a = sit A
+amount of data, so they | data to work efficiently, so | learning learning
+can work on low-end they need GPU's and hence
+machines. the high-end machine. First
+
+DEEP LEARNING 3)
+
+FOUNDATIONS OF DEEP LEARNING
+
+Hence, if you have lots of data and high hardware
+capabilities, go with deep learning. But if you do not
+have any of them, choose the ML model to solve your
+problem.
+
+[2 HISTORY OF DEEP LEARNING ]|-
+
+The history of deep learning can be traced back to
+1943, when Walter Pitts and Warren McCulloch created
+a. computer model based on the neural networks of the
+
+human brain
+
+* They used a combination of algorithms and
+mathematics they called “threshold logic” to mimic the
+thought process. Since that time, Deep Learning has
+evolved steadily, with only two significant breaks in its
+
+development. Both were tied to the infamous Artificial
+
+Intelligence winters
+
+1960s
+* Henry J. Kelley is given credit for developing the basics
+of a continuous back propagation model in 1960. In
+1962, a simpler version based only on the chain rule
+
+was developed by Stuart Dreyfus.
+
+* While the concept of back propagation (the backward
+propagation of errors for purposes of training) did exist
+in the early 1960s, it was clumsy and inefficient, and
+would not become useful until 1985, |
+
+* The earliest efforts in developing deep learning
+|
+
+algorithms come from Alexey Grigoryevich Ivakhnenko |
+(developed the Group Method of Data Handling) and |
+Valentin Gi
+
+igor'evich Lapa (author of Cybernetics and |
+
+echniques) in 1965,
+
+Forecasting
+
+* They used models with polynomial
+
+(complicated
+equations) activation functions that were then analyzed
+
+statistically. From each layer, the
+
+best statistically
+chosen features were then forwarded on to the next
+
+layer (a slow, manual process)
+1970s
+
+* During the 1970's the first Al winter kicked in, the result
+of promises that could not be kept. The impact of this
+lack of funding limited both DL and Al research
+Fortunately, there were individuals who carried on the
+research without funding
+
+* The first “Convolutional Neural Networks” were used by
+
+Kunihiko Fukushima. Fukushima designed neural
+networks with multiple Pooling and convolutional
+
+layers.
+
++ In 1979, he developed an artificial neural network:
+
+* Back propagation,
+
+called Neocognitron, which used a hierarchical,
+multilayered design: This design allowed the computer
+the “learn” to recognize visual patterns.
+
+The networks resembled modern versions, but were
+trained with a reinforcement strategy of recurring
+activation in multiple layers, which gained strength
+over time.
+
+Additionally, Fukushima’s design allowed important
+features to be adjusted manually by increasing the
+"weight" of certain connections. Many of the concepts
+of Neocognitron continue to be used.
+
+The use of top-down connections and new learning
+methods have allowed for a variety of
+
+ral networks
+
+to be realized. When more than one
+
+presented at the same time
+
+pattern is
+
+the Se
+
+Attention
+
+Model can separate and recognize individual patterns
+by shifting its attention from one to the other (The
+
+same process many of us u
+
+A modern Neocognitron can not only
+
+with missing information (for example, an incomplete
+
+number 5), but can also complete the image by adding
+
+the missing information. This could be
+
+bed as
+
+inference.
+
+the use of errors in training deep
+
+learning models, evolved significantly in 1970. This was
+
+when Seppo Linnainmaa wrote his m: s thesis,
+
+including a FORTRAN code for back propagation
+
+* Unfortunately, th
+
+concept was not applied to neural
+1985, This
+Williams, and Hinton demonstrated back propagation
+
+networks until was hen Rumelhart,
+
+in neural
+
+network
+
+could provide “interesting
+
+distribution representations
+
+* Philosophically, this discovery brought to light the
+
+question within cognitive psychology of whether
+human understanding relies on symbolic logic
+(computationalism) or distributed representations
+
+(connectionism).
+
+1980s and 90s
+
+* In 1989, Yann LeCun provided the first practical
+demonstration of backpropagation at Bell Labs. He
+combined convolutional neural networks with back
+Propagation onto handwritten” digits. This
+system was eventually used to read the numbers of
+
+read
+
+handwritten checks.

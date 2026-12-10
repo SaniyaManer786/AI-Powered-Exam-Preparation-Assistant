@@ -1,0 +1,120 @@
+DEEP LEARNING
+
+(ace, EEP LI
+* Avoidance of Local Minim sn =
+: a a: Due to @ Nois | | Smoear = aaa
+iN SGD, it has the biting» the noisy updates keeping the same value of learning rate for all the neighits Jee
+iS Hob SeePE ftom local minima | ie
+
+Not good for optimization. The weight updating formul,
+for adagrad looks like
+
+a global minimum
+
+3.3 moment notmatized by the second moment gives the
+2 spsProP is 2 gradient-based op
+
+“ration technique | ‘sion of the update
+Disadvantages of St
+
+‘ochastic Gr,
+
+7 ng ni
+used in training neural networks, i war Proposed by | Adams update rule
+adient Descent rss the father of back-propagation Geoffrey Hine
+* Noisy Updates: the up sles in/scb Ww = Wo M w(t) Gradients Of Very complex. function aie 6, S
+have a hig a y have a tendency ta eithe
+= an make the optimizatior ; pha(t) denotes different learning rates +, networks vatsreitas
+
+Oscillations around th faration: as the data propagates through the function (refer to | Algorithm 1 =: Adam, our for
+ti round the | ach weight at each itera vanishing gradients problem) RMSProp was developed | Stochastic optimization. See section
+E stochastic technique for mini-bat, es San I, 5
+* Slow Convergence: require more iterations | Aiea Free as ch learning more efficient (but less clea
+
+leals with the above issue by
+amsProp deals w Ne above issue by using a moving | indic
+of squared gr,
+
+it updates the
+
+ates the elementwise s
+
+here, n isa constant number, epsilon is a small positi,,
+
+average
+gradient. This normal,
+
+example one at a time
+
+Jue number to avoid divide by zero error if in ca,
+
+© the
+
+ings
+0.001, B; = 0.9,
+
+Sensitivity to Learning Rate: The choice of learning
+
+t) becomes 0 because if alpha(t) become zero the
+
+(momentum), decreasing the
+
+| alg
+
+Ae rate will become zero which in turn af, avoid exploding and increasing vectors are element-wise. Wit and B51
+: r Itiplying by derivative will make w(old) = w(new), an, gradients to avoid vanishing ; feinower
+an make the multiplying SA hy s ae i
+this will lead to small convergence. « simply put, RMSProp uses an arning rate | Require e
+treating the y F 3 *
+instead of treat ‘ ning rate as Require : B;, 8: < (0, 1) - Exponential de 2
+: C 2 is a hyperparameter. This means tst—po— TWIG TET moment ccs
+e exact © ed a changes over tim f Stochastic obje
+This can be mitigated by | Require 8) : Stochastic ob;
+juling and al | guisProp’s Update Rule: ee
+y 91 dw (old) | » Seer
+ie MEM IS 3) | Require : 5: Initial paramete
+= g; is derivative of loss with respect to weight and 9? Va Yew + (1~B). dt | mo 0 (initialize 1 moment vecto
+3 : ere | always be positive since its a square term, which mea, .
+dient descent t | that alpha(t) will also remain positive, this implies
+it mink-batch SGD, all were ‘used to’ reduce the alpha(t) >= alphatt-1). }
+respect to the weights. The weight updatin b = b~a hile @,
+
+It can be s
+
+een from the formula that as alpha(t) and n\ i, | a
+
+inversely proportional to one another, this implies that RMSProp Optimizer’s Update Rule
+
+alpha(t) will increase, n, will decrease. This means that
+
+Python object
+Mi = Whos oh learning te | def BMSProp(index, beta, dw, db, vdw, vdb, alpha) more
+: | } vdw = beta * vdw + (1— beta) * dw *= 2 ses ln 83.6. Bisel 3
+Where | Advantages of AdaGrad | vdw = beta * vdb + (1 beta) * db ** 2 | moment estimate’
+wit) = value of w at current iteration | * No manual tuning of the learning rate required. |
+F w(t-l) = value of w at previous iteration | © Faster convergence | r m/l - ute bia te
+
+model. layers [index] weight
+
+= (alpha / (np.sqrt(vdw
+1) = learning rate.
+
+* More reliable + 1e-08))) * dw
+4 In SGD and mini-batch SGD, the value of 1) Used to be the Disadvantage of AdaGrad model. layers [index] bias - = (alpha / (np.sqrt(vdb + Vv & wl pute bias-co ‘ond
+same for each weight, or say for each parameter. Typically, te-08))) * db
+1 = 0.01 But in adagrad optimizer the core idea is that | «
+
+Alpha(t) can become large as the number of iterations
+
+| 184 Adam et
+| each weight has a different learning rate (n). This will increase and due to this T, will decrease at the | pain tk te a ; St | & — &_1-a-m/ Av, +
+& Ba, 2014) is a first-order-gradient based
+modification has great importance, in the real-world agama :
+| 2 a larger tate, This will make the old weight almost equal | algorithm of stochastic objective functions based on | end while
+dataset, some features are sparse (for example, in Bag of to the new weight which may lead t / : sa |
+| 10 slo 3 e nen jam is o1
+Words most of the features are zero so it's sparse) and sake eeipates i sate solacbe al : Aca) being. | "Sturn 8 (Resulting parameters)
+convergence. othe latest state-of-the-art optimization algorithms bein
+$ome are dense (most of the features will be Nnoon-zero), so ] ero the en Se aed
+
+— ~ = Used by many practitioners of machine learning, The first_| ADAM algorithm (1]

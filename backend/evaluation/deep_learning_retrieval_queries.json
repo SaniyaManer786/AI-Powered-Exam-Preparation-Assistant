@@ -1,0 +1,472 @@
+{
+  "name": "IT-BE-Sem7-Deep-Learning-RAG-Retrieval-Quality",
+  "top_k": 5,
+  "scope": {
+    "department": "IT",
+    "degree": "BE",
+    "semester": "Sem-7",
+    "subject": "Deep Learning"
+  },
+  "method": {
+    "relevance_rule": "A result is authoritative-relevant when its source matches an expected source pattern and it satisfies the query's minimum number of keyword groups. Content-relevant ignores the source requirement.",
+    "duplicate_rule": "Two top-5 chunks are duplicates when token Jaccard similarity is at least 0.85 after lowercasing and punctuation normalization.",
+    "image_rule": "Image references are reported only as metadata-linked assets; visual understanding is not evaluated."
+  },
+  "queries": [
+    {
+      "id": "Q01",
+      "category": "fundamentals",
+      "query": "What is deep learning and how does it differ from machine learning?",
+      "expected_sources": [
+        "deep-learning-interview-questions",
+        "Deep Learning Book 2.pdf"
+      ],
+      "keyword_groups": [
+        [
+          "deep learning"
+        ],
+        [
+          "machine learning"
+        ],
+        [
+          "differ",
+          "difference",
+          "compare",
+          "versus",
+          "unlike"
+        ]
+      ],
+      "min_keyword_groups": 2,
+      "notes": "Expect a direct comparison, not only a syllabus listing."
+    },
+    {
+      "id": "Q02",
+      "category": "fundamentals",
+      "query": "What are the main challenges of deep learning?",
+      "expected_sources": [
+        "Deep Learning Book 3.pdf",
+        "challenges-in-deep-learning",
+        "introduction-to-deep-learning"
+      ],
+      "keyword_groups": [
+        [
+          "challenge",
+          "limitation",
+          "disadvantage",
+          "difficulty",
+          "issue",
+          "problem"
+        ],
+        [
+          "deep learning"
+        ]
+      ],
+      "min_keyword_groups": 2,
+      "notes": "Expect data, compute, interpretability, overfitting, or optimization challenges."
+    },
+    {
+      "id": "Q03",
+      "category": "fundamentals",
+      "query": "What is representation learning?",
+      "expected_sources": [
+        "Deep Learning Book 2.pdf",
+        "Deep Learning Book 1.pdf"
+      ],
+      "keyword_groups": [
+        [
+          "representation learning",
+          "representation"
+        ],
+        [
+          "feature",
+          "latent",
+          "data",
+          "learn"
+        ]
+      ],
+      "min_keyword_groups": 2,
+      "notes": "Expect an explanation of learned features rather than hand-engineered features."
+    },
+    {
+      "id": "Q04",
+      "category": "neural_networks",
+      "query": "How does a perceptron work and what are its limitations?",
+      "expected_sources": [
+        "deep-learning-interview-questions",
+        "Deep Learning Book 2.pdf",
+        "Deep Learning Book 3.pdf"
+      ],
+      "keyword_groups": [
+        [
+          "perceptron"
+        ],
+        [
+          "threshold",
+          "weight",
+          "bias",
+          "linear",
+          "xor",
+          "limitation",
+          "cannot"
+        ]
+      ],
+      "min_keyword_groups": 2,
+      "notes": "Expect the weighted-sum threshold rule and at least one limitation such as linear separability."
+    },
+    {
+      "id": "Q05",
+      "category": "neural_networks",
+      "query": "Explain activation functions and their role in neural networks.",
+      "expected_sources": [
+        "Deep Learning Book 2.pdf",
+        "introduction-to-neural-networks",
+        "deep-learning-interview-questions"
+      ],
+      "keyword_groups": [
+        [
+          "activation function",
+          "activation"
+        ],
+        [
+          "nonlinear",
+          "non-linear",
+          "relu",
+          "sigmoid",
+          "tanh"
+        ]
+      ],
+      "min_keyword_groups": 2,
+      "notes": "Expect the non-linearity rationale and examples of activation functions."
+    },
+    {
+      "id": "Q06",
+      "category": "backpropagation",
+      "query": "How does backpropagation compute gradients in a neural network?",
+      "expected_sources": [
+        "Deep Learning Book 1.pdf",
+        "Deep Learning Book 3.pdf",
+        "weights-and-bias-in-neural-networks"
+      ],
+      "keyword_groups": [
+        [
+          "backpropagat",
+          "backprop"
+        ],
+        [
+          "gradient",
+          "chain rule"
+        ]
+      ],
+      "min_keyword_groups": 2,
+      "notes": "Expect backward error flow and gradient computation."
+    },
+    {
+      "id": "Q07",
+      "category": "backpropagation",
+      "query": "What is the chain rule and how is it used in backpropagation?",
+      "expected_sources": [
+        "Deep Learning Book 1.pdf",
+        "Deep Learning Book 3.pdf"
+      ],
+      "keyword_groups": [
+        [
+          "chain rule"
+        ],
+        [
+          "backpropagat",
+          "backprop",
+          "gradient"
+        ]
+      ],
+      "min_keyword_groups": 2,
+      "notes": "Expect the chain rule to be named explicitly."
+    },
+    {
+      "id": "Q08",
+      "category": "optimization",
+      "query": "Explain stochastic gradient descent and its variants.",
+      "expected_sources": [
+        "Deep Learning Book 3.pdf",
+        "Deep Learning Book 1.pdf",
+        "Deep Learning Book 2.pdf"
+      ],
+      "keyword_groups": [
+        [
+          "stochastic gradient descent",
+          "sgd"
+        ],
+        [
+          "variant",
+          "momentum",
+          "adagrad",
+          "rmsprop",
+          "adam",
+          "minibatch",
+          "mini-batch",
+          "batch"
+        ]
+      ],
+      "min_keyword_groups": 2,
+      "notes": "A heading-only chunk should not count as a strong result."
+    },
+    {
+      "id": "Q09",
+      "category": "optimization",
+      "query": "What are momentum, RMSProp, and Adam used for?",
+      "expected_sources": [
+        "Deep Learning Book 1.pdf",
+        "introduction-to-adam-optimizer",
+        "Deep Learning Book 3.pdf"
+      ],
+      "keyword_groups": [
+        [
+          "momentum"
+        ],
+        [
+          "rmsprop"
+        ],
+        [
+          "adam"
+        ]
+      ],
+      "min_keyword_groups": 2,
+      "notes": "Expect at least two of the three named optimizers and an optimization purpose."
+    },
+    {
+      "id": "Q10",
+      "category": "optimization",
+      "query": "What are vanishing and exploding gradients?",
+      "expected_sources": [
+        "vanishing-and-exploding-gradients",
+        "Deep Learning Book 1.pdf",
+        "Deep Learning Book 3.pdf",
+        "deep-learning-interview-questions"
+      ],
+      "keyword_groups": [
+        [
+          "vanishing",
+          "vanish",
+          "exploding",
+          "explode"
+        ],
+        [
+          "gradient"
+        ]
+      ],
+      "min_keyword_groups": 2,
+      "notes": "Expect the problem to be named explicitly, not only nearby optimization text."
+    },
+    {
+      "id": "Q11",
+      "category": "cnn",
+      "query": "Explain convolution and pooling in convolutional neural networks.",
+      "expected_sources": [
+        "Deep Learning Book 1.pdf",
+        "deep-learning-interview-questions",
+        "convolutional-neural-network-cnn"
+      ],
+      "keyword_groups": [
+        [
+          "convolution"
+        ],
+        [
+          "pooling"
+        ]
+      ],
+      "min_keyword_groups": 1,
+      "notes": "Both convolution and pooling are relevant; report concept coverage separately."
+    },
+    {
+      "id": "Q12",
+      "category": "cnn",
+      "query": "How are feature maps produced in a CNN?",
+      "expected_sources": [
+        "convolutional-neural-network-cnn",
+        "deep-learning-interview-questions",
+        "Deep Learning Book 3.pdf",
+        "Deep Learning Book 1.pdf"
+      ],
+      "keyword_groups": [
+        [
+          "feature map"
+        ],
+        [
+          "convolution",
+          "convolutional",
+          "filter",
+          "kernel"
+        ]
+      ],
+      "min_keyword_groups": 2,
+      "notes": "Expect filters/kernels applied to input, not only a generic CNN training description."
+    },
+    {
+      "id": "Q13",
+      "category": "rnn",
+      "query": "How do recurrent neural networks process sequential data?",
+      "expected_sources": [
+        "Deep Learning Book 1.pdf",
+        "deep-learning-interview-questions"
+      ],
+      "keyword_groups": [
+        [
+          "recurrent neural network",
+          "rnn"
+        ],
+        [
+          "sequential",
+          "sequence",
+          "time",
+          "hidden state",
+          "memory"
+        ]
+      ],
+      "min_keyword_groups": 2,
+      "notes": "Expect recurrence and sequence/state handling."
+    },
+    {
+      "id": "Q14",
+      "category": "lstm",
+      "query": "What problem do LSTM gates solve in RNNs?",
+      "expected_sources": [
+        "Deep Learning Book 1.pdf",
+        "types-of-neural-networks",
+        "deep-learning-interview-questions"
+      ],
+      "keyword_groups": [
+        [
+          "lstm",
+          "long short-term memory"
+        ],
+        [
+          "gate",
+          "gates"
+        ],
+        [
+          "vanishing",
+          "long-term",
+          "memory cell"
+        ]
+      ],
+      "min_keyword_groups": 2,
+      "notes": "Expect gating and long-term dependency or vanishing-gradient rationale."
+    },
+    {
+      "id": "Q15",
+      "category": "regularization",
+      "query": "What is regularization and why is it used?",
+      "expected_sources": [
+        "Deep Learning Book 1.pdf",
+        "Deep Learning Book 3.pdf"
+      ],
+      "keyword_groups": [
+        [
+          "regulariz"
+        ],
+        [
+          "bias",
+          "variance",
+          "overfit",
+          "penalty",
+          "generalization",
+          "simplicity"
+        ]
+      ],
+      "min_keyword_groups": 2,
+      "notes": "Expect overfitting/generalization or the bias-variance tradeoff."
+    },
+    {
+      "id": "Q16",
+      "category": "regularization",
+      "query": "Explain dropout and weight decay.",
+      "expected_sources": [
+        "Deep Learning Book 1.pdf",
+        "Deep Learning Book 3.pdf",
+        "deep-learning-interview-questions",
+        "dropout-regularization"
+      ],
+      "keyword_groups": [
+        [
+          "dropout"
+        ],
+        [
+          "weight decay"
+        ]
+      ],
+      "min_keyword_groups": 2,
+      "notes": "Expect both techniques to be covered."
+    },
+    {
+      "id": "Q17",
+      "category": "autoencoders",
+      "query": "What is an autoencoder used for?",
+      "expected_sources": [
+        "types-of-autoencoders",
+        "types-of-neural-networks",
+        "Deep Learning Book 1.pdf",
+        "Deep Learning Book 3.pdf",
+        "deep-learning-interview-questions"
+      ],
+      "keyword_groups": [
+        [
+          "autoencoder"
+        ],
+        [
+          "reconstruct",
+          "reconstruction",
+          "latent",
+          "encode",
+          "decoder",
+          "compress"
+        ]
+      ],
+      "min_keyword_groups": 2,
+      "notes": "Expect encoding/reconstruction or representation learning, not an unrelated generative-model chunk."
+    },
+    {
+      "id": "Q18",
+      "category": "hyperparameters",
+      "query": "What are hyperparameters and how are learning rate and batch size chosen?",
+      "expected_sources": [
+        "Deep Learning Book 3.pdf",
+        "deep-learning-interview-questions",
+        "Deep Learning Book 2.pdf"
+      ],
+      "keyword_groups": [
+        [
+          "hyperparameter"
+        ],
+        [
+          "learning rate"
+        ],
+        [
+          "batch size"
+        ]
+      ],
+      "min_keyword_groups": 2,
+      "notes": "Expect a definition plus learning-rate or batch-size guidance."
+    },
+    {
+      "id": "Q19",
+      "category": "hyperparameters",
+      "query": "How does early stopping work?",
+      "expected_sources": [
+        "Deep Learning Book 1.pdf"
+      ],
+      "keyword_groups": [
+        [
+          "early stopping"
+        ],
+        [
+          "validation",
+          "validation set",
+          "overfit",
+          "patience",
+          "convergence"
+        ]
+      ],
+      "min_keyword_groups": 2,
+      "notes": "Expect validation monitoring and halting/restoring the best model."
+    }
+  ]
+}

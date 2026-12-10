@@ -1,0 +1,270 @@
+DEEP LEARNING
+
+(ii) Deep Belief Networks
+|
+
+The DBN is a typical network architecture.
+
+but includes >
+
+(2.14)
+
+FOUNDATIONS OF DEEP LEARN,
+
+Example Applications:
+
+> Image recognition
+novel. training algorithm. Th . ,
+{ partie ore Bec SHnulileye > Information retrieval
+network typically deep and including many hidden
+J din
+} layers in which each pair of connected layers is an RBM > Natural language understanding
+| In this way. a DBN is represented as a stack of REMs. > Failure prediction
+. the input layer represents the raw sensory | (iti) Deep Stacking Networks
+each hidden layer learns abstract
+nS of this input
+
+ut layer, which is treated som:
+other layers,
+
+In uns:
+
+reconstruct its input (for example, the first
+
+reconstructs the input layer to the first hidden layer).
+The next RBM is t
+
+RBM
+
+layer as the inputs
+
+Input
+
+Hidden; Hidden, —_ Hidden,
+
+Output
+Fig. 1.17
+
+| * This process continues until each layer is pretrained.
+| When the retraining is complete, fine-tuning begins.
+In this phase, the Output nodes are applied labels to
+
+give them meaning what they represent in the context
+of the network
+
+* Full network training is then applied by using either
+gradient descent learning or back-propagation to
+complete the training process.
+
+what differently
+
+upervised pretraining, each RBM is trained to
+
+RBM
+
+ined similarly, but the first hidden |
+layer is treated as the input or visible layer, and the
+S trained by using the outputs of the first hidden
+
+© The final architecture Is the DSN, also called a deg
+convex network. A DSN is different from traditions,
+
+deep learning frameworks in that although it consist,
+implements the network of a deep network, it is actually a deep set of Individuay
+n. Training occurs in two steps networks, each with its own hidden layers.
+(0 Unsupervised pretraining | + This architecture is a response to one of the probler,,
+() Supervised fine-tuning. |
+
+| with deep learning the complexity of training. Eacy,
+layer in a deep learning architecture’ exponentiajy,
+
+increas
+
+s the complexity of training so the DSN views
+training not as a single problem but as a set
+
+individual training problems.
+
+© The DSN consists of a set of modules, each of which j.
+
+a subnetwork in the overall hierarchy of the DSN, ;,
+one instance of this architecture, three modules are
+created for the DSN. Each module consists of an i
+
+layer a single hidden layer and an output layer
+
+* Modules are stacked one on top of another, where the
+
+inputs of a module consist of the prior layer outputs
+and the original input vector. This layering allows th,
+
+overall network to learn more complex classification
+
+than would be possible given a single module
+
+Hidden layer
+
+Sy,
+
+Fig. 1.18
+
+DEEP LEARNING
+FOUNDATIONS OF DEED Leameuncs
+«The DSN permits training of individual modules in
+
+isolation, making it efficient given the ability to train in
+parallel. Supervised training is implemented as back-
+propagation for each module rather than back-
+propagation over the entire network.
+
+= For many problems, DSNs can perform better than
+
+typical DBNs, making them a popular and efficient
+network architecture.
+
+Example Applications:
+> Information retrieval
+> Continuous speech recognition
+
+1.5.3 _ Applications of Deep Learning
+
+1, Self-driving Cars
+Self-driving cars use supervised machine learning
+models based on Convolutional Neural Networks
+(CNNs). This
+
+essentially means teaching them by
+example rather than explicit programming rules to
+recognize objects such as traffic signs or other vehicles
+via camera images fed into thes.
+
+e computer programs
+while they drive around
+
+2. Natural Language Processing and Speech Recogni-
+tion
+
+Deep learning can also be us
+processing and speech re
+
+for natural language
+
+‘Cognition, enabling machines
+to understand human-like communication. Th
+
+deep network is typically a
+lutional neural networks
+(LST)
+
+is type of
+combination of convo:
+
+plus Long Short Term Memory
+fecurrent neural networks that have
+trained on large databases of annotated text
+data, with the goal being to re
+would normally speak or write
+
+been
+or audio
+plicate how people
+
+Computer Vision
+
+In the field of computer vision deep learning is used to
+
+recognize both objects and actions in
+This can be applied for instance, to social robotics
+where a robot could learn how to help out around the
+
+house by identifying everyday items such as plates or
+clothes it sees while exp!
+own.
+
+a visual scene
+
+loring its environment on its
+
+Machine Translation
+
+Deep learning methods are also being used today in
+machine translation Programs that automatically
+convert text from, one language into another without
+
+Manually requiring humans to input translated words
+or phrases beforehand
+
+z-
+
+Deep learning has recently been able to teach itself
+
+how ‘to play video games on ts own by simply
+Observing the screen, In ‘contrast, it plays against
+another player and uses. reinforcement learning
+algorithms where it succeeds at something each time
+
+Tt gets a reward signal. every time fails at an
+Obstacle. The program tries again
+figuring out how to get past obst:
+without any pre-programmed rules.
+
+Big Data and Data Mining
+
+until eventually
+
+Deep learning is also being used in
+mining applications where compu
+hidden insights within large dat
+anything from predicting what mov
+to watch next based on their p:
+the way up to identifying cre
+
+big data and
+
+8. Online Self-Service Solutions
+
+Another area wher
+
+e deep learnin
+
+for self-servic
+
+lutions
+
+help
+forward by helping their customers
+
+own instead of requiring the assistance e
+representative
+
+9. Real-time Predictive Analytics
+Deep learning algorithms are 1g to be
+
+applied in real-time predi S applications
+like preventing traffic jams, finding optimal
+schedules based current
+
+predicting potential problems b
+
+es or
+
+upon conditions and
+
+efore they ar
+
+10. Finance and Trading Algorithms
+
+Many financial institutions worldwide have been using
+advanced machine learning models for years for
+trading stocks, bonds, currencies and other types of
+
+assets. Still, today this same approach is being taken
+tow
+
+ward cryptocurrency Mining as well as automated
+stock trading programs that can adjust their own
+buying and selling behavior based on changes in the
+market that they detect
+supervision
+
+without any human

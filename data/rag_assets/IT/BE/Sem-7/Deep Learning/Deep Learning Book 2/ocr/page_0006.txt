@@ -1,0 +1,253 @@
+DEEP LEARNING
+
+computationally which
+
+motivates representation learning.
+
+convenient to process
+* Real-world data such as photos, video and sensor data,
+
+has resi: define
+
+attempts to certain qualities
+
+| algorithmically.
+* An approach is to examine the data for such traits or
+| representations rather than depending on explicit
+
+| techniques.
+
+1.3.2 Methods of Representation Learning _
+
+ne
+
+ntation learning to ensure that tr
+
+We must employ repres
+omes in order
+
+model provides invariant and untangled oute
+
+to increase it racy and performanc
+
+jon learning
+different
+
+w representat
+
+In this section, we will look at h
+formance in two
+unsupervised
+
+odel's perf
+supervised learning,
+
+can impro’
+
+2 the
+
+learning fram
+learning.
+
+1. Supervised Learning
+
+spervised learning when the ML
+
+«This is referred to as su ety
+ut X to the output Y. The
+
+or DL model maps the in
+computer tries to correct itself by
+to ground truth and the learning process
+
+g from input to output
+
+This
+optimizes the mappin hi |
+process is repeated until the optimization function
+
+reaches global minima. |
+g
+
+comparing model
+
+tput
+
+* Even when the optimization function reaches the
+global minima new data does not always perform well
+resulting in overfitting. While supervised learning does
+
+not necessitate a significant amount of data to learn | 1.
+the mapping from input to output, it does necessitate
+the learned features. The prediction accuracy can
+improve by up to 17 percent when the learned
+
+attributes are incorporated into the supervised learning
+
+algorithm
+
+* Using labelled input data, features are learned in
+supervised feature
+networks, multilayer perceptrons and (supervised)
+
+learning. Supervised neural
+
+dictionary learning are some examples. S
+
+2. Unsupervised Learning
+
+¢ Unsupervised learning is a sort of machine learning in
+
+which the labels are ignored in favour of the
+observation itself, Unsupervised learning is not used for
+classification or regression instead, it is used to uncover
+underlying patterns, cluster data, denoise it, detect
+outliers and decompose data among other things.
+
+FOUNDATIONS OF DEEP LEARNING
+
+go. eee
+
+When working with data x we must be very carefy|
+about whatever features Z we use to ensure that the
+patterns produced are accurate
+
+erved that having more data does not
+ving better representations. We must
+elop a model that is both flexible and
+
+It has been obs
+always imply, hat
+be careful to dev
+expressive so that the extracted features can convey
+
+critical information
+
+Unsupervised feature learning learns features from
+led input data by following the methods such as
+
+unlab
+Dictionary Lei
+Autoencoders, Mi
+of clustering are among examples.
+
+arning, Independent component analysis,
+rix factorization and various forms,
+
+WORKS IN-THE FIGURES (INPUT, HIDDEN
+LAYER, OUTPUT)
+
+[" UNDERSTANDING HOW DEEP LEARNING
+
+Hidden
+
+Fig. 1.5: Neural Network Architecture
+Input Layer
+The first layer in the neural network is the input
+
+layer
+
+Each node in the input layer represents a feature o:
+
+attribute of the input data
+
+In the Fig, 15, there are node
+
+(features), denoted as Xj, Xz, and X3
+
+three input
+
+2. Hidden Layers
+
+Between the input and output layers, there are oni
+or more hidden layers.
+
+In this example, there is one hidden layer with five
+hidden units (neurons).
+The hidden units are represented as Hy, H2, H3, H.
+and Hs
+
+Each connection between nodes in adjacent layers
+has a weight (W) associated with it, denoted by the
+arrows.
+
+1. Input Signal
+
+sent as input to the hidden layer | © t
+2, Hidden Layer Computation |
+| Training data
+Each hidden unit (H;, Ha, Hs, Ha and Hs)
+
+DEEP LEARNING az
+
+3, Output Layer .
+
+«The final layer is the output layer, responsible for
+producing the network's prediction.
+
+FOUNDATIONS OF DEEP LeARIANG
+
+In this case, there are two output nodes (OQ; and
+O2, representing the predicted outputs
+
+4.4.2 Signal Propagati
+
+Network inputs
+
+Feed-forward ——>
+
+Fig. 1.6: Signal Propagation
+
+Trained model
+
+| 1.4.3. Training Process
+
+The input layer receives the input data (X:, Xs, Xs, | Model Training
+
+e Each input node is multiplied by a weight (W) and |
+
+computes a |
+
+weighted sum of its inputs, adds a bias term, and |
+
+applies an activation function. Result
+
+* The weighted sum for H; is Wi
+Wy 3 - X3 + b:
+
+X: + Wi,
+
+Fig. 1.7: Training Process
+
+* Similarly, the weighted sum for other hidden units | 1- Loss Computation
+
+is computed |
+
+© The output of the neural network is com
+
+Activation Function the actual target values to compute a loss or error
+
+¢ The output of the weighted sum is passed through © The loss represents the difference bet
+
+the
+an activation function (e.g., Re moid, tanh)
+Vi (eg , Sig) , tanh) to val
+
+introduce non-linearity.
+
+of ;
+e The activated outputs are then passed to the next Beckpcouads ton
+
+layer. * The network uses an optimization algorithm (e.g,
+gradient descent) to update the weights and
+
+biases, minimizing the loss.
+
+Output Layer Computation
+
+© The process is repeated in the output layer, with
+each output node (01, 02) computing a weighted .
+sum and applying an activation function
+
+Gradients are computed through the chain rule
+and propagated backward through the network.

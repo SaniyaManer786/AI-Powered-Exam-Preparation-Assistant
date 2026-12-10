@@ -1,0 +1,248 @@
+Set Parameters: De
+and the
+Parameters
+
+termine
+
+learning rate
+
+(alpha) for Updating
+
+Repeat
+
+— FOUNDATIONS OF DEEP LEARN.
+UNDATIONS NING
+
+A path taken by stochastic gradient descent looks
+
+a
+follows in Fig. 1.26;
+
+the number of iterations
+
+the
+
+the |
+
+© Model converges or reaches
+
+Step 1: Shuffle the ¢
+fandomness.
+
+Step 2: Iterate over each training example (or a small
+
+batch) in the shuffled order
+
+Step 3: Compute the gradient of the
+respect to the model parameters
+training example (or batch)
+
+Step 4: Update the model paramete
+in the direction of the negative gradient, scaled by tt
+
+using the
+by taking a
+leaming rate
+
+Step 5: Eval e
+difference in the cost function between iterations of
+
+te the convergence criteria, such as the
+
+the gradient
+* Return Optimized Parameters: Once the convergence
+criteria are met or the maximum number of iterations is
+reached, retum the optimized model parameters
+In SGD, since only one sample from the dataset is chosen at
+random for each iteration, the path taken by the algorithm
+‘0 reach the minima is usually noisier than your typical
+gradient descent algorithm. But that doesn't matter all that
+much because the path taken by the algorithm does not
+matter, 2s long as we reach the minimum and with a
+significantly shorter training time.
+
+The path taken by Batch Gradient Descent is shown in |
+Fig. 1.25
+
+training dataset to introduce |
+
+function with
+current
+
+* Gradient : This method will be used in updating the |
+
+Fig. 1.26: Stochastic Gradient Optimization Path |
+| One thing to be noted is that, as SGD is generally nojsig, |
+
+| than typical gradient descent, it usually took a higher |
+number of iterations to reach the minima, because of the
+randomness in its descent. Even though it requires a higher
+number of iterations to reach the minima than typic,,
+Gradient Descent, it is still computationally much je,
+expensive than typical gradient descent. Hence, in moq |
+enarios, SGD is preferred over batch gradient descent ¢,. |
+optimizing a learning algorithm,
+Python Code For Stochastic Gradient Descent
+We will create an SGD class with methods that we will use |
+while updating the parameters, fitting the training data se,
+and predicting the new test data. The methods we will be
+using are as
+
+Parameters of the model. For every iteration,
+calculate the error between the predicted data
+and the actual data point.
+
+it wil }
+Point
+
+Fit : This method will be used to fit the training dataset
+into the machine learning model. It will shuffle the data |
+indices and will calculate the gradient for each data |
+Point and update the parameter theta I
+
+|
+
+Predict : This method will be used to Predict new data |
+points. As the prediction is just the dot Product of
+
+parameter and dataset elements,
+
+Python 3
+import numpy as np
+
+class SGD:
+
+def
+
+Fig. 1.25 : Batch gradient optimization Path
+
+init__(self, In=
+Ze=32, to| le-3);
+
+01, max_iter=1000,
+
+# learning rate of the SGD Optimizer
+
+self learning rate’
+
+# maximum nimber'of iterations fon Sep
+
+izer
+
+‘optim
+self.max_iteration= max ite
+# mini-batch size of the datq
+self.botch_size = batch size
+
+## tolerance for convergence for the theta
+
+self.tolerence convergence = to)
+
+# Initialize model parameters +4 None
+self. theta = None
+
+def fit(self, X. y):
+# store dimension of input vector
+n, d= X.shape
+# Intialize random Theta for every feature
+self.theta = np.random randn(d)
+for iin range(self ™Max_iteration):
+# Shuffle the data
+indices = np.random, Permutation(n)
+X= X[indices)
+y= ylindices}
+# Tterate over mini-batches
+for i in range(0, n, self batch_size):
+X_batch = Xfirieseif batch_size}
+y_batch = yliitself batch size]
+grad = self.gradient(x_batch, y_batch)
+self.theta -= self.learning_rate * grad
+# Check for Convergence
+
+if np.linalg.norm(grad) <
+self.tolerence_convergence:
+
+break
+# define a gradient functon for calculatii
+# of the data
+def gradient(self, xX y)
+n= len(y)
+
+Ing gradient
+
+# predict target value by taking taking
+
+# taking dot product of dependent and theta value
+Ypred = np.dot(x, self. theta)
+
+FOUNDATIONS OF DEEP Leann
+
+# calculate error between predict and ectual value.
+error = y_pred-y
+
+grad = np.dot(X T, error) /n
+
+return grad
+
+def predict(self, x):
+
+# prdict y volue using calculated theta value
+ypred = np.dot(X, self theta)
+
+return y_pred
+
+Implementation of SGD
+
+We will create a random dataset
+columns and
+
+We fit our Stochastic gradient
+on this data. Also, We will use predict method from SGD
+
+Python 3
+
+# Create random dataset with 100 rows and 5 columns
+X= np.random.randn(100, 5)
+
+# create corresponding target value by adding random
+# noise in the dataset
+
+Y= np.dot(X, np.array({1, 2, 3, 4,5))\
+
+* np.random.randn(100) * 0.1
+
+fows and 5
+
+# Create an instance of the SGD class
+
+model = S6D(Ir=0.01, max_iter=1000,
+
+batch_size=32, tol=le-3)
+
+model.fit(x, y)
+
+# Predict using predict method from model
+
+y_pred = model. predict(x)
+
+This cycle of taking the values and adjusting them based on
+
+different parameters in order to reduce the
+called back-propagation,
+
+toss function is
+
+Advantages of Stochastic Gradient Descent
+
+* Speed: SGD js faster than other variants of Gradient
+
+Descent such as batch Qradient descent and Mini-Batch
+
+gradient descent since ft uses only one example to
+Update the Parameters,
+
+Memory Efficiency: Since SGD updates the
+Parameters for each training example one at a time, it
+'S memory-efficient and can handle large datasets that
+
+cannot fit into memory.

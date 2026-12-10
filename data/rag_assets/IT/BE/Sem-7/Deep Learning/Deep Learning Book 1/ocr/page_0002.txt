@@ -1,0 +1,5 @@
+Deep Learning
+
+Tan Goodfellow
+Yoshua Bengio
+Aaron Courville

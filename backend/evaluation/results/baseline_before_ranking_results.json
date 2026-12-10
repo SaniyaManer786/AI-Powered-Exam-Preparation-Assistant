@@ -1,0 +1,3366 @@
+{
+  "name": "IT-BE-Sem7-Deep-Learning-RAG-Retrieval-Quality",
+  "generated_at": "2026-12-04T17:33:54.578465+00:00",
+  "scope": {
+    "department": "IT",
+    "degree": "BE",
+    "semester": "Sem-7",
+    "subject": "Deep Learning"
+  },
+  "top_k": 5,
+  "method": {
+    "relevance_rule": "A result is authoritative-relevant when its source matches an expected source pattern and it satisfies the query's minimum number of keyword groups. Content-relevant ignores the source requirement.",
+    "duplicate_rule": "Two top-5 chunks are duplicates when token Jaccard similarity is at least 0.85 after lowercasing and punctuation normalization.",
+    "image_rule": "Image references are reported only as metadata-linked assets; visual understanding is not evaluated."
+  },
+  "summary": {
+    "queries": 19,
+    "top1_authoritative_relevant": 17,
+    "top1_content_relevant": 17,
+    "any_authoritative_relevant_at_5": 19,
+    "any_content_relevant_at_5": 19,
+    "source_hit_at_1": 19,
+    "source_hit_at_5": 19,
+    "mean_reciprocal_rank_authoritative": 0.9342,
+    "average_keyword_coverage_at_5": 0.8526,
+    "image_linked_results": 13,
+    "image_files_missing": 0,
+    "duplicate_pairs": 0,
+    "queries_with_same_page_crowding": 3,
+    "queries_with_issues": 11
+  },
+  "queries": [
+    {
+      "id": "Q01",
+      "category": "fundamentals",
+      "query": "What is deep learning and how does it differ from machine learning?",
+      "notes": "Expect a direct comparison, not only a syllabus listing.",
+      "status": "ok",
+      "count": 5,
+      "metrics": {
+        "top1_authoritative_relevant": true,
+        "top1_content_relevant": true,
+        "any_authoritative_relevant_at_5": true,
+        "any_content_relevant_at_5": true,
+        "source_hit_at_1": true,
+        "source_hit_at_5": true,
+        "first_authoritative_rank": 1,
+        "first_content_rank": 1,
+        "authoritative_relevant_at_5": 5,
+        "content_relevant_at_5": 5,
+        "average_keyword_coverage": 0.8,
+        "duplicate_pairs": 0,
+        "same_page_groups": 0,
+        "image_linked_results": 3,
+        "image_files_missing": 0
+      },
+      "issues": [],
+      "results": [
+        {
+          "rank": 1,
+          "chunk_id": "09ddae68e4ef17fa9497",
+          "source_type": "website",
+          "source_filename": "deep-learning-interview-questions-geeksforgeeks-e99f889e6c.md",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Website/deep-learning-interview-questions-geeksforgeeks-e99f889e6c.md",
+          "topic": "Deep Learning Interview Questions - GeeksforGeeks",
+          "page_number": null,
+          "similarity": 0.716078,
+          "distance": 0.396495,
+          "keyword_group_hits": [
+            true,
+            true,
+            true
+          ],
+          "keyword_group_count": 3,
+          "keyword_coverage": 1.0,
+          "source_hit": true,
+          "content_relevant": true,
+          "authoritative_relevant": true,
+          "duplicate_of_rank": null,
+          "image_count": 0,
+          "images": [],
+          "chunk_chars": 550,
+          "chunk_preview": "This article shows all key Deep Learning interview questions to help you revise core concepts and advanced topics.  ### 1. What is the difference between Deep Learning and Machine Learning?  Machine Learning (ML) and Deep Learning (DL) are subsets of Artificial Intelligence (AI).  Machine Learning  "
+        },
+        {
+          "rank": 2,
+          "chunk_id": "87e421d31159bab13230",
+          "source_type": "book",
+          "source_filename": "Deep Learning Book 2.pdf",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Books/Deep Learning Book 2.pdf",
+          "topic": "Deep Learning (Nirali, AI & Data Science, Sem VIII)",
+          "page_number": 2,
+          "similarity": 0.673299,
+          "distance": 0.485224,
+          "keyword_group_hits": [
+            true,
+            true,
+            false
+          ],
+          "keyword_group_count": 2,
+          "keyword_coverage": 0.6667,
+          "source_hit": true,
+          "content_relevant": true,
+          "authoritative_relevant": true,
+          "duplicate_of_rank": null,
+          "image_count": 1,
+          "images": [
+            {
+              "asset_path": "data/rag_assets/IT/BE/Sem-7/Deep Learning/Deep Learning Book 2/Deep Learning Book 2-p0002-img01-6576c3a17718.jpeg",
+              "page_number": 2,
+              "width": 1530,
+              "height": 2040,
+              "exists": true
+            }
+          ],
+          "chunk_chars": 286,
+          "chunk_preview": "SYLLABUS  06 Hours  a Foundations of Deep Learning What is machine learning and deep learning? History of deep learning, Advantage and challenges of deep learning.  Learning representations from data , Understanding how deep learning works in three figures(input, hidden layer, output),"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "d3761f95a1d436c83de8",
+          "source_type": "website",
+          "source_filename": "deep-learning-interview-questions-geeksforgeeks-e99f889e6c.md",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Website/deep-learning-interview-questions-geeksforgeeks-e99f889e6c.md",
+          "topic": "Deep Learning Interview Questions - GeeksforGeeks",
+          "page_number": null,
+          "similarity": 0.665184,
+          "distance": 0.503343,
+          "keyword_group_hits": [
+            true,
+            true,
+            false
+          ],
+          "keyword_group_count": 2,
+          "keyword_coverage": 0.6667,
+          "source_hit": true,
+          "content_relevant": true,
+          "authoritative_relevant": true,
+          "duplicate_of_rank": null,
+          "image_count": 0,
+          "images": [],
+          "chunk_chars": 565,
+          "chunk_preview": "- It generally requires less computational power and training time.  - Common algorithms include Linear Regression, Decision Trees, Random Forest, SVM, and XGBoost.  - Goal: Learn patterns from data to make predictions or decisions.  Deep Learning  - Deep Learning is a subset of Machine Learning tha"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "5239af27f615eda811cf",
+          "source_type": "book",
+          "source_filename": "Deep Learning Book 2.pdf",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Books/Deep Learning Book 2.pdf",
+          "topic": "Deep Learning (Nirali, AI & Data Science, Sem VIII)",
+          "page_number": 4,
+          "similarity": 0.654495,
+          "distance": 0.527895,
+          "keyword_group_hits": [
+            true,
+            true,
+            false
+          ],
+          "keyword_group_count": 2,
+          "keyword_coverage": 0.6667,
+          "source_hit": true,
+          "content_relevant": true,
+          "authoritative_relevant": true,
+          "duplicate_of_rank": null,
+          "image_count": 1,
+          "images": [
+            {
+              "asset_path": "data/rag_assets/IT/BE/Sem-7/Deep Learning/Deep Learning Book 2/Deep Learning Book 2-p0004-img01-d393b9c758cf.jpeg",
+              "page_number": 4,
+              "width": 2040,
+              "height": 1530,
+              "exists": true
+            }
+          ],
+          "chunk_chars": 406,
+          "chunk_preview": "DEEP LEARNING (1.2)  FOUNDATIONS OF DEEP LEARNING  Some popular deep learning models are  Deep Learning  Parameter | Machine Learning  > Convolutional Neural Network | Machine leaming models | noed a stop of feature  | extraction by the expert, | and then it procoeds further  | |  Feature  5 Enginee"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "07119b2e8675997ecd5a",
+          "source_type": "book",
+          "source_filename": "Deep Learning Book 2.pdf",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Books/Deep Learning Book 2.pdf",
+          "topic": "Deep Learning (Nirali, AI & Data Science, Sem VIII)",
+          "page_number": 3,
+          "similarity": 0.644195,
+          "distance": 0.552326,
+          "keyword_group_hits": [
+            true,
+            true,
+            true
+          ],
+          "keyword_group_count": 3,
+          "keyword_coverage": 1.0,
+          "source_hit": true,
+          "content_relevant": true,
+          "authoritative_relevant": true,
+          "duplicate_of_rank": null,
+          "image_count": 1,
+          "images": [
+            {
+              "asset_path": "data/rag_assets/IT/BE/Sem-7/Deep Learning/Deep Learning Book 2/Deep Learning Book 2-p0003-img01-32e6031252bc.jpeg",
+              "page_number": 3,
+              "width": 1530,
+              "height": 2040,
+              "exists": true
+            }
+          ],
+          "chunk_chars": 528,
+          "chunk_preview": "= FOUNDATIONS OF DEEP LEARNING  68 68 4.1 WHAT IS MACHINE LEARNING AND 6.10 DEEP LEARNING? 6.10 * Machine Learning and Deep Learning are the two main 612 concepts of Data Science and the subsets of Artificial Intelligence. Most of the people think the machine 6.12 learning, deep learning and as well"
+        }
+      ]
+    },
+    {
+      "id": "Q02",
+      "category": "fundamentals",
+      "query": "What are the main challenges of deep learning?",
+      "notes": "Expect data, compute, interpretability, overfitting, or optimization challenges.",
+      "status": "ok",
+      "count": 5,
+      "metrics": {
+        "top1_authoritative_relevant": true,
+        "top1_content_relevant": true,
+        "any_authoritative_relevant_at_5": true,
+        "any_content_relevant_at_5": true,
+        "source_hit_at_1": true,
+        "source_hit_at_5": true,
+        "first_authoritative_rank": 1,
+        "first_content_rank": 1,
+        "authoritative_relevant_at_5": 5,
+        "content_relevant_at_5": 5,
+        "average_keyword_coverage": 1.0,
+        "duplicate_pairs": 0,
+        "same_page_groups": 0,
+        "image_linked_results": 0,
+        "image_files_missing": 0
+      },
+      "issues": [],
+      "results": [
+        {
+          "rank": 1,
+          "chunk_id": "2c2f6580e98c9cf57e0d",
+          "source_type": "book",
+          "source_filename": "Deep Learning Book 3.pdf",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Books/Deep Learning Book 3.pdf",
+          "topic": "Dive into Deep Learning",
+          "page_number": 20,
+          "similarity": 0.644538,
+          "distance": 0.551498,
+          "keyword_group_hits": [
+            true,
+            true
+          ],
+          "keyword_group_count": 2,
+          "keyword_coverage": 1.0,
+          "source_hit": true,
+          "content_relevant": true,
+          "authoritative_relevant": true,
+          "duplicate_of_rank": null,
+          "image_count": 0,
+          "images": [],
+          "chunk_chars": 538,
+          "chunk_preview": "Testing the potential of deep learning presents unique challenges because any single application brings together various disciplines. Applying deep learning requires simultaneously understand- ing (i) the motivations for casting a problem in a particular way; (ii) the mathematics of a given modeling"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "9c7c8ebe97566120fc31",
+          "source_type": "book",
+          "source_filename": "Deep Learning Book 3.pdf",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Books/Deep Learning Book 3.pdf",
+          "topic": "Dive into Deep Learning",
+          "page_number": 425,
+          "similarity": 0.644089,
+          "distance": 0.552581,
+          "keyword_group_hits": [
+            true,
+            true
+          ],
+          "keyword_group_count": 2,
+          "keyword_coverage": 1.0,
+          "source_hit": true,
+          "content_relevant": true,
+          "authoritative_relevant": true,
+          "duplicate_of_rank": null,
+          "image_count": 0,
+          "images": [],
+          "chunk_chars": 488,
+          "chunk_preview": "There are many challenges in deep learning optimization. Some of the most vexing ones are local minima, saddle points and vanishing gradients. Let us have a look at a few of them. Local Minima For the objective function f(x), if the value of f(x) at x is smaller than the values of f(x) at any other "
+        },
+        {
+          "rank": 3,
+          "chunk_id": "27a0a7c786ed39f23c9d",
+          "source_type": "website",
+          "source_filename": "challenges-in-deep-learning-geeksforgeeks-f238ce2a6b.md",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Website/challenges-in-deep-learning-geeksforgeeks-f238ce2a6b.md",
+          "topic": "Challenges in Deep Learning - GeeksforGeeks",
+          "page_number": null,
+          "similarity": 0.63573,
+          "distance": 0.572994,
+          "keyword_group_hits": [
+            true,
+            true
+          ],
+          "keyword_group_count": 2,
+          "keyword_coverage": 1.0,
+          "source_hit": true,
+          "content_relevant": true,
+          "authoritative_relevant": true,
+          "duplicate_of_rank": null,
+          "image_count": 0,
+          "images": [],
+          "chunk_chars": 527,
+          "chunk_preview": "Its ability to learn and make decisions from vast amounts of data has revolutionized how we approach and solve complex problems.  ## Top Deep Learning Challenges  Deep learning offers immense potential, but several challenges can hinder its effective implementation. Addressing these challenges is cr"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "1c499094cbf1e399c250",
+          "source_type": "website",
+          "source_filename": "introduction-to-deep-learning-geeksforgeeks-3e81db3489.md",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Website/introduction-to-deep-learning-geeksforgeeks-3e81db3489.md",
+          "topic": "Introduction to Deep Learning - GeeksforGeeks",
+          "page_number": null,
+          "similarity": 0.625407,
+          "distance": 0.598959,
+          "keyword_group_hits": [
+            true,
+            true
+          ],
+          "keyword_group_count": 2,
+          "keyword_coverage": 1.0,
+          "source_hit": true,
+          "content_relevant": true,
+          "authoritative_relevant": true,
+          "duplicate_of_rank": null,
+          "image_count": 0,
+          "images": [],
+          "chunk_chars": 513,
+          "chunk_preview": "of data such as images, text and speech.  ## Disadvantages  - Deep learning requires large amounts of data for effective training, which can be difficult to collect.  - Training these models is computationally expensive and often requires specialized hardware like GPUs and TPUs.  - The models are co"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "e95f2cce8e8c480ca2da",
+          "source_type": "website",
+          "source_filename": "challenges-in-deep-learning-geeksforgeeks-f238ce2a6b.md",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Website/challenges-in-deep-learning-geeksforgeeks-f238ce2a6b.md",
+          "topic": "Challenges in Deep Learning - GeeksforGeeks",
+          "page_number": null,
+          "similarity": 0.624391,
+          "distance": 0.60156,
+          "keyword_group_hits": [
+            true,
+            true
+          ],
+          "keyword_group_count": 2,
+          "keyword_coverage": 1.0,
+          "source_hit": true,
+          "content_relevant": true,
+          "authoritative_relevant": true,
+          "duplicate_of_rank": null,
+          "image_count": 0,
+          "images": [],
+          "chunk_chars": 595,
+          "chunk_preview": "Despite its impressive capabilities, deep learning is not without its challenges. It includes issues such as data quality, computational demands, and model interpretability are common obstacles.  Deep learning faces significant challenges such as data quality, computational demands, and model interp"
+        }
+      ]
+    },
+    {
+      "id": "Q03",
+      "category": "fundamentals",
+      "query": "What is representation learning?",
+      "notes": "Expect an explanation of learned features rather than hand-engineered features.",
+      "status": "ok",
+      "count": 5,
+      "metrics": {
+        "top1_authoritative_relevant": true,
+        "top1_content_relevant": true,
+        "any_authoritative_relevant_at_5": true,
+        "any_content_relevant_at_5": true,
+        "source_hit_at_1": true,
+        "source_hit_at_5": true,
+        "first_authoritative_rank": 1,
+        "first_content_rank": 1,
+        "authoritative_relevant_at_5": 5,
+        "content_relevant_at_5": 5,
+        "average_keyword_coverage": 1.0,
+        "duplicate_pairs": 0,
+        "same_page_groups": 0,
+        "image_linked_results": 2,
+        "image_files_missing": 0
+      },
+      "issues": [],
+      "results": [
+        {
+          "rank": 1,
+          "chunk_id": "30031bed5f02e035a4f7",
+          "source_type": "book",
+          "source_filename": "Deep Learning Book 2.pdf",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Books/Deep Learning Book 2.pdf",
+          "topic": "Deep Learning (Nirali, AI & Data Science, Sem VIII)",
+          "page_number": 5,
+          "similarity": 0.675496,
+          "distance": 0.480394,
+          "keyword_group_hits": [
+            true,
+            true
+          ],
+          "keyword_group_count": 2,
+          "keyword_coverage": 1.0,
+          "source_hit": true,
+          "content_relevant": true,
+          "authoritative_relevant": true,
+          "duplicate_of_rank": null,
+          "image_count": 1,
+          "images": [
+            {
+              "asset_path": "data/rag_assets/IT/BE/Sem-7/Deep Learning/Deep Learning Book 2/Deep Learning Book 2-p0005-img01-38303eef657f.jpeg",
+              "page_number": 5,
+              "width": 2040,
+              "height": 1530,
+              "exists": true
+            }
+          ],
+          "chunk_chars": 326,
+          "chunk_preview": "Representation learning works by reducing high- dimensional data to low-dimensional data Taking it easier to discover patterns and anomalies while also providing a better understanding of the data's overall behaviour.  Basically, Machine learning tasks such as classification frequently demand input "
+        },
+        {
+          "rank": 2,
+          "chunk_id": "7a4f1f622c17a728335d",
+          "source_type": "book",
+          "source_filename": "Deep Learning Book 1.pdf",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Books/Deep Learning Book 1.pdf",
+          "topic": "Deep Learning",
+          "page_number": 547,
+          "similarity": 0.66167,
+          "distance": 0.511327,
+          "keyword_group_hits": [
+            true,
+            true
+          ],
+          "keyword_group_count": 2,
+          "keyword_coverage": 1.0,
+          "source_hit": true,
+          "content_relevant": true,
+          "authoritative_relevant": true,
+          "duplicate_of_rank": null,
+          "image_count": 0,
+          "images": [],
+          "chunk_chars": 520,
+          "chunk_preview": "CHAPTER 15. REPRESENTATION LEARNING the idea that the choice of initial parameters for a deep neural network can have a signiﬁcant regularizing eﬀect on the model (and, to a lesser extent, that it can improve optimization). Second, it makes use of the more general idea that learning about the input "
+        },
+        {
+          "rank": 3,
+          "chunk_id": "79f0d4e6ddb0f5cf00f3",
+          "source_type": "book",
+          "source_filename": "Deep Learning Book 1.pdf",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Books/Deep Learning Book 1.pdf",
+          "topic": "Deep Learning",
+          "page_number": 543,
+          "similarity": 0.653689,
+          "distance": 0.52978,
+          "keyword_group_hits": [
+            true,
+            true
+          ],
+          "keyword_group_count": 2,
+          "keyword_coverage": 1.0,
+          "source_hit": true,
+          "content_relevant": true,
+          "authoritative_relevant": true,
+          "duplicate_of_rank": null,
+          "image_count": 0,
+          "images": [],
+          "chunk_chars": 548,
+          "chunk_preview": "CHAPTER 15. REPRESENTATION LEARNING another? Generally speaking, a good representation is one that makes a subsequent learning task easier. The choice of representation will usually depend on the choice of the subsequent learning task. We can think of feedforward networks trained by supervised learn"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "12655c100b244ff02321",
+          "source_type": "book",
+          "source_filename": "Deep Learning Book 1.pdf",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Books/Deep Learning Book 1.pdf",
+          "topic": "Deep Learning",
+          "page_number": 542,
+          "similarity": 0.650394,
+          "distance": 0.53753,
+          "keyword_group_hits": [
+            true,
+            true
+          ],
+          "keyword_group_count": 2,
+          "keyword_coverage": 1.0,
+          "source_hit": true,
+          "content_relevant": true,
+          "authoritative_relevant": true,
+          "duplicate_of_rank": null,
+          "image_count": 0,
+          "images": [],
+          "chunk_chars": 596,
+          "chunk_preview": "Finally, we step back and argue about the reasons for the success of representation learning, starting with the theoretical advantages of distributed representations (Hinton 1986 et al., ) and deep representations and ending with the more general idea of underlying assumptions about the data generat"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "92a7cd5c76751b1b3a8d",
+          "source_type": "book",
+          "source_filename": "Deep Learning Book 2.pdf",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Books/Deep Learning Book 2.pdf",
+          "topic": "Deep Learning (Nirali, AI & Data Science, Sem VIII)",
+          "page_number": 6,
+          "similarity": 0.631366,
+          "distance": 0.583868,
+          "keyword_group_hits": [
+            true,
+            true
+          ],
+          "keyword_group_count": 2,
+          "keyword_coverage": 1.0,
+          "source_hit": true,
+          "content_relevant": true,
+          "authoritative_relevant": true,
+          "duplicate_of_rank": null,
+          "image_count": 1,
+          "images": [
+            {
+              "asset_path": "data/rag_assets/IT/BE/Sem-7/Deep Learning/Deep Learning Book 2/Deep Learning Book 2-p0006-img01-e64678f059db.jpeg",
+              "page_number": 6,
+              "width": 2040,
+              "height": 1530,
+              "exists": true
+            }
+          ],
+          "chunk_chars": 585,
+          "chunk_preview": "DEEP LEARNING  computationally which  motivates representation learning.  convenient to process * Real-world data such as photos, video and sensor data,  has resi: define  attempts to certain qualities  | algorithmically. * An approach is to examine the data for such traits or | representations rath"
+        }
+      ]
+    },
+    {
+      "id": "Q04",
+      "category": "neural_networks",
+      "query": "How does a perceptron work and what are its limitations?",
+      "notes": "Expect the weighted-sum threshold rule and at least one limitation such as linear separability.",
+      "status": "ok",
+      "count": 5,
+      "metrics": {
+        "top1_authoritative_relevant": true,
+        "top1_content_relevant": true,
+        "any_authoritative_relevant_at_5": true,
+        "any_content_relevant_at_5": true,
+        "source_hit_at_1": true,
+        "source_hit_at_5": true,
+        "first_authoritative_rank": 1,
+        "first_content_rank": 1,
+        "authoritative_relevant_at_5": 4,
+        "content_relevant_at_5": 4,
+        "average_keyword_coverage": 0.9,
+        "duplicate_pairs": 0,
+        "same_page_groups": 0,
+        "image_linked_results": 2,
+        "image_files_missing": 0
+      },
+      "issues": [
+        {
+          "type": "source_hit_chunk_off_topic",
+          "message": "Expected source appeared, but the chunk did not satisfy the concept groups.",
+          "rank": 5,
+          "source_filename": "Deep Learning Book 3.pdf",
+          "page_number": 188,
+          "keyword_group_hits": [
+            true,
+            false
+          ]
+        },
+        {
+          "type": "very_short_chunk",
+          "message": "Top-5 chunk is shorter than 80 characters and is likely a heading or fragment.",
+          "rank": 5,
+          "source_filename": "Deep Learning Book 3.pdf",
+          "page_number": 188,
+          "chunk_chars": 37,
+          "chunk_preview": "170 Chapter 4. Multilayer Perceptrons"
+        }
+      ],
+      "results": [
+        {
+          "rank": 1,
+          "chunk_id": "89a2f12fcb785d6639c5",
+          "source_type": "website",
+          "source_filename": "deep-learning-interview-questions-geeksforgeeks-e99f889e6c.md",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Website/deep-learning-interview-questions-geeksforgeeks-e99f889e6c.md",
+          "topic": "Deep Learning Interview Questions - GeeksforGeeks",
+          "page_number": null,
+          "similarity": 0.587945,
+          "distance": 0.700839,
+          "keyword_group_hits": [
+            true,
+            true
+          ],
+          "keyword_group_count": 2,
+          "keyword_coverage": 1.0,
+          "source_hit": true,
+          "content_relevant": true,
+          "authoritative_relevant": true,
+          "duplicate_of_rank": null,
+          "image_count": 0,
+          "images": [],
+          "chunk_chars": 470,
+          "chunk_preview": "- If the output crosses a certain threshold, the perceptron outputs one class or otherwise, it outputs the other class.  Formula:  y = f\\Big(\\sum (w_i \\cdot x_i) + b\\Big)  where f is the activation function, x_i ​ are inputs, w_i ​ are weights and b is bias.  Example: Used for simple problems like c"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "ca4273bfdde4fada0e94",
+          "source_type": "book",
+          "source_filename": "Deep Learning Book 2.pdf",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Books/Deep Learning Book 2.pdf",
+          "topic": "Deep Learning (Nirali, AI & Data Science, Sem VIII)",
+          "page_number": 21,
+          "similarity": 0.58487,
+          "distance": 0.709781,
+          "keyword_group_hits": [
+            true,
+            true
+          ],
+          "keyword_group_count": 2,
+          "keyword_coverage": 1.0,
+          "source_hit": true,
+          "content_relevant": true,
+          "authoritative_relevant": true,
+          "duplicate_of_rank": null,
+          "image_count": 1,
+          "images": [
+            {
+              "asset_path": "data/rag_assets/IT/BE/Sem-7/Deep Learning/Deep Learning Book 2/Deep Learning Book 2-p0021-img01-6c8cab9a6490.jpeg",
+              "page_number": 21,
+              "width": 2040,
+              "height": 1530,
+              "exists": true
+            }
+          ],
+          "chunk_chars": 576,
+          "chunk_preview": "component of perceptron which accep  | proportional to the strength of the associated input neuro, | 9  in deciding the output. Further, Bias can’ be considered  t help t  determine whether the neuron will fire or not. Activatior Function can be considered primarily as a step function  Sigmoid funct"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "8ba9fac845c87de36b48",
+          "source_type": "book",
+          "source_filename": "Deep Learning Book 2.pdf",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Books/Deep Learning Book 2.pdf",
+          "topic": "Deep Learning (Nirali, AI & Data Science, Sem VIII)",
+          "page_number": 22,
+          "similarity": 0.568266,
+          "distance": 0.759738,
+          "keyword_group_hits": [
+            true,
+            true
+          ],
+          "keyword_group_count": 2,
+          "keyword_coverage": 1.0,
+          "source_hit": true,
+          "content_relevant": true,
+          "authoritative_relevant": true,
+          "duplicate_of_rank": null,
+          "image_count": 1,
+          "images": [
+            {
+              "asset_path": "data/rag_assets/IT/BE/Sem-7/Deep Learning/Deep Learning Book 2/Deep Learning Book 2-p0022-img01-f358f630e37c.jpeg",
+              "page_number": 22,
+              "width": 2040,
+              "height": 1530,
+              "exists": true
+            }
+          ],
+          "chunk_chars": 496,
+          "chunk_preview": "ith input features, a, 214) 0 Perceptron model implements 3 { nd ended on the input layer | the decision is made whether the neuron is fired oF yoy As bi Y= Otway + Wrer + 1. + Wie + bY oe re gcnulttlavered’ perceptron model _h as | fies a step rule to ¢} res. nsidered as multi! le hay | * The activ"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "3f48f9a69ddb136f87e0",
+          "source_type": "website",
+          "source_filename": "deep-learning-interview-questions-geeksforgeeks-e99f889e6c.md",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Website/deep-learning-interview-questions-geeksforgeeks-e99f889e6c.md",
+          "topic": "Deep Learning Interview Questions - GeeksforGeeks",
+          "page_number": null,
+          "similarity": 0.564382,
+          "distance": 0.771851,
+          "keyword_group_hits": [
+            true,
+            true
+          ],
+          "keyword_group_count": 2,
+          "keyword_coverage": 1.0,
+          "source_hit": true,
+          "content_relevant": true,
+          "authoritative_relevant": true,
+          "duplicate_of_rank": null,
+          "image_count": 0,
+          "images": [],
+          "chunk_chars": 521,
+          "chunk_preview": "- It is typically paired with Categorical Cross-Entropy Loss.  - Goal: Predict the most likely class among multiple mutually exclusive classes.  ### 10. What is a Perceptron or a Single Layer Neural Network?  A Perceptron is the simplest type of artificial neural network model, introduced by Frank R"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "2765a770627530d39323",
+          "source_type": "book",
+          "source_filename": "Deep Learning Book 3.pdf",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Books/Deep Learning Book 3.pdf",
+          "topic": "Dive into Deep Learning",
+          "page_number": 188,
+          "similarity": 0.561356,
+          "distance": 0.781401,
+          "keyword_group_hits": [
+            true,
+            false
+          ],
+          "keyword_group_count": 1,
+          "keyword_coverage": 0.5,
+          "source_hit": true,
+          "content_relevant": false,
+          "authoritative_relevant": false,
+          "duplicate_of_rank": null,
+          "image_count": 0,
+          "images": [],
+          "chunk_chars": 37,
+          "chunk_preview": "170 Chapter 4. Multilayer Perceptrons"
+        }
+      ]
+    },
+    {
+      "id": "Q05",
+      "category": "neural_networks",
+      "query": "Explain activation functions and their role in neural networks.",
+      "notes": "Expect the non-linearity rationale and examples of activation functions.",
+      "status": "ok",
+      "count": 5,
+      "metrics": {
+        "top1_authoritative_relevant": true,
+        "top1_content_relevant": true,
+        "any_authoritative_relevant_at_5": true,
+        "any_content_relevant_at_5": true,
+        "source_hit_at_1": true,
+        "source_hit_at_5": true,
+        "first_authoritative_rank": 1,
+        "first_content_rank": 1,
+        "authoritative_relevant_at_5": 3,
+        "content_relevant_at_5": 4,
+        "average_keyword_coverage": 0.9,
+        "duplicate_pairs": 0,
+        "same_page_groups": 0,
+        "image_linked_results": 1,
+        "image_files_missing": 0
+      },
+      "issues": [
+        {
+          "type": "source_hit_chunk_off_topic",
+          "message": "Expected source appeared, but the chunk did not satisfy the concept groups.",
+          "rank": 5,
+          "source_filename": "deep-learning-interview-questions-geeksforgeeks-e99f889e6c.md",
+          "page_number": null,
+          "keyword_group_hits": [
+            true,
+            false
+          ]
+        }
+      ],
+      "results": [
+        {
+          "rank": 1,
+          "chunk_id": "32dc47d624bcf46ae767",
+          "source_type": "book",
+          "source_filename": "Deep Learning Book 2.pdf",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Books/Deep Learning Book 2.pdf",
+          "topic": "Deep Learning (Nirali, AI & Data Science, Sem VIII)",
+          "page_number": 15,
+          "similarity": 0.642247,
+          "distance": 0.557034,
+          "keyword_group_hits": [
+            true,
+            true
+          ],
+          "keyword_group_count": 2,
+          "keyword_coverage": 1.0,
+          "source_hit": true,
+          "content_relevant": true,
+          "authoritative_relevant": true,
+          "duplicate_of_rank": null,
+          "image_count": 1,
+          "images": [
+            {
+              "asset_path": "data/rag_assets/IT/BE/Sem-7/Deep Learning/Deep Learning Book 2/Deep Learning Book 2-p0015-img01-3ad71f5a09b8.jpeg",
+              "page_number": 15,
+              "width": 2040,
+              "height": 1530,
+              "exists": true
+            }
+          ],
+          "chunk_chars": 529,
+          "chunk_preview": "Of the task and the Nature of the data. Activation Function Training and Backpropagation i The activation function introduces non-linearity to the Training a neural network involves adjusting the weights network, enabling it to learn and represent complex | and biases associated with hidden units to"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "c228081d33c93a8d651d",
+          "source_type": "website",
+          "source_filename": "introduction-to-neural-networks-geeksforgeeks-2f1cc58637.md",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Website/introduction-to-neural-networks-geeksforgeeks-2f1cc58637.md",
+          "topic": "Introduction To Neural Networks - GeeksforGeeks",
+          "page_number": null,
+          "similarity": 0.638599,
+          "distance": 0.565927,
+          "keyword_group_hits": [
+            true,
+            true
+          ],
+          "keyword_group_count": 2,
+          "keyword_coverage": 1.0,
+          "source_hit": true,
+          "content_relevant": true,
+          "authoritative_relevant": true,
+          "duplicate_of_rank": null,
+          "image_count": 0,
+          "images": [],
+          "chunk_chars": 596,
+          "chunk_preview": "The activation function is crucial because it introduces non-linearity into the system, enabling the network to learn more complex patterns. Popular activation functions include ReLU, sigmoid and tanh.  ### 2. Backpropagation  After forward propagation, the network evaluates its performance using a "
+        },
+        {
+          "rank": 3,
+          "chunk_id": "0ec62d6ea56a8fd5c585",
+          "source_type": "website",
+          "source_filename": "deep-learning-interview-questions-geeksforgeeks-e99f889e6c.md",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Website/deep-learning-interview-questions-geeksforgeeks-e99f889e6c.md",
+          "topic": "Deep Learning Interview Questions - GeeksforGeeks",
+          "page_number": null,
+          "similarity": 0.613304,
+          "distance": 0.630512,
+          "keyword_group_hits": [
+            true,
+            true
+          ],
+          "keyword_group_count": 2,
+          "keyword_coverage": 1.0,
+          "source_hit": true,
+          "content_relevant": true,
+          "authoritative_relevant": true,
+          "duplicate_of_rank": null,
+          "image_count": 0,
+          "images": [],
+          "chunk_chars": 511,
+          "chunk_preview": "- The activation function is applied to this value.  - It introduces non-linearity, which allows the network to learn complex patterns instead of just simple linear relationships.  Common Activation Functions:  - Sigmoid: Outputs values between 0 and 1 (useful for probabilities).  - ReLU (Rectified "
+        },
+        {
+          "rank": 4,
+          "chunk_id": "bcc3dba6053c590be902",
+          "source_type": "website",
+          "source_filename": "weights-and-bias-in-neural-networks-geeksforgeeks-8d081cedfd.md",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Website/weights-and-bias-in-neural-networks-geeksforgeeks-8d081cedfd.md",
+          "topic": "Weights and Bias in Neural Networks - GeeksforGeeks",
+          "page_number": null,
+          "similarity": 0.594386,
+          "distance": 0.682409,
+          "keyword_group_hits": [
+            true,
+            true
+          ],
+          "keyword_group_count": 2,
+          "keyword_coverage": 1.0,
+          "source_hit": false,
+          "content_relevant": true,
+          "authoritative_relevant": false,
+          "duplicate_of_rank": null,
+          "image_count": 0,
+          "images": [],
+          "chunk_chars": 554,
+          "chunk_preview": "- Weighted Sum: Each neuron multiplies inputs with their weights and adds them to calculate a total value, showing the importance of each input.  - Adding Biases: A bias is added to this value to shift the output and help the model learn better patterns.  - Activation Function: The result is passed "
+        },
+        {
+          "rank": 5,
+          "chunk_id": "55d2a653e097dd14fb3f",
+          "source_type": "website",
+          "source_filename": "deep-learning-interview-questions-geeksforgeeks-e99f889e6c.md",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Website/deep-learning-interview-questions-geeksforgeeks-e99f889e6c.md",
+          "topic": "Deep Learning Interview Questions - GeeksforGeeks",
+          "page_number": null,
+          "similarity": 0.587608,
+          "distance": 0.701815,
+          "keyword_group_hits": [
+            true,
+            false
+          ],
+          "keyword_group_count": 1,
+          "keyword_coverage": 0.5,
+          "source_hit": true,
+          "content_relevant": false,
+          "authoritative_relevant": false,
+          "duplicate_of_rank": null,
+          "image_count": 0,
+          "images": [],
+          "chunk_chars": 577,
+          "chunk_preview": "- Orthogonal Initialization : Weights are set as a random orthogonal matrix, ensuring columns are orthonormal.  - Pretrained Initialization : Weights are initialized from a model trained on a related task (e.g., using ImageNet-pretrained CNN weights).  ### 7. What is an Activation Function and how d"
+        }
+      ]
+    },
+    {
+      "id": "Q06",
+      "category": "backpropagation",
+      "query": "How does backpropagation compute gradients in a neural network?",
+      "notes": "Expect backward error flow and gradient computation.",
+      "status": "ok",
+      "count": 5,
+      "metrics": {
+        "top1_authoritative_relevant": true,
+        "top1_content_relevant": true,
+        "any_authoritative_relevant_at_5": true,
+        "any_content_relevant_at_5": true,
+        "source_hit_at_1": true,
+        "source_hit_at_5": true,
+        "first_authoritative_rank": 1,
+        "first_content_rank": 1,
+        "authoritative_relevant_at_5": 3,
+        "content_relevant_at_5": 3,
+        "average_keyword_coverage": 0.8,
+        "duplicate_pairs": 0,
+        "same_page_groups": 1,
+        "image_linked_results": 0,
+        "image_files_missing": 0
+      },
+      "issues": [
+        {
+          "type": "same_page_crowding",
+          "message": "2 top-5 chunks come from Deep Learning Book 1.pdf, page 220.",
+          "ranks": [
+            1,
+            4
+          ]
+        },
+        {
+          "type": "source_hit_chunk_off_topic",
+          "message": "Expected source appeared, but the chunk did not satisfy the concept groups.",
+          "rank": 4,
+          "source_filename": "Deep Learning Book 1.pdf",
+          "page_number": 220,
+          "keyword_group_hits": [
+            false,
+            true
+          ]
+        },
+        {
+          "type": "source_hit_chunk_off_topic",
+          "message": "Expected source appeared, but the chunk did not satisfy the concept groups.",
+          "rank": 5,
+          "source_filename": "Deep Learning Book 1.pdf",
+          "page_number": 187,
+          "keyword_group_hits": [
+            false,
+            true
+          ]
+        }
+      ],
+      "results": [
+        {
+          "rank": 1,
+          "chunk_id": "ffc46aff65bdfe4e27da",
+          "source_type": "book",
+          "source_filename": "Deep Learning Book 1.pdf",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Books/Deep Learning Book 1.pdf",
+          "topic": "Deep Learning",
+          "page_number": 220,
+          "similarity": 0.652154,
+          "distance": 0.533381,
+          "keyword_group_hits": [
+            true,
+            true
+          ],
+          "keyword_group_count": 2,
+          "keyword_coverage": 1.0,
+          "source_hit": true,
+          "content_relevant": true,
+          "authoritative_relevant": true,
+          "duplicate_of_rank": null,
+          "image_count": 0,
+          "images": [],
+          "chunk_chars": 484,
+          "chunk_preview": "1986a backprop, allows the information from the cost to then ﬂow backwards through the network, in order to compute the gradient. Computing an analytical expression for the gradient is straightforward, but numerically evaluating such an expression can be computationally expensive. The back-propagati"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "40e91c1b2d10110677ee",
+          "source_type": "website",
+          "source_filename": "weights-and-bias-in-neural-networks-geeksforgeeks-8d081cedfd.md",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Website/weights-and-bias-in-neural-networks-geeksforgeeks-8d081cedfd.md",
+          "topic": "Weights and Bias in Neural Networks - GeeksforGeeks",
+          "page_number": null,
+          "similarity": 0.642689,
+          "distance": 0.555962,
+          "keyword_group_hits": [
+            true,
+            true
+          ],
+          "keyword_group_count": 2,
+          "keyword_coverage": 1.0,
+          "source_hit": true,
+          "content_relevant": true,
+          "authoritative_relevant": true,
+          "duplicate_of_rank": null,
+          "image_count": 0,
+          "images": [],
+          "chunk_chars": 580,
+          "chunk_preview": "### 2. Backpropagation  After making a prediction, the network evaluates how accurate it is and updates itself to improve future predictions. This process is called backpropagation.  - Error Calculation: The predicted output is compared with the actual value, and the difference is calculated as erro"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "ea3f5663a109f7bf9a13",
+          "source_type": "book",
+          "source_filename": "Deep Learning Book 3.pdf",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Books/Deep Learning Book 3.pdf",
+          "topic": "Dive into Deep Learning",
+          "page_number": 187,
+          "similarity": 0.621807,
+          "distance": 0.608216,
+          "keyword_group_hits": [
+            true,
+            true
+          ],
+          "keyword_group_count": 2,
+          "keyword_coverage": 1.0,
+          "source_hit": true,
+          "content_relevant": true,
+          "authoritative_relevant": true,
+          "duplicate_of_rank": null,
+          "image_count": 0,
+          "images": [],
+          "chunk_chars": 583,
+          "chunk_preview": "Fig. 4.7.1: Computational graph of forward propagation. 4.7.3 Backpropagation Backpropagation refers to the method of calculating the gradient of neural network parameters. In short, the method traverses the network in reverse order, from the output to the input layer, according to the chain rule fr"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "cea592e76a83fe3e8dc3",
+          "source_type": "book",
+          "source_filename": "Deep Learning Book 1.pdf",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Books/Deep Learning Book 1.pdf",
+          "topic": "Deep Learning",
+          "page_number": 220,
+          "similarity": 0.620664,
+          "distance": 0.611179,
+          "keyword_group_hits": [
+            false,
+            true
+          ],
+          "keyword_group_count": 1,
+          "keyword_coverage": 0.5,
+          "source_hit": true,
+          "content_relevant": false,
+          "authoritative_relevant": false,
+          "duplicate_of_rank": null,
+          "image_count": 0,
+          "images": [],
+          "chunk_chars": 459,
+          "chunk_preview": "Actually, back-propagation refers only to the method for computing the gradient, while another algorithm, such as stochastic gradient descent, is used to perform learning using this gradient. Furthermore, back-propagation is often misunderstood as being speciﬁc to multi- layer neural networks, but i"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "4b9344f72e0358e4865a",
+          "source_type": "book",
+          "source_filename": "Deep Learning Book 1.pdf",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Books/Deep Learning Book 1.pdf",
+          "topic": "Deep Learning",
+          "page_number": 187,
+          "similarity": 0.605617,
+          "distance": 0.651208,
+          "keyword_group_hits": [
+            false,
+            true
+          ],
+          "keyword_group_count": 1,
+          "keyword_coverage": 0.5,
+          "source_hit": true,
+          "content_relevant": false,
+          "authoritative_relevant": false,
+          "duplicate_of_rank": null,
+          "image_count": 0,
+          "images": [],
+          "chunk_chars": 476,
+          "chunk_preview": "We must also design the architecture of the network, including how many layers the network should contain, how these layers should be connected to each other, and how many units should be in each layer. Learning in deep neural networks requires computing the gradients of complicated functions. We pr"
+        }
+      ]
+    },
+    {
+      "id": "Q07",
+      "category": "backpropagation",
+      "query": "What is the chain rule and how is it used in backpropagation?",
+      "notes": "Expect the chain rule to be named explicitly.",
+      "status": "ok",
+      "count": 5,
+      "metrics": {
+        "top1_authoritative_relevant": true,
+        "top1_content_relevant": true,
+        "any_authoritative_relevant_at_5": true,
+        "any_content_relevant_at_5": true,
+        "source_hit_at_1": true,
+        "source_hit_at_5": true,
+        "first_authoritative_rank": 1,
+        "first_content_rank": 1,
+        "authoritative_relevant_at_5": 4,
+        "content_relevant_at_5": 4,
+        "average_keyword_coverage": 0.9,
+        "duplicate_pairs": 0,
+        "same_page_groups": 0,
+        "image_linked_results": 0,
+        "image_files_missing": 0
+      },
+      "issues": [
+        {
+          "type": "source_hit_chunk_off_topic",
+          "message": "Expected source appeared, but the chunk did not satisfy the concept groups.",
+          "rank": 5,
+          "source_filename": "Deep Learning Book 1.pdf",
+          "page_number": 223,
+          "keyword_group_hits": [
+            false,
+            true
+          ]
+        }
+      ],
+      "results": [
+        {
+          "rank": 1,
+          "chunk_id": "ea3f5663a109f7bf9a13",
+          "source_type": "book",
+          "source_filename": "Deep Learning Book 3.pdf",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Books/Deep Learning Book 3.pdf",
+          "topic": "Dive into Deep Learning",
+          "page_number": 187,
+          "similarity": 0.632103,
+          "distance": 0.582021,
+          "keyword_group_hits": [
+            true,
+            true
+          ],
+          "keyword_group_count": 2,
+          "keyword_coverage": 1.0,
+          "source_hit": true,
+          "content_relevant": true,
+          "authoritative_relevant": true,
+          "duplicate_of_rank": null,
+          "image_count": 0,
+          "images": [],
+          "chunk_chars": 583,
+          "chunk_preview": "Fig. 4.7.1: Computational graph of forward propagation. 4.7.3 Backpropagation Backpropagation refers to the method of calculating the gradient of neural network parameters. In short, the method traverses the network in reverse order, from the output to the input layer, according to the chain rule fr"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "2bb8e15b39bf74a70805",
+          "source_type": "book",
+          "source_filename": "Deep Learning Book 1.pdf",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Books/Deep Learning Book 1.pdf",
+          "topic": "Deep Learning",
+          "page_number": 224,
+          "similarity": 0.606725,
+          "distance": 0.648192,
+          "keyword_group_hits": [
+            true,
+            true
+          ],
+          "keyword_group_count": 2,
+          "keyword_coverage": 1.0,
+          "source_hit": true,
+          "content_relevant": true,
+          "authoritative_relevant": true,
+          "duplicate_of_rank": null,
+          "image_count": 0,
+          "images": [],
+          "chunk_chars": 476,
+          "chunk_preview": "We ﬁrst begin by a version of the back-propagation algorithm that speciﬁes the actual gradient computation directly (algorithm along with algorithm for the 6.2 6.1 associated forward computation), in the order it will actually be done and according to the recursive application of chain rule. One cou"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "330220649934824593cc",
+          "source_type": "book",
+          "source_filename": "Deep Learning Book 1.pdf",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Books/Deep Learning Book 1.pdf",
+          "topic": "Deep Learning",
+          "page_number": 232,
+          "similarity": 0.595756,
+          "distance": 0.678541,
+          "keyword_group_hits": [
+            true,
+            true
+          ],
+          "keyword_group_count": 2,
+          "keyword_coverage": 1.0,
+          "source_hit": true,
+          "content_relevant": true,
+          "authoritative_relevant": true,
+          "duplicate_of_rank": null,
+          "image_count": 0,
+          "images": [],
+          "chunk_chars": 569,
+          "chunk_preview": "The back-propagation algorithm itself does not need to know any diﬀerentiation rules. It only needs to call each operation’s bprop rules with the right arguments. Formally, op bprop inputs . ( , , X G) must return  i (∇Xop f inputs . ( ) i) Gi, (6.54) which is just an implementation of the chain ru"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "ae68c5bb57fbe3494c9e",
+          "source_type": "book",
+          "source_filename": "Deep Learning Book 3.pdf",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Books/Deep Learning Book 3.pdf",
+          "topic": "Dive into Deep Learning",
+          "page_number": 352,
+          "similarity": 0.594448,
+          "distance": 0.682232,
+          "keyword_group_hits": [
+            true,
+            true
+          ],
+          "keyword_group_count": 2,
+          "keyword_coverage": 1.0,
+          "source_hit": true,
+          "content_relevant": true,
+          "authoritative_relevant": true,
+          "duplicate_of_rank": null,
+          "image_count": 0,
+          "images": [],
+          "chunk_chars": 587,
+          "chunk_preview": "After all, we are still merely applying the chain rule to compute gradients. Nonetheless, it is worth while reviewing backprop- agation (Section 4.7) again. Forward propagation in a recurrent neural network is relatively straightforward. Backpropagation through time is actually a specific applicatio"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "69366f6838e6fe4d537a",
+          "source_type": "book",
+          "source_filename": "Deep Learning Book 1.pdf",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Books/Deep Learning Book 1.pdf",
+          "topic": "Deep Learning",
+          "page_number": 223,
+          "similarity": 0.592129,
+          "distance": 0.68882,
+          "keyword_group_hits": [
+            false,
+            true
+          ],
+          "keyword_group_count": 1,
+          "keyword_coverage": 0.5,
+          "source_hit": true,
+          "content_relevant": false,
+          "authoritative_relevant": false,
+          "duplicate_of_rank": null,
+          "image_count": 0,
+          "images": [],
+          "chunk_chars": 529,
+          "chunk_preview": "CHAPTER 6. DEEP FEEDFORWARD NETWORKS g maps from Rm to Rn, and f maps from Rn to R. If y = g(x) and z = f(y), then ∂z ∂xi =  j ∂z ∂yj ∂yj ∂xi . (6.45) In vector notation, this may be equivalently written as ∇xz = ∂y ∂x  ∇y z, (6.46) where ∂y ∂x is the Jacobian matrix of . n m × g From this we se"
+        }
+      ]
+    },
+    {
+      "id": "Q08",
+      "category": "optimization",
+      "query": "Explain stochastic gradient descent and its variants.",
+      "notes": "A heading-only chunk should not count as a strong result.",
+      "status": "ok",
+      "count": 5,
+      "metrics": {
+        "top1_authoritative_relevant": false,
+        "top1_content_relevant": false,
+        "any_authoritative_relevant_at_5": true,
+        "any_content_relevant_at_5": true,
+        "source_hit_at_1": true,
+        "source_hit_at_5": true,
+        "first_authoritative_rank": 4,
+        "first_content_rank": 4,
+        "authoritative_relevant_at_5": 2,
+        "content_relevant_at_5": 2,
+        "average_keyword_coverage": 0.6,
+        "duplicate_pairs": 0,
+        "same_page_groups": 0,
+        "image_linked_results": 1,
+        "image_files_missing": 0
+      },
+      "issues": [
+        {
+          "type": "top1_not_authoritative_relevant",
+          "message": "Top-1 chunk is not from an expected source with the required concepts.",
+          "top1_source": "Deep Learning Book 3.pdf",
+          "top1_page": 438,
+          "top1_keyword_groups": [
+            true,
+            false
+          ],
+          "first_authoritative_rank": 4,
+          "first_content_rank": 4
+        },
+        {
+          "type": "source_hit_chunk_off_topic",
+          "message": "Expected source appeared, but the chunk did not satisfy the concept groups.",
+          "rank": 1,
+          "source_filename": "Deep Learning Book 3.pdf",
+          "page_number": 438,
+          "keyword_group_hits": [
+            true,
+            false
+          ]
+        },
+        {
+          "type": "source_hit_chunk_off_topic",
+          "message": "Expected source appeared, but the chunk did not satisfy the concept groups.",
+          "rank": 2,
+          "source_filename": "Deep Learning Book 3.pdf",
+          "page_number": 449,
+          "keyword_group_hits": [
+            true,
+            false
+          ]
+        },
+        {
+          "type": "very_short_chunk",
+          "message": "Top-5 chunk is shorter than 80 characters and is likely a heading or fragment.",
+          "rank": 2,
+          "source_filename": "Deep Learning Book 3.pdf",
+          "page_number": 449,
+          "chunk_chars": 31,
+          "chunk_preview": "Stochastic Gradient Descent 431"
+        },
+        {
+          "type": "source_hit_chunk_off_topic",
+          "message": "Expected source appeared, but the chunk did not satisfy the concept groups.",
+          "rank": 3,
+          "source_filename": "Deep Learning Book 2.pdf",
+          "page_number": 17,
+          "keyword_group_hits": [
+            false,
+            false
+          ]
+        }
+      ],
+      "results": [
+        {
+          "rank": 1,
+          "chunk_id": "ad311fa6813b4edafbb4",
+          "source_type": "book",
+          "source_filename": "Deep Learning Book 3.pdf",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Books/Deep Learning Book 3.pdf",
+          "topic": "Dive into Deep Learning",
+          "page_number": 438,
+          "similarity": 0.68156,
+          "distance": 0.467222,
+          "keyword_group_hits": [
+            true,
+            false
+          ],
+          "keyword_group_count": 1,
+          "keyword_coverage": 0.5,
+          "source_hit": true,
+          "content_relevant": false,
+          "authoritative_relevant": false,
+          "duplicate_of_rank": null,
+          "image_count": 0,
+          "images": [],
+          "chunk_chars": 541,
+          "chunk_preview": "11.3 Gradient Descent In this section we are going to introduce the basic concepts underlying gradient descent. This is brief by necessity. See e.g., (Boyd & Vandenberghe, 2004) for an in-depth introduction to convex optimization. Although the latter is rarely used directly in deep learning, an unde"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "a6147e5fd97f262d56b5",
+          "source_type": "book",
+          "source_filename": "Deep Learning Book 3.pdf",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Books/Deep Learning Book 3.pdf",
+          "topic": "Dive into Deep Learning",
+          "page_number": 449,
+          "similarity": 0.651655,
+          "distance": 0.534555,
+          "keyword_group_hits": [
+            true,
+            false
+          ],
+          "keyword_group_count": 1,
+          "keyword_coverage": 0.5,
+          "source_hit": true,
+          "content_relevant": false,
+          "authoritative_relevant": false,
+          "duplicate_of_rank": null,
+          "image_count": 0,
+          "images": [],
+          "chunk_chars": 31,
+          "chunk_preview": "Stochastic Gradient Descent 431"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "1de698088d2bf0dd11fd",
+          "source_type": "book",
+          "source_filename": "Deep Learning Book 2.pdf",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Books/Deep Learning Book 2.pdf",
+          "topic": "Deep Learning (Nirali, AI & Data Science, Sem VIII)",
+          "page_number": 17,
+          "similarity": 0.640575,
+          "distance": 0.561098,
+          "keyword_group_hits": [
+            false,
+            false
+          ],
+          "keyword_group_count": 0,
+          "keyword_coverage": 0.0,
+          "source_hit": true,
+          "content_relevant": false,
+          "authoritative_relevant": false,
+          "duplicate_of_rank": null,
+          "image_count": 1,
+          "images": [
+            {
+              "asset_path": "data/rag_assets/IT/BE/Sem-7/Deep Learning/Deep Learning Book 2/Deep Learning Book 2-p0017-img01-3ccadc186aad.jpeg",
+              "page_number": 17,
+              "width": 2040,
+              "height": 1530,
+              "exists": true
+            }
+          ],
+          "chunk_chars": 149,
+          "chunk_preview": "gradient  learning  omputational  descent methods  when dealing Machine learning proje  hence the term descent,  “stochastic”  'N stochastic gradient"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "60ff28ce982adb34b373",
+          "source_type": "book",
+          "source_filename": "Deep Learning Book 1.pdf",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Books/Deep Learning Book 1.pdf",
+          "topic": "Deep Learning",
+          "page_number": 168,
+          "similarity": 0.632652,
+          "distance": 0.580648,
+          "keyword_group_hits": [
+            true,
+            true
+          ],
+          "keyword_group_count": 2,
+          "keyword_coverage": 1.0,
+          "source_hit": true,
+          "content_relevant": true,
+          "authoritative_relevant": true,
+          "duplicate_of_rank": null,
+          "image_count": 0,
+          "images": [],
+          "chunk_chars": 595,
+          "chunk_preview": "The insight of stochastic gradient descent is that the gradient is an expectation. The expectation may be approximately estimated using a small set of samples. Speciﬁcally, on each step of the algorithm, we can sample a minibatch of examples B = {x(1), . . . , x(m)} drawn uniformly from the trainin"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "b8c481388aff9caa3604",
+          "source_type": "book",
+          "source_filename": "Deep Learning Book 1.pdf",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Books/Deep Learning Book 1.pdf",
+          "topic": "Deep Learning",
+          "page_number": 297,
+          "similarity": 0.622451,
+          "distance": 0.606552,
+          "keyword_group_hits": [
+            true,
+            true
+          ],
+          "keyword_group_count": 2,
+          "keyword_coverage": 1.0,
+          "source_hit": true,
+          "content_relevant": true,
+          "authoritative_relevant": true,
+          "duplicate_of_rank": null,
+          "image_count": 0,
+          "images": [],
+          "chunk_chars": 573,
+          "chunk_preview": "The fact that stochastic gradient descent minimizes generalization error is easiest to see in the online learning case, where examples or minibatches are drawn from a stream of data. In other words, instead of receiving a ﬁxed-size training set, the learner is similar to a living being who sees a ne"
+        }
+      ]
+    },
+    {
+      "id": "Q09",
+      "category": "optimization",
+      "query": "What are momentum, RMSProp, and Adam used for?",
+      "notes": "Expect at least two of the three named optimizers and an optimization purpose.",
+      "status": "ok",
+      "count": 5,
+      "metrics": {
+        "top1_authoritative_relevant": true,
+        "top1_content_relevant": true,
+        "any_authoritative_relevant_at_5": true,
+        "any_content_relevant_at_5": true,
+        "source_hit_at_1": true,
+        "source_hit_at_5": true,
+        "first_authoritative_rank": 1,
+        "first_content_rank": 1,
+        "authoritative_relevant_at_5": 5,
+        "content_relevant_at_5": 5,
+        "average_keyword_coverage": 1.0,
+        "duplicate_pairs": 0,
+        "same_page_groups": 0,
+        "image_linked_results": 0,
+        "image_files_missing": 0
+      },
+      "issues": [],
+      "results": [
+        {
+          "rank": 1,
+          "chunk_id": "ca44d34e1ed5315999cc",
+          "source_type": "book",
+          "source_filename": "Deep Learning Book 1.pdf",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Books/Deep Learning Book 1.pdf",
+          "topic": "Deep Learning",
+          "page_number": 324,
+          "similarity": 0.679983,
+          "distance": 0.470626,
+          "keyword_group_hits": [
+            true,
+            true,
+            true
+          ],
+          "keyword_group_count": 3,
+          "keyword_coverage": 1.0,
+          "source_hit": true,
+          "content_relevant": true,
+          "authoritative_relevant": true,
+          "duplicate_of_rank": null,
+          "image_count": 0,
+          "images": [],
+          "chunk_chars": 582,
+          "chunk_preview": "The name “Adam” derives from 8.7 the phrase “adaptive moments.” In the context of the earlier algorithms, it is perhaps best seen as a variant on the combination of RMSProp and momentum with a few important distinctions. First, in Adam, momentum is incorporated directly as an estimate of the ﬁrst or"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "cc850128343fb9e78395",
+          "source_type": "website",
+          "source_filename": "introduction-to-adam-optimizer-geeksforgeeks-42c31504a5.md",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Website/introduction-to-adam-optimizer-geeksforgeeks-42c31504a5.md",
+          "topic": "Introduction To Adam Optimizer - GeeksforGeeks",
+          "page_number": null,
+          "similarity": 0.584739,
+          "distance": 0.710165,
+          "keyword_group_hits": [
+            true,
+            true,
+            true
+          ],
+          "keyword_group_count": 3,
+          "keyword_coverage": 1.0,
+          "source_hit": true,
+          "content_relevant": true,
+          "authoritative_relevant": true,
+          "duplicate_of_rank": null,
+          "image_count": 0,
+          "images": [],
+          "chunk_chars": 537,
+          "chunk_preview": "- ϵ is a small constant (e.g., 10^{-8} ) added to prevent division by zero  ## Combining Momentum and RMSprop to form Adam Optimizer  Adam optimizer combines the momentum and RMSprop techniques to provide a more balanced and efficient optimization process. The key equations governing Adam are as fol"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "c142c62f4a261f5046b4",
+          "source_type": "website",
+          "source_filename": "introduction-to-adam-optimizer-geeksforgeeks-42c31504a5.md",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Website/introduction-to-adam-optimizer-geeksforgeeks-42c31504a5.md",
+          "topic": "Introduction To Adam Optimizer - GeeksforGeeks",
+          "page_number": null,
+          "similarity": 0.557534,
+          "distance": 0.793612,
+          "keyword_group_hits": [
+            true,
+            true,
+            true
+          ],
+          "keyword_group_count": 3,
+          "keyword_coverage": 1.0,
+          "source_hit": true,
+          "content_relevant": true,
+          "authoritative_relevant": true,
+          "duplicate_of_rank": null,
+          "image_count": 0,
+          "images": [],
+          "chunk_chars": 575,
+          "chunk_preview": "It works well with large datasets and complex models because it uses memory efficiently and adapts the learning rate for each parameter automatically.  ## Working of Adam Optimizer  Adam combines two optimization techniques, Momentum and RMSProp, to achieve faster and more stable training.  ### 1. M"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "3b20098f7343dc2b8618",
+          "source_type": "book",
+          "source_filename": "Deep Learning Book 1.pdf",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Books/Deep Learning Book 1.pdf",
+          "topic": "Deep Learning",
+          "page_number": 325,
+          "similarity": 0.54659,
+          "distance": 0.829526,
+          "keyword_group_hits": [
+            true,
+            true,
+            true
+          ],
+          "keyword_group_count": 3,
+          "keyword_coverage": 1.0,
+          "source_hit": true,
+          "content_relevant": true,
+          "authoritative_relevant": true,
+          "duplicate_of_rank": null,
+          "image_count": 0,
+          "images": [],
+          "chunk_chars": 486,
+          "chunk_preview": "( 1 √ δ+r applied element-wise) Apply update: θ θ θ ← + ∆ end while bias corrections to the estimates of both the ﬁrst-order moments (the momentum term) and the (uncentered) second-order moments to account for their initialization at the origin (see algorithm ). RMSProp also incorporates an estimate"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "cba5d8df8950c261a292",
+          "source_type": "book",
+          "source_filename": "Deep Learning Book 3.pdf",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Books/Deep Learning Book 3.pdf",
+          "topic": "Dive into Deep Learning",
+          "page_number": 486,
+          "similarity": 0.530403,
+          "distance": 0.885358,
+          "keyword_group_hits": [
+            true,
+            true,
+            true
+          ],
+          "keyword_group_count": 3,
+          "keyword_coverage": 1.0,
+          "source_hit": true,
+          "content_relevant": true,
+          "authoritative_relevant": true,
+          "duplicate_of_rank": null,
+          "image_count": 0,
+          "images": [],
+          "chunk_chars": 598,
+          "chunk_preview": "Now we have all the pieces in place to compute updates. This is slightly anticlimactic and we have a simple update of the form xt ←xt−1 −g′ t. (11.10.4) Reviewing the design of Adam its inspiration is clear. Momentum and scale are clearly visible in the state variables. Their rather peculiar definit"
+        }
+      ]
+    },
+    {
+      "id": "Q10",
+      "category": "optimization",
+      "query": "What are vanishing and exploding gradients?",
+      "notes": "Expect the problem to be named explicitly, not only nearby optimization text.",
+      "status": "ok",
+      "count": 5,
+      "metrics": {
+        "top1_authoritative_relevant": true,
+        "top1_content_relevant": true,
+        "any_authoritative_relevant_at_5": true,
+        "any_content_relevant_at_5": true,
+        "source_hit_at_1": true,
+        "source_hit_at_5": true,
+        "first_authoritative_rank": 1,
+        "first_content_rank": 1,
+        "authoritative_relevant_at_5": 5,
+        "content_relevant_at_5": 5,
+        "average_keyword_coverage": 1.0,
+        "duplicate_pairs": 0,
+        "same_page_groups": 0,
+        "image_linked_results": 0,
+        "image_files_missing": 0
+      },
+      "issues": [],
+      "results": [
+        {
+          "rank": 1,
+          "chunk_id": "cc83ecef2c1eb14c2fda",
+          "source_type": "website",
+          "source_filename": "deep-learning-interview-questions-geeksforgeeks-e99f889e6c.md",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Website/deep-learning-interview-questions-geeksforgeeks-e99f889e6c.md",
+          "topic": "Deep Learning Interview Questions - GeeksforGeeks",
+          "page_number": null,
+          "similarity": 0.702095,
+          "distance": 0.424308,
+          "keyword_group_hits": [
+            true,
+            true
+          ],
+          "keyword_group_count": 2,
+          "keyword_coverage": 1.0,
+          "source_hit": true,
+          "content_relevant": true,
+          "authoritative_relevant": true,
+          "duplicate_of_rank": null,
+          "image_count": 0,
+          "images": [],
+          "chunk_chars": 545,
+          "chunk_preview": "- β : momentum term (typically 0.9)  - η : learning rate  - ∇L(w) : gradient of loss w.r.t. weights  This allows faster convergence, especially in ravines or areas with steep slopes in one direction and flat in another.  ### 28. What is the Vanishing and Exploding Gradient Problem?  In deep neural n"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "9553c89df3a655ef759a",
+          "source_type": "book",
+          "source_filename": "Deep Learning Book 1.pdf",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Books/Deep Learning Book 1.pdf",
+          "topic": "Deep Learning",
+          "page_number": 306,
+          "similarity": 0.617603,
+          "distance": 0.619162,
+          "keyword_group_hits": [
+            true,
+            true
+          ],
+          "keyword_group_count": 2,
+          "keyword_coverage": 1.0,
+          "source_hit": true,
+          "content_relevant": true,
+          "authoritative_relevant": true,
+          "duplicate_of_rank": null,
+          "image_count": 0,
+          "images": [],
+          "chunk_chars": 485,
+          "chunk_preview": "(8.11) Any eigenvalues λi that are not near an absolute value of will either explode if they 1 are greater than in magnitude or vanish if they are less than in magnitude. The 1 1 vanishing and exploding gradient problem refers to the fact that gradients through such a graph are also scaled according"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "34b3f5545e5fc8578686",
+          "source_type": "book",
+          "source_filename": "Deep Learning Book 3.pdf",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Books/Deep Learning Book 3.pdf",
+          "topic": "Dive into Deep Learning",
+          "page_number": 190,
+          "similarity": 0.584056,
+          "distance": 0.712164,
+          "keyword_group_hits": [
+            true,
+            true
+          ],
+          "keyword_group_count": 2,
+          "keyword_coverage": 1.0,
+          "source_hit": true,
+          "content_relevant": true,
+          "authoritative_relevant": true,
+          "duplicate_of_rank": null,
+          "image_count": 0,
+          "images": [],
+          "chunk_chars": 593,
+          "chunk_preview": "Vanishing Gradients One frequent culprit causing the vanishing gradient problem is the choice of the activation func- tion σ that is appended following each layerʼs linear operations. Historically, the sigmoid function 1/(1+exp(−x)) (introduced in :numref:sec_mlp) was popular because it resembles a "
+        },
+        {
+          "rank": 4,
+          "chunk_id": "fcea6f5c7499c76a9e64",
+          "source_type": "website",
+          "source_filename": "vanishing-and-exploding-gradients-problems-in-deep-learning-geeksforgeeks-4569830e2c.md",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Website/vanishing-and-exploding-gradients-problems-in-deep-learning-geeksforgeeks-4569830e2c.md",
+          "topic": "Vanishing and Exploding Gradients Problems in Deep Learning - GeeksforGeeks",
+          "page_number": null,
+          "similarity": 0.576273,
+          "distance": 0.735289,
+          "keyword_group_hits": [
+            true,
+            true
+          ],
+          "keyword_group_count": 2,
+          "keyword_coverage": 1.0,
+          "source_hit": true,
+          "content_relevant": true,
+          "authoritative_relevant": true,
+          "duplicate_of_rank": null,
+          "image_count": 0,
+          "images": [],
+          "chunk_chars": 577,
+          "chunk_preview": "They make training difficult by causing gradients to become extremely small or excessively large.  - Vanishing gradients slow or stop learning in earlier layers  - Exploding gradients cause unstable and very large weight updates  - Both problems affect convergence and model performance  - Commonly s"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "95139a548b2fc856f50c",
+          "source_type": "book",
+          "source_filename": "Deep Learning Book 1.pdf",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Books/Deep Learning Book 1.pdf",
+          "topic": "Deep Learning",
+          "page_number": 419,
+          "similarity": 0.565989,
+          "distance": 0.76682,
+          "keyword_group_hits": [
+            true,
+            true
+          ],
+          "keyword_group_count": 2,
+          "keyword_coverage": 1.0,
+          "source_hit": true,
+          "content_relevant": true,
+          "authoritative_relevant": true,
+          "duplicate_of_rank": null,
+          "image_count": 0,
+          "images": [],
+          "chunk_chars": 453,
+          "chunk_preview": "Very deep feedforward networks with carefully chosen scaling can thus avoid the vanishing and exploding gradient problem, as argued by ( ). Sussillo 2014 The vanishing and exploding gradient problem for RNNs was independently discovered by separate researchers ( , ; , , ). Hochreiter 1991 Bengio et "
+        }
+      ]
+    },
+    {
+      "id": "Q11",
+      "category": "cnn",
+      "query": "Explain convolution and pooling in convolutional neural networks.",
+      "notes": "Both convolution and pooling are relevant; report concept coverage separately.",
+      "status": "ok",
+      "count": 5,
+      "metrics": {
+        "top1_authoritative_relevant": true,
+        "top1_content_relevant": true,
+        "any_authoritative_relevant_at_5": true,
+        "any_content_relevant_at_5": true,
+        "source_hit_at_1": true,
+        "source_hit_at_5": true,
+        "first_authoritative_rank": 1,
+        "first_content_rank": 1,
+        "authoritative_relevant_at_5": 5,
+        "content_relevant_at_5": 5,
+        "average_keyword_coverage": 0.9,
+        "duplicate_pairs": 0,
+        "same_page_groups": 0,
+        "image_linked_results": 0,
+        "image_files_missing": 0
+      },
+      "issues": [],
+      "results": [
+        {
+          "rank": 1,
+          "chunk_id": "fd213e773d3373417b36",
+          "source_type": "book",
+          "source_filename": "Deep Learning Book 1.pdf",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Books/Deep Learning Book 1.pdf",
+          "topic": "Deep Learning",
+          "page_number": 346,
+          "similarity": 0.714846,
+          "distance": 0.398902,
+          "keyword_group_hits": [
+            true,
+            true
+          ],
+          "keyword_group_count": 2,
+          "keyword_coverage": 1.0,
+          "source_hit": true,
+          "content_relevant": true,
+          "authoritative_relevant": true,
+          "duplicate_of_rank": null,
+          "image_count": 0,
+          "images": [],
+          "chunk_chars": 562,
+          "chunk_preview": "The name “convolutional neural network” indicates that the network employs a mathematical operation called convolution. Convolution is a specialized kind of linear operation. Convolutional networks are simply neural networks that use convolution in place of general matrix multiplication in at least "
+        },
+        {
+          "rank": 2,
+          "chunk_id": "ef34c9f458c1663572e6",
+          "source_type": "book",
+          "source_filename": "Deep Learning Book 1.pdf",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Books/Deep Learning Book 1.pdf",
+          "topic": "Deep Learning",
+          "page_number": 358,
+          "similarity": 0.6331,
+          "distance": 0.57953,
+          "keyword_group_hits": [
+            true,
+            true
+          ],
+          "keyword_group_count": 2,
+          "keyword_coverage": 1.0,
+          "source_hit": true,
+          "content_relevant": true,
+          "authoritative_relevant": true,
+          "duplicate_of_rank": null,
+          "image_count": 0,
+          "images": [],
+          "chunk_chars": 582,
+          "chunk_preview": "CHAPTER 9. CONVOLUTIONAL NETWORKS and Chellappa 1988 , ) operation reports the maximum output within a rectangular neighborhood. Other popular pooling functions include the average of a rectangular neighborhood, the L2 norm of a rectangular neighborhood, or a weighted average based on the distance f"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "0e2c12e6e42c92f88a97",
+          "source_type": "website",
+          "source_filename": "deep-learning-interview-questions-geeksforgeeks-e99f889e6c.md",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Website/deep-learning-interview-questions-geeksforgeeks-e99f889e6c.md",
+          "topic": "Deep Learning Interview Questions - GeeksforGeeks",
+          "page_number": null,
+          "similarity": 0.632282,
+          "distance": 0.581573,
+          "keyword_group_hits": [
+            true,
+            true
+          ],
+          "keyword_group_count": 2,
+          "keyword_coverage": 1.0,
+          "source_hit": true,
+          "content_relevant": true,
+          "authoritative_relevant": true,
+          "duplicate_of_rank": null,
+          "image_count": 0,
+          "images": [],
+          "chunk_chars": 581,
+          "chunk_preview": "Suppose you have a 5×5 image and a 3×3 kernel:  - With stride = 1 → kernel moves 1 step at a time hence larger output feature map.  - With stride = 2 → kernel moves 2 steps at a time hence smaller output feature map.  ### 42. What is Pooling Layer and its different types?  The Pooling Layer is used "
+        },
+        {
+          "rank": 4,
+          "chunk_id": "98e3b8412c40e6514330",
+          "source_type": "book",
+          "source_filename": "Deep Learning Book 1.pdf",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Books/Deep Learning Book 1.pdf",
+          "topic": "Deep Learning",
+          "page_number": 355,
+          "similarity": 0.622631,
+          "distance": 0.606088,
+          "keyword_group_hits": [
+            true,
+            true
+          ],
+          "keyword_group_count": 2,
+          "keyword_coverage": 1.0,
+          "source_hit": true,
+          "content_relevant": true,
+          "authoritative_relevant": true,
+          "duplicate_of_rank": null,
+          "image_count": 0,
+          "images": [],
+          "chunk_chars": 524,
+          "chunk_preview": "Convolution is not naturally equivariant to some other transformations, such as changes in the scale or rotation of an image. Other mechanisms are necessary for handling these kinds of transformations. Finally, some kinds of data cannot be processed by neural networks deﬁned by matrix multiplication"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "d6a4c773046cc1db1fe2",
+          "source_type": "website",
+          "source_filename": "convolutional-neural-network-cnn-in-deep-learning-geeksforgeeks-c5fb783a0e.md",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Website/convolutional-neural-network-cnn-in-deep-learning-geeksforgeeks-c5fb783a0e.md",
+          "topic": "Convolutional Neural Network (CNN) in Deep Learning - GeeksforGeeks",
+          "page_number": null,
+          "similarity": 0.614678,
+          "distance": 0.626869,
+          "keyword_group_hits": [
+            false,
+            true
+          ],
+          "keyword_group_count": 1,
+          "keyword_coverage": 0.5,
+          "source_hit": true,
+          "content_relevant": true,
+          "authoritative_relevant": true,
+          "duplicate_of_rank": null,
+          "image_count": 0,
+          "images": [],
+          "chunk_chars": 587,
+          "chunk_preview": "Max pooling is a common pooling operation where we select a maximum value from a group of neighboring pixels.  - Activation Functions : They introduce non-linearity to the model by allowing it to learn more complex relationships in the data.  - Fully Connected Layers : These layers are responsible f"
+        }
+      ]
+    },
+    {
+      "id": "Q12",
+      "category": "cnn",
+      "query": "How are feature maps produced in a CNN?",
+      "notes": "Expect filters/kernels applied to input, not only a generic CNN training description.",
+      "status": "ok",
+      "count": 5,
+      "metrics": {
+        "top1_authoritative_relevant": false,
+        "top1_content_relevant": false,
+        "any_authoritative_relevant_at_5": true,
+        "any_content_relevant_at_5": true,
+        "source_hit_at_1": true,
+        "source_hit_at_5": true,
+        "first_authoritative_rank": 2,
+        "first_content_rank": 2,
+        "authoritative_relevant_at_5": 2,
+        "content_relevant_at_5": 2,
+        "average_keyword_coverage": 0.6,
+        "duplicate_pairs": 0,
+        "same_page_groups": 0,
+        "image_linked_results": 1,
+        "image_files_missing": 0
+      },
+      "issues": [
+        {
+          "type": "top1_not_authoritative_relevant",
+          "message": "Top-1 chunk is not from an expected source with the required concepts.",
+          "top1_source": "convolutional-neural-network-cnn-in-deep-learning-geeksforgeeks-c5fb783a0e.md",
+          "top1_page": null,
+          "top1_keyword_groups": [
+            false,
+            false
+          ],
+          "first_authoritative_rank": 2,
+          "first_content_rank": 2
+        },
+        {
+          "type": "source_hit_chunk_off_topic",
+          "message": "Expected source appeared, but the chunk did not satisfy the concept groups.",
+          "rank": 1,
+          "source_filename": "convolutional-neural-network-cnn-in-deep-learning-geeksforgeeks-c5fb783a0e.md",
+          "page_number": null,
+          "keyword_group_hits": [
+            false,
+            false
+          ]
+        },
+        {
+          "type": "source_hit_chunk_off_topic",
+          "message": "Expected source appeared, but the chunk did not satisfy the concept groups.",
+          "rank": 3,
+          "source_filename": "deep-learning-interview-questions-geeksforgeeks-e99f889e6c.md",
+          "page_number": null,
+          "keyword_group_hits": [
+            false,
+            true
+          ]
+        },
+        {
+          "type": "source_hit_chunk_off_topic",
+          "message": "Expected source appeared, but the chunk did not satisfy the concept groups.",
+          "rank": 5,
+          "source_filename": "Deep Learning Book 3.pdf",
+          "page_number": 274,
+          "keyword_group_hits": [
+            false,
+            true
+          ]
+        }
+      ],
+      "results": [
+        {
+          "rank": 1,
+          "chunk_id": "0ddae524938cfee97e8f",
+          "source_type": "website",
+          "source_filename": "convolutional-neural-network-cnn-in-deep-learning-geeksforgeeks-c5fb783a0e.md",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Website/convolutional-neural-network-cnn-in-deep-learning-geeksforgeeks-c5fb783a0e.md",
+          "topic": "Convolutional Neural Network (CNN) in Deep Learning - GeeksforGeeks",
+          "page_number": null,
+          "similarity": 0.568819,
+          "distance": 0.758029,
+          "keyword_group_hits": [
+            false,
+            false
+          ],
+          "keyword_group_count": 0,
+          "keyword_coverage": 0.0,
+          "source_hit": true,
+          "content_relevant": false,
+          "authoritative_relevant": false,
+          "duplicate_of_rank": null,
+          "image_count": 0,
+          "images": [],
+          "chunk_chars": 468,
+          "chunk_preview": "CNNs are trained using a supervised learning approach. This means that the CNN is given a set of labeled training images. The CNN learns to map the input images to their correct labels.  The training process for a CNN involves the following steps:  - Data Preparation: The training images are preproc"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "e55af9b6e793dec7741b",
+          "source_type": "website",
+          "source_filename": "convolutional-neural-network-cnn-in-deep-learning-geeksforgeeks-c5fb783a0e.md",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Website/convolutional-neural-network-cnn-in-deep-learning-geeksforgeeks-c5fb783a0e.md",
+          "topic": "Convolutional Neural Network (CNN) in Deep Learning - GeeksforGeeks",
+          "page_number": null,
+          "similarity": 0.567039,
+          "distance": 0.763546,
+          "keyword_group_hits": [
+            true,
+            true
+          ],
+          "keyword_group_count": 2,
+          "keyword_coverage": 1.0,
+          "source_hit": true,
+          "content_relevant": true,
+          "authoritative_relevant": true,
+          "duplicate_of_rank": null,
+          "image_count": 0,
+          "images": [],
+          "chunk_chars": 567,
+          "chunk_preview": "- Convolutional Layers : Filters are applied to the input image to extract features like edges, textures and shapes.  - Pooling Layers : The feature maps generated by the convolutional layers are downsampled to reduce dimensionality.  - Fully Connected Layers : The downsampled feature maps are passe"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "4cbf47a2862c9b2a7e49",
+          "source_type": "website",
+          "source_filename": "deep-learning-interview-questions-geeksforgeeks-e99f889e6c.md",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Website/deep-learning-interview-questions-geeksforgeeks-e99f889e6c.md",
+          "topic": "Deep Learning Interview Questions - GeeksforGeeks",
+          "page_number": null,
+          "similarity": 0.547861,
+          "distance": 0.825282,
+          "keyword_group_hits": [
+            false,
+            true
+          ],
+          "keyword_group_count": 1,
+          "keyword_coverage": 0.5,
+          "source_hit": true,
+          "content_relevant": false,
+          "authoritative_relevant": false,
+          "duplicate_of_rank": null,
+          "image_count": 0,
+          "images": [],
+          "chunk_chars": 600,
+          "chunk_preview": "Key parts of CNN:  - Convolution Layer: extracts features from input.  - Pooling Layer: reduces dimensions (downsampling).  - Fully Connected Layer: performs final classification or prediction.  Applications : Image classification, face recognition, self-driving cars, medical imaging, NLP (with 1D c"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "225155328f2f036e8396",
+          "source_type": "book",
+          "source_filename": "Deep Learning Book 3.pdf",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Books/Deep Learning Book 3.pdf",
+          "topic": "Dive into Deep Learning",
+          "page_number": 615,
+          "similarity": 0.54647,
+          "distance": 0.829926,
+          "keyword_group_hits": [
+            true,
+            true
+          ],
+          "keyword_group_count": 2,
+          "keyword_coverage": 1.0,
+          "source_hit": true,
+          "content_relevant": true,
+          "authoritative_relevant": true,
+          "duplicate_of_rank": null,
+          "image_count": 1,
+          "images": [
+            {
+              "asset_path": "data/rag_assets/IT/BE/Sem-7/Deep Learning/Deep Learning Book 3/Deep Learning Book 3-p0615-img01-60b7d540db03.jpeg",
+              "page_number": 615,
+              "width": 728,
+              "height": 561,
+              "exists": true
+            }
+          ],
+          "chunk_chars": 509,
+          "chunk_preview": "As shown in Fig. 13.11.1, the fully convolutional network first uses the convolutional neural network to extract image features, then transforms the number of channels into the number of categories through the 1 × 1 convolution layer, and finally transforms the height and width of the feature map to"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "337025c9d100bdb4bf9d",
+          "source_type": "book",
+          "source_filename": "Deep Learning Book 3.pdf",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Books/Deep Learning Book 3.pdf",
+          "topic": "Dive into Deep Learning",
+          "page_number": 274,
+          "similarity": 0.543222,
+          "distance": 0.840867,
+          "keyword_group_hits": [
+            false,
+            true
+          ],
+          "keyword_group_count": 1,
+          "keyword_coverage": 0.5,
+          "source_hit": true,
+          "content_relevant": false,
+          "authoritative_relevant": false,
+          "duplicate_of_rank": null,
+          "image_count": 0,
+          "images": [],
+          "chunk_chars": 569,
+          "chunk_preview": "Summary • A CNN is a network that employs convolutional layers. • In a CNN, we interleave convolutions, nonlinearities, and (often) pooling operations. • In a CNN, convolutional layers are typically arranged so that they gradually decrease the spatial resolution of the representations, while increas"
+        }
+      ]
+    },
+    {
+      "id": "Q13",
+      "category": "rnn",
+      "query": "How do recurrent neural networks process sequential data?",
+      "notes": "Expect recurrence and sequence/state handling.",
+      "status": "ok",
+      "count": 5,
+      "metrics": {
+        "top1_authoritative_relevant": true,
+        "top1_content_relevant": true,
+        "any_authoritative_relevant_at_5": true,
+        "any_content_relevant_at_5": true,
+        "source_hit_at_1": true,
+        "source_hit_at_5": true,
+        "first_authoritative_rank": 1,
+        "first_content_rank": 1,
+        "authoritative_relevant_at_5": 5,
+        "content_relevant_at_5": 5,
+        "average_keyword_coverage": 1.0,
+        "duplicate_pairs": 0,
+        "same_page_groups": 0,
+        "image_linked_results": 0,
+        "image_files_missing": 0
+      },
+      "issues": [],
+      "results": [
+        {
+          "rank": 1,
+          "chunk_id": "dd02877a71e4ac22a303",
+          "source_type": "book",
+          "source_filename": "Deep Learning Book 1.pdf",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Books/Deep Learning Book 1.pdf",
+          "topic": "Deep Learning",
+          "page_number": 389,
+          "similarity": 0.63749,
+          "distance": 0.568652,
+          "keyword_group_hits": [
+            true,
+            true
+          ],
+          "keyword_group_count": 2,
+          "keyword_coverage": 1.0,
+          "source_hit": true,
+          "content_relevant": true,
+          "authoritative_relevant": true,
+          "duplicate_of_rank": null,
+          "image_count": 0,
+          "images": [],
+          "chunk_chars": 435,
+          "chunk_preview": "Chapter 10 Sequence Modeling: Recurrent and Recursive Nets Recurrent neural networks or RNNs ( , ) are a family of Rumelhart et al. 1986a neural networks for processing sequential data. Much as a convolutional network is a neural network that is specialized for processing a grid of values X such as "
+        },
+        {
+          "rank": 2,
+          "chunk_id": "0081c5b7603e645b048f",
+          "source_type": "website",
+          "source_filename": "deep-learning-interview-questions-geeksforgeeks-e99f889e6c.md",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Website/deep-learning-interview-questions-geeksforgeeks-e99f889e6c.md",
+          "topic": "Deep Learning Interview Questions - GeeksforGeeks",
+          "page_number": null,
+          "similarity": 0.624219,
+          "distance": 0.602002,
+          "keyword_group_hits": [
+            true,
+            true
+          ],
+          "keyword_group_count": 2,
+          "keyword_coverage": 1.0,
+          "source_hit": true,
+          "content_relevant": true,
+          "authoritative_relevant": true,
+          "duplicate_of_rank": null,
+          "image_count": 0,
+          "images": [],
+          "chunk_chars": 597,
+          "chunk_preview": "What are Recurrent Neural Networks (RNNs) and How it works?  A Recurrent Neural Network (RNN) is a type of neural network designed to work with sequential data like text, speech, time series or video frames.  h_t = f(Uh_{t-1} + Wx_t + b)  Where:  - h_t = Current state at time t  - x_t = Input vector"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "efb2929faf3f02659626",
+          "source_type": "book",
+          "source_filename": "Deep Learning Book 1.pdf",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Books/Deep Learning Book 1.pdf",
+          "topic": "Deep Learning",
+          "page_number": 392,
+          "similarity": 0.614902,
+          "distance": 0.626276,
+          "keyword_group_hits": [
+            true,
+            true
+          ],
+          "keyword_group_count": 2,
+          "keyword_coverage": 1.0,
+          "source_hit": true,
+          "content_relevant": true,
+          "authoritative_relevant": true,
+          "duplicate_of_rank": null,
+          "image_count": 0,
+          "images": [],
+          "chunk_chars": 487,
+          "chunk_preview": "CHAPTER 10. SEQUENCE MODELING: RECURRENT AND RECURSIVE NETS where we see that the state now contains information about the whole past sequence. Recurrent neural networks can be built in many diﬀerent ways. Much as almost any function can be considered a feedforward neural network, essentially any fu"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "d1461514989fc61e635e",
+          "source_type": "book",
+          "source_filename": "Deep Learning Book 1.pdf",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Books/Deep Learning Book 1.pdf",
+          "topic": "Deep Learning",
+          "page_number": 390,
+          "similarity": 0.605062,
+          "distance": 0.652722,
+          "keyword_group_hits": [
+            true,
+            true
+          ],
+          "keyword_group_count": 2,
+          "keyword_coverage": 1.0,
+          "source_hit": true,
+          "content_relevant": true,
+          "authoritative_relevant": true,
+          "duplicate_of_rank": null,
+          "image_count": 0,
+          "images": [],
+          "chunk_chars": 562,
+          "chunk_preview": "CHAPTER 10. SEQUENCE MODELING: RECURRENT AND RECURSIVE NETS word or the second word of the sentence. Suppose that we trained a feedforward network that processes sentences of ﬁxed length. A traditional fully connected feedforward network would have separate parameters for each input feature, so it w"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "7c3962b461ae0dc021cf",
+          "source_type": "book",
+          "source_filename": "Deep Learning Book 1.pdf",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Books/Deep Learning Book 1.pdf",
+          "topic": "Deep Learning",
+          "page_number": 414,
+          "similarity": 0.603939,
+          "distance": 0.655796,
+          "keyword_group_hits": [
+            true,
+            true
+          ],
+          "keyword_group_count": 2,
+          "keyword_coverage": 1.0,
+          "source_hit": true,
+          "content_relevant": true,
+          "authoritative_relevant": true,
+          "duplicate_of_rank": null,
+          "image_count": 0,
+          "images": [],
+          "chunk_chars": 503,
+          "chunk_preview": "CHAPTER 10. SEQUENCE MODELING: RECURRENT AND RECURSIVE NETS sequence. See section for more details. 12.4.5.1 10.5 Deep Recurrent Networks The computation in most RNNs can be decomposed into three blocks of parameters and associated transformations: 1. from the input to the hidden state, 2. from the "
+        }
+      ]
+    },
+    {
+      "id": "Q14",
+      "category": "lstm",
+      "query": "What problem do LSTM gates solve in RNNs?",
+      "notes": "Expect gating and long-term dependency or vanishing-gradient rationale.",
+      "status": "ok",
+      "count": 5,
+      "metrics": {
+        "top1_authoritative_relevant": true,
+        "top1_content_relevant": true,
+        "any_authoritative_relevant_at_5": true,
+        "any_content_relevant_at_5": true,
+        "source_hit_at_1": true,
+        "source_hit_at_5": true,
+        "first_authoritative_rank": 1,
+        "first_content_rank": 1,
+        "authoritative_relevant_at_5": 4,
+        "content_relevant_at_5": 4,
+        "average_keyword_coverage": 0.7333,
+        "duplicate_pairs": 0,
+        "same_page_groups": 0,
+        "image_linked_results": 0,
+        "image_files_missing": 0
+      },
+      "issues": [
+        {
+          "type": "source_hit_chunk_off_topic",
+          "message": "Expected source appeared, but the chunk did not satisfy the concept groups.",
+          "rank": 4,
+          "source_filename": "Deep Learning Book 1.pdf",
+          "page_number": 424,
+          "keyword_group_hits": [
+            false,
+            true,
+            false
+          ]
+        }
+      ],
+      "results": [
+        {
+          "rank": 1,
+          "chunk_id": "9ffad05bf4caaa9450fe",
+          "source_type": "book",
+          "source_filename": "Deep Learning Book 1.pdf",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Books/Deep Learning Book 1.pdf",
+          "topic": "Deep Learning",
+          "page_number": 427,
+          "similarity": 0.636207,
+          "distance": 0.571814,
+          "keyword_group_hits": [
+            true,
+            true,
+            false
+          ],
+          "keyword_group_count": 2,
+          "keyword_coverage": 0.6667,
+          "source_hit": true,
+          "content_relevant": true,
+          "authoritative_relevant": true,
+          "duplicate_of_rank": null,
+          "image_count": 0,
+          "images": [],
+          "chunk_chars": 248,
+          "chunk_preview": "10.10.2 Other Gated RNNs Which pieces of the LSTM architecture are actually necessary? What other successful architectures could be designed that allow the network to dynamically control the time scale and forgetting behavior of diﬀerent units? 411"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "d7aca5b7af6a6e965d9e",
+          "source_type": "website",
+          "source_filename": "types-of-neural-networks-geeksforgeeks-3114c35840.md",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Website/types-of-neural-networks-geeksforgeeks-3114c35840.md",
+          "topic": "Types of Neural Networks - GeeksforGeeks",
+          "page_number": null,
+          "similarity": 0.618057,
+          "distance": 0.617975,
+          "keyword_group_hits": [
+            true,
+            true,
+            true
+          ],
+          "keyword_group_count": 3,
+          "keyword_coverage": 1.0,
+          "source_hit": true,
+          "content_relevant": true,
+          "authoritative_relevant": true,
+          "duplicate_of_rank": null,
+          "image_count": 0,
+          "images": [],
+          "chunk_chars": 591,
+          "chunk_preview": "- Key Features: Capture memory cells in pass information flowing and vanishing gradient issue.  - Applications : Value of RNNs is in terms of importing long-term memory into the model like language translation and time-series forecasting.  - When to use: Use when you need to model long-term dependen"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "8f9a4b6a8ab1fe18d1fb",
+          "source_type": "website",
+          "source_filename": "deep-learning-interview-questions-geeksforgeeks-e99f889e6c.md",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Website/deep-learning-interview-questions-geeksforgeeks-e99f889e6c.md",
+          "topic": "Deep Learning Interview Questions - GeeksforGeeks",
+          "page_number": null,
+          "similarity": 0.612504,
+          "distance": 0.632642,
+          "keyword_group_hits": [
+            true,
+            true,
+            true
+          ],
+          "keyword_group_count": 3,
+          "keyword_coverage": 1.0,
+          "source_hit": true,
+          "content_relevant": true,
+          "authoritative_relevant": true,
+          "duplicate_of_rank": null,
+          "image_count": 0,
+          "images": [],
+          "chunk_chars": 544,
+          "chunk_preview": "- Unlike RNNs, which have a single hidden state, LSTMs have a memory cell that can retain information over long sequences.  - This memory is controlled by gates that regulate the flow of information.  Key Components of an LSTM Cell:  1. Cell State (C):  - The “memory” of the cell that carries releva"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "9de1c73259434ed99ee7",
+          "source_type": "book",
+          "source_filename": "Deep Learning Book 1.pdf",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Books/Deep Learning Book 1.pdf",
+          "topic": "Deep Learning",
+          "page_number": 424,
+          "similarity": 0.610735,
+          "distance": 0.637372,
+          "keyword_group_hits": [
+            false,
+            true,
+            false
+          ],
+          "keyword_group_count": 1,
+          "keyword_coverage": 0.3333,
+          "source_hit": true,
+          "content_relevant": false,
+          "authoritative_relevant": false,
+          "duplicate_of_rank": null,
+          "image_count": 0,
+          "images": [],
+          "chunk_chars": 334,
+          "chunk_preview": "gated recurrent unit Like leaky units, gated RNNs are based on the idea of creating paths through time that have derivatives that neither vanish nor explode. Leaky units did this with connection weights that were either manually chosen constants or were parameters. Gated RNNs generalize this to conn"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "c338934813d05cf515d4",
+          "source_type": "book",
+          "source_filename": "Deep Learning Book 1.pdf",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Books/Deep Learning Book 1.pdf",
+          "topic": "Deep Learning",
+          "page_number": 426,
+          "similarity": 0.610604,
+          "distance": 0.637722,
+          "keyword_group_hits": [
+            true,
+            true,
+            false
+          ],
+          "keyword_group_count": 2,
+          "keyword_coverage": 0.6667,
+          "source_hit": true,
+          "content_relevant": true,
+          "authoritative_relevant": true,
+          "duplicate_of_rank": null,
+          "image_count": 0,
+          "images": [],
+          "chunk_chars": 586,
+          "chunk_preview": "CHAPTER 10. SEQUENCE MODELING: RECURRENT AND RECURSIVE NETS is what gated RNNs do. 10.10.1 LSTM The clever idea of introducing self-loops to produce paths where the gradient can ﬂow for long durations is a core contribution of the initial long short-term memory (LSTM) model (Hochreiter and Schmidhub"
+        }
+      ]
+    },
+    {
+      "id": "Q15",
+      "category": "regularization",
+      "query": "What is regularization and why is it used?",
+      "notes": "Expect overfitting/generalization or the bias-variance tradeoff.",
+      "status": "ok",
+      "count": 5,
+      "metrics": {
+        "top1_authoritative_relevant": true,
+        "top1_content_relevant": true,
+        "any_authoritative_relevant_at_5": true,
+        "any_content_relevant_at_5": true,
+        "source_hit_at_1": true,
+        "source_hit_at_5": true,
+        "first_authoritative_rank": 1,
+        "first_content_rank": 1,
+        "authoritative_relevant_at_5": 3,
+        "content_relevant_at_5": 3,
+        "average_keyword_coverage": 0.8,
+        "duplicate_pairs": 0,
+        "same_page_groups": 0,
+        "image_linked_results": 0,
+        "image_files_missing": 0
+      },
+      "issues": [
+        {
+          "type": "source_hit_chunk_off_topic",
+          "message": "Expected source appeared, but the chunk did not satisfy the concept groups.",
+          "rank": 2,
+          "source_filename": "Deep Learning Book 1.pdf",
+          "page_number": 259,
+          "keyword_group_hits": [
+            true,
+            false
+          ]
+        },
+        {
+          "type": "source_hit_chunk_off_topic",
+          "message": "Expected source appeared, but the chunk did not satisfy the concept groups.",
+          "rank": 5,
+          "source_filename": "Deep Learning Book 1.pdf",
+          "page_number": 520,
+          "keyword_group_hits": [
+            true,
+            false
+          ]
+        }
+      ],
+      "results": [
+        {
+          "rank": 1,
+          "chunk_id": "6d317810ffe921972450",
+          "source_type": "book",
+          "source_filename": "Deep Learning Book 1.pdf",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Books/Deep Learning Book 1.pdf",
+          "topic": "Deep Learning",
+          "page_number": 245,
+          "similarity": 0.613814,
+          "distance": 0.629157,
+          "keyword_group_hits": [
+            true,
+            true
+          ],
+          "keyword_group_count": 2,
+          "keyword_coverage": 1.0,
+          "source_hit": true,
+          "content_relevant": true,
+          "authoritative_relevant": true,
+          "duplicate_of_rank": null,
+          "image_count": 0,
+          "images": [],
+          "chunk_chars": 316,
+          "chunk_preview": "In the context of deep learning, most regularization strategies are based on regularizing estimators. Regularization of an estimator works by trading increased bias for reduced variance. An eﬀective regularizer is one that makes a proﬁtable trade, reducing variance signiﬁcantly while not overly incr"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "fbe8c82d79eb9b4867fe",
+          "source_type": "book",
+          "source_filename": "Deep Learning Book 1.pdf",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Books/Deep Learning Book 1.pdf",
+          "topic": "Deep Learning",
+          "page_number": 259,
+          "similarity": 0.577597,
+          "distance": 0.73131,
+          "keyword_group_hits": [
+            true,
+            false
+          ],
+          "keyword_group_count": 1,
+          "keyword_coverage": 0.5,
+          "source_hit": true,
+          "content_relevant": false,
+          "authoritative_relevant": false,
+          "duplicate_of_rank": null,
+          "image_count": 0,
+          "images": [],
+          "chunk_chars": 497,
+          "chunk_preview": "CHAPTER 7. REGULARIZATION FOR DEEP LEARNING ηEp ,y (x ) ∇W ˆy( ) x 2 . This form of regularization encourages the parameters to go to regions of parameter space where small perturbations of the weights have a relatively small inﬂuence on the output. In other words, it pushes the model into regio"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "60463b62ea62357695a6",
+          "source_type": "book",
+          "source_filename": "Deep Learning Book 1.pdf",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Books/Deep Learning Book 1.pdf",
+          "topic": "Deep Learning",
+          "page_number": 524,
+          "similarity": 0.574714,
+          "distance": 0.739996,
+          "keyword_group_hits": [
+            true,
+            true
+          ],
+          "keyword_group_count": 2,
+          "keyword_coverage": 1.0,
+          "source_hit": true,
+          "content_relevant": true,
+          "authoritative_relevant": true,
+          "duplicate_of_rank": null,
+          "image_count": 0,
+          "images": [],
+          "chunk_chars": 600,
+          "chunk_preview": "14.5 14.2.3 Regularizing by Penalizing Derivatives Another strategy for regularizing an autoencoder is to use a penalty as in sparse Ω autoencoders, L , g f , , (x ( ( ))) + Ω( x h x) (14.10) but with a diﬀerent form of : Ω Ω( ) =  h x , λ  i ||∇xh i||2. (14.11) This forces the model to learn a fun"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "696319b37bc4fc20c88c",
+          "source_type": "book",
+          "source_filename": "Deep Learning Book 3.pdf",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Books/Deep Learning Book 3.pdf",
+          "topic": "Dive into Deep Learning",
+          "page_number": 180,
+          "similarity": 0.563704,
+          "distance": 0.77398,
+          "keyword_group_hits": [
+            true,
+            true
+          ],
+          "keyword_group_count": 2,
+          "keyword_coverage": 1.0,
+          "source_hit": true,
+          "content_relevant": true,
+          "authoritative_relevant": true,
+          "duplicate_of_rank": null,
+          "image_count": 0,
+          "images": [],
+          "chunk_chars": 582,
+          "chunk_preview": "Additionally, as we saw when discussing weight decay (L2 regularization) in Section 4.5, the (inverse) norm of the parameters also represents a useful measure of simplicity. Another useful notion of simplicity is smoothness, i.e., that the function should not be sensitive to small changes to its inp"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "8f8352818315bbfe4d17",
+          "source_type": "book",
+          "source_filename": "Deep Learning Book 1.pdf",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Books/Deep Learning Book 1.pdf",
+          "topic": "Deep Learning",
+          "page_number": 520,
+          "similarity": 0.560944,
+          "distance": 0.782709,
+          "keyword_group_hits": [
+            true,
+            false
+          ],
+          "keyword_group_count": 1,
+          "keyword_coverage": 0.5,
+          "source_hit": true,
+          "content_relevant": false,
+          "authoritative_relevant": false,
+          "duplicate_of_rank": null,
+          "image_count": 0,
+          "images": [],
+          "chunk_chars": 471,
+          "chunk_preview": "Regularized autoencoders provide the ability to do so. Rather than limiting the model capacity by keeping the encoder and decoder shallow and the code size small, regularized autoencoders use a loss function that encourages the model to have other properties besides the ability to copy its input to "
+        }
+      ]
+    },
+    {
+      "id": "Q16",
+      "category": "regularization",
+      "query": "Explain dropout and weight decay.",
+      "notes": "Expect both techniques to be covered.",
+      "status": "ok",
+      "count": 5,
+      "metrics": {
+        "top1_authoritative_relevant": true,
+        "top1_content_relevant": true,
+        "any_authoritative_relevant_at_5": true,
+        "any_content_relevant_at_5": true,
+        "source_hit_at_1": true,
+        "source_hit_at_5": true,
+        "first_authoritative_rank": 1,
+        "first_content_rank": 1,
+        "authoritative_relevant_at_5": 3,
+        "content_relevant_at_5": 3,
+        "average_keyword_coverage": 0.8,
+        "duplicate_pairs": 0,
+        "same_page_groups": 0,
+        "image_linked_results": 0,
+        "image_files_missing": 0
+      },
+      "issues": [
+        {
+          "type": "source_hit_chunk_off_topic",
+          "message": "Expected source appeared, but the chunk did not satisfy the concept groups.",
+          "rank": 4,
+          "source_filename": "deep-learning-interview-questions-geeksforgeeks-e99f889e6c.md",
+          "page_number": null,
+          "keyword_group_hits": [
+            true,
+            false
+          ]
+        },
+        {
+          "type": "source_hit_chunk_off_topic",
+          "message": "Expected source appeared, but the chunk did not satisfy the concept groups.",
+          "rank": 5,
+          "source_filename": "dropout-regularization-in-deep-learning-geeksforgeeks-7de450a9d1.md",
+          "page_number": null,
+          "keyword_group_hits": [
+            true,
+            false
+          ]
+        }
+      ],
+      "results": [
+        {
+          "rank": 1,
+          "chunk_id": "2ec3ccf3d1b366f23456",
+          "source_type": "book",
+          "source_filename": "Deep Learning Book 1.pdf",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Books/Deep Learning Book 1.pdf",
+          "topic": "Deep Learning",
+          "page_number": 281,
+          "similarity": 0.647938,
+          "distance": 0.543357,
+          "keyword_group_hits": [
+            true,
+            true
+          ],
+          "keyword_group_count": 2,
+          "keyword_coverage": 1.0,
+          "source_hit": true,
+          "content_relevant": true,
+          "authoritative_relevant": true,
+          "duplicate_of_rank": null,
+          "image_count": 0,
+          "images": [],
+          "chunk_chars": 158,
+          "chunk_preview": "Wager 2013 et al. ( ) showed that, when applied to linear regression, dropout is equivalent to L2 weight decay, with a diﬀerent weight decay coeﬃcient for 265"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "eb5c46f95fdad43f2309",
+          "source_type": "book",
+          "source_filename": "Deep Learning Book 3.pdf",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Books/Deep Learning Book 3.pdf",
+          "topic": "Dive into Deep Learning",
+          "page_number": 185,
+          "similarity": 0.637711,
+          "distance": 0.568109,
+          "keyword_group_hits": [
+            true,
+            true
+          ],
+          "keyword_group_count": 2,
+          "keyword_coverage": 1.0,
+          "source_hit": true,
+          "content_relevant": true,
+          "authoritative_relevant": true,
+          "duplicate_of_rank": null,
+          "image_count": 0,
+          "images": [],
+          "chunk_chars": 559,
+          "chunk_preview": "4. Why is dropout not typically used at test time? 5. Using the model in this section as an example, compare the effects of using dropout and weight decay. What happens when dropout and weight decay are used at the same time? Are the results additive? Are there diminished returns (or worse)? Do they"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "24bb905a7543da8f2bf2",
+          "source_type": "book",
+          "source_filename": "Deep Learning Book 1.pdf",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Books/Deep Learning Book 1.pdf",
+          "topic": "Deep Learning",
+          "page_number": 282,
+          "similarity": 0.558678,
+          "distance": 0.789941,
+          "keyword_group_hits": [
+            true,
+            true
+          ],
+          "keyword_group_count": 2,
+          "keyword_coverage": 1.0,
+          "source_hit": true,
+          "content_relevant": true,
+          "authoritative_relevant": true,
+          "duplicate_of_rank": null,
+          "image_count": 0,
+          "images": [],
+          "chunk_chars": 502,
+          "chunk_preview": "CHAPTER 7. REGULARIZATION FOR DEEP LEARNING each input feature. The magnitude of each feature’s weight decay coeﬃcient is determined by its variance. Similar results hold for other linear models. For deep models, dropout is not equivalent to weight decay. The stochasticity used while training with d"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "6206b9424ae7c2ea480f",
+          "source_type": "website",
+          "source_filename": "deep-learning-interview-questions-geeksforgeeks-e99f889e6c.md",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Website/deep-learning-interview-questions-geeksforgeeks-e99f889e6c.md",
+          "topic": "Deep Learning Interview Questions - GeeksforGeeks",
+          "page_number": null,
+          "similarity": 0.557041,
+          "distance": 0.7952,
+          "keyword_group_hits": [
+            true,
+            false
+          ],
+          "keyword_group_count": 1,
+          "keyword_coverage": 0.5,
+          "source_hit": true,
+          "content_relevant": false,
+          "authoritative_relevant": false,
+          "duplicate_of_rank": null,
+          "image_count": 0,
+          "images": [],
+          "chunk_chars": 551,
+          "chunk_preview": "- Produces smoother, more evenly distributed weight values and is generally more stable than L1.  ### 34. What is Dropout and Early Stopping in Neural Networks?  1. Dropout  - Dropout is a regularization technique where, during training, a random fraction of neurons is temporarily \"dropped\" (ignored"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "2b43bf96f6c6a617a619",
+          "source_type": "website",
+          "source_filename": "dropout-regularization-in-deep-learning-geeksforgeeks-7de450a9d1.md",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Website/dropout-regularization-in-deep-learning-geeksforgeeks-7de450a9d1.md",
+          "topic": "Dropout Regularization in Deep Learning - GeeksforGeeks",
+          "page_number": null,
+          "similarity": 0.549405,
+          "distance": 0.820152,
+          "keyword_group_hits": [
+            true,
+            false
+          ],
+          "keyword_group_count": 1,
+          "keyword_coverage": 0.5,
+          "source_hit": true,
+          "content_relevant": false,
+          "authoritative_relevant": false,
+          "duplicate_of_rank": null,
+          "image_count": 0,
+          "images": [],
+          "chunk_chars": 558,
+          "chunk_preview": "Below are the key features of dropout:  - Randomly deactivates a set percentage of neurons in each training step.  - Works with dense, convolutional and recurrent layers.  - Dropout rate controls how many neurons are dropped.  - Remaining active neurons are scaled to maintain output stability.  - Re"
+        }
+      ]
+    },
+    {
+      "id": "Q17",
+      "category": "autoencoders",
+      "query": "What is an autoencoder used for?",
+      "notes": "Expect encoding/reconstruction or representation learning, not an unrelated generative-model chunk.",
+      "status": "ok",
+      "count": 5,
+      "metrics": {
+        "top1_authoritative_relevant": true,
+        "top1_content_relevant": true,
+        "any_authoritative_relevant_at_5": true,
+        "any_content_relevant_at_5": true,
+        "source_hit_at_1": true,
+        "source_hit_at_5": true,
+        "first_authoritative_rank": 1,
+        "first_content_rank": 1,
+        "authoritative_relevant_at_5": 5,
+        "content_relevant_at_5": 5,
+        "average_keyword_coverage": 1.0,
+        "duplicate_pairs": 0,
+        "same_page_groups": 0,
+        "image_linked_results": 0,
+        "image_files_missing": 0
+      },
+      "issues": [],
+      "results": [
+        {
+          "rank": 1,
+          "chunk_id": "6e193c1746aab78f810c",
+          "source_type": "website",
+          "source_filename": "deep-learning-interview-questions-geeksforgeeks-e99f889e6c.md",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Website/deep-learning-interview-questions-geeksforgeeks-e99f889e6c.md",
+          "topic": "Deep Learning Interview Questions - GeeksforGeeks",
+          "page_number": null,
+          "similarity": 0.674061,
+          "distance": 0.483545,
+          "keyword_group_hits": [
+            true,
+            true
+          ],
+          "keyword_group_count": 2,
+          "keyword_coverage": 1.0,
+          "source_hit": true,
+          "content_relevant": true,
+          "authoritative_relevant": true,
+          "duplicate_of_rank": null,
+          "image_count": 0,
+          "images": [],
+          "chunk_chars": 528,
+          "chunk_preview": "- It excels at generating coherent and context-aware text.  - Common applications include chatbots, text generation, summarization, code generation, and content creation.  - Goal: Generate natural and coherent text.  ### 63. What is an Autoencoder?  An Autoencoder is a type of neural network designe"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "ba477ba77beb8d596ff8",
+          "source_type": "website",
+          "source_filename": "types-of-neural-networks-geeksforgeeks-3114c35840.md",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Website/types-of-neural-networks-geeksforgeeks-3114c35840.md",
+          "topic": "Types of Neural Networks - GeeksforGeeks",
+          "page_number": null,
+          "similarity": 0.655744,
+          "distance": 0.524984,
+          "keyword_group_hits": [
+            true,
+            true
+          ],
+          "keyword_group_count": 2,
+          "keyword_coverage": 1.0,
+          "source_hit": true,
+          "content_relevant": true,
+          "authoritative_relevant": true,
+          "duplicate_of_rank": null,
+          "image_count": 0,
+          "images": [],
+          "chunk_chars": 593,
+          "chunk_preview": "## 10. Autoencoders (AE)  Autoencoders are feedforward neural networks that learn efficient representations by encoding input data into a latent space and then reconstructing it. The encoder maps the input to a compressed representation, while the decoder reconstructs it.  - Functionality: Used for "
+        },
+        {
+          "rank": 3,
+          "chunk_id": "8ca936891647f7799188",
+          "source_type": "website",
+          "source_filename": "types-of-autoencoders-geeksforgeeks-929a284506.md",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Website/types-of-autoencoders-geeksforgeeks-929a284506.md",
+          "topic": "Types of Autoencoders - GeeksforGeeks",
+          "page_number": null,
+          "similarity": 0.651275,
+          "distance": 0.535449,
+          "keyword_group_hits": [
+            true,
+            true
+          ],
+          "keyword_group_count": 2,
+          "keyword_coverage": 1.0,
+          "source_hit": true,
+          "content_relevant": true,
+          "authoritative_relevant": true,
+          "duplicate_of_rank": null,
+          "image_count": 0,
+          "images": [],
+          "chunk_chars": 571,
+          "chunk_preview": "They work by compressing input data into a smaller, dense format called the latent space using an encoder and then reconstructing the original input from this compressed form using a decoder. This makes autoencoders useful for tasks such as dimensionality reduction, feature extraction and noise remo"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "ba396a8e4cf7b4fb7ba2",
+          "source_type": "book",
+          "source_filename": "Deep Learning Book 1.pdf",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Books/Deep Learning Book 1.pdf",
+          "topic": "Deep Learning",
+          "page_number": 518,
+          "similarity": 0.621917,
+          "distance": 0.607931,
+          "keyword_group_hits": [
+            true,
+            true
+          ],
+          "keyword_group_count": 2,
+          "keyword_coverage": 1.0,
+          "source_hit": true,
+          "content_relevant": true,
+          "authoritative_relevant": true,
+          "duplicate_of_rank": null,
+          "image_count": 0,
+          "images": [],
+          "chunk_chars": 577,
+          "chunk_preview": "Chapter 14 Autoencoders An autoencoder is a neural network that is trained to attempt to copy its input to its output. Internally, it has a hidden layer h that describes a code used to represent the input. The network may be viewed as consisting of two parts: an encoder function h = f(x) and a decod"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "8eab4970e3ef4af4e00f",
+          "source_type": "book",
+          "source_filename": "Deep Learning Book 3.pdf",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Books/Deep Learning Book 3.pdf",
+          "topic": "Dive into Deep Learning",
+          "page_number": 751,
+          "similarity": 0.614694,
+          "distance": 0.626826,
+          "keyword_group_hits": [
+            true,
+            true
+          ],
+          "keyword_group_count": 2,
+          "keyword_coverage": 1.0,
+          "source_hit": true,
+          "content_relevant": true,
+          "authoritative_relevant": true,
+          "duplicate_of_rank": null,
+          "image_count": 0,
+          "images": [],
+          "chunk_chars": 529,
+          "chunk_preview": "On one hand, AutoRec has the same structure as an autoencoder which consists of an input layer, a hidden layer, and a reconstruction (output) layer. An autoencoder is a neural network that learns to copy its input to its output in order to code the inputs into the hidden (and usually low-dimensional"
+        }
+      ]
+    },
+    {
+      "id": "Q18",
+      "category": "hyperparameters",
+      "query": "What are hyperparameters and how are learning rate and batch size chosen?",
+      "notes": "Expect a definition plus learning-rate or batch-size guidance.",
+      "status": "ok",
+      "count": 5,
+      "metrics": {
+        "top1_authoritative_relevant": true,
+        "top1_content_relevant": true,
+        "any_authoritative_relevant_at_5": true,
+        "any_content_relevant_at_5": true,
+        "source_hit_at_1": true,
+        "source_hit_at_5": true,
+        "first_authoritative_rank": 1,
+        "first_content_rank": 1,
+        "authoritative_relevant_at_5": 3,
+        "content_relevant_at_5": 3,
+        "average_keyword_coverage": 0.6667,
+        "duplicate_pairs": 0,
+        "same_page_groups": 1,
+        "image_linked_results": 3,
+        "image_files_missing": 0
+      },
+      "issues": [
+        {
+          "type": "same_page_crowding",
+          "message": "3 top-5 chunks come from Deep Learning Book 2.pdf, page 11.",
+          "ranks": [
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "type": "source_hit_chunk_off_topic",
+          "message": "Expected source appeared, but the chunk did not satisfy the concept groups.",
+          "rank": 3,
+          "source_filename": "Deep Learning Book 2.pdf",
+          "page_number": 11,
+          "keyword_group_hits": [
+            true,
+            false,
+            false
+          ]
+        },
+        {
+          "type": "source_hit_chunk_off_topic",
+          "message": "Expected source appeared, but the chunk did not satisfy the concept groups.",
+          "rank": 5,
+          "source_filename": "Deep Learning Book 2.pdf",
+          "page_number": 11,
+          "keyword_group_hits": [
+            true,
+            false,
+            false
+          ]
+        }
+      ],
+      "results": [
+        {
+          "rank": 1,
+          "chunk_id": "ecedb52303c51558b4fd",
+          "source_type": "book",
+          "source_filename": "Deep Learning Book 3.pdf",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Books/Deep Learning Book 3.pdf",
+          "topic": "Dive into Deep Learning",
+          "page_number": 111,
+          "similarity": 0.679697,
+          "distance": 0.471243,
+          "keyword_group_hits": [
+            true,
+            true,
+            true
+          ],
+          "keyword_group_count": 3,
+          "keyword_coverage": 1.0,
+          "source_hit": true,
+          "content_relevant": true,
+          "authoritative_relevant": true,
+          "duplicate_of_rank": null,
+          "image_count": 0,
+          "images": [],
+          "chunk_chars": 585,
+          "chunk_preview": "cardinality |B| represents the number of examples in each minibatch (the batch size) and η denotes the learning rate. We emphasize that the values of the batch size and learning rate are manually pre-specified and not typically learned through model training. These parameters that are tun- able but "
+        },
+        {
+          "rank": 2,
+          "chunk_id": "8089c73762751b27bcc4",
+          "source_type": "website",
+          "source_filename": "deep-learning-interview-questions-geeksforgeeks-e99f889e6c.md",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Website/deep-learning-interview-questions-geeksforgeeks-e99f889e6c.md",
+          "topic": "Deep Learning Interview Questions - GeeksforGeeks",
+          "page_number": null,
+          "similarity": 0.664636,
+          "distance": 0.504583,
+          "keyword_group_hits": [
+            true,
+            true,
+            true
+          ],
+          "keyword_group_count": 3,
+          "keyword_coverage": 1.0,
+          "source_hit": true,
+          "content_relevant": true,
+          "authoritative_relevant": true,
+          "duplicate_of_rank": null,
+          "image_count": 0,
+          "images": [],
+          "chunk_chars": 589,
+          "chunk_preview": "- Goal: Learn the relationship between input features and the target variable.  Hyperparameters  - Hyperparameters are configuration settings that are specified before training begins.  - They control the learning process and model architecture.  - Their values are not learned from the data and are "
+        },
+        {
+          "rank": 3,
+          "chunk_id": "de20fd47c5d2eebb3869",
+          "source_type": "book",
+          "source_filename": "Deep Learning Book 2.pdf",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Books/Deep Learning Book 2.pdf",
+          "topic": "Deep Learning (Nirali, AI & Data Science, Sem VIII)",
+          "page_number": 11,
+          "similarity": 0.630736,
+          "distance": 0.58545,
+          "keyword_group_hits": [
+            true,
+            false,
+            false
+          ],
+          "keyword_group_count": 1,
+          "keyword_coverage": 0.3333,
+          "source_hit": true,
+          "content_relevant": false,
+          "authoritative_relevant": false,
+          "duplicate_of_rank": null,
+          "image_count": 1,
+          "images": [
+            {
+              "asset_path": "data/rag_assets/IT/BE/Sem-7/Deep Learning/Deep Learning Book 2/Deep Learning Book 2-p0011-img01-a3c796f3e1e2.jpeg",
+              "page_number": 11,
+              "width": 2040,
+              "height": 1530,
+              "exists": true
+            }
+          ],
+          "chunk_chars": 566,
+          "chunk_preview": "tly me  * These are usually defined manually by the maching learning engineer.  * One know the exact best value fo,  hypenparameters for the given problem. The best vaiy,  can be determined either by the rule of thumb or by  cannot  trial and error.  * Some examples of Hyperparameters are the learni"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "40a50846bf9a62e62fcf",
+          "source_type": "book",
+          "source_filename": "Deep Learning Book 2.pdf",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Books/Deep Learning Book 2.pdf",
+          "topic": "Deep Learning (Nirali, AI & Data Science, Sem VIII)",
+          "page_number": 11,
+          "similarity": 0.607279,
+          "distance": 0.646689,
+          "keyword_group_hits": [
+            true,
+            true,
+            false
+          ],
+          "keyword_group_count": 2,
+          "keyword_coverage": 0.6667,
+          "source_hit": true,
+          "content_relevant": true,
+          "authoritative_relevant": true,
+          "duplicate_of_rank": null,
+          "image_count": 1,
+          "images": [
+            {
+              "asset_path": "data/rag_assets/IT/BE/Sem-7/Deep Learning/Deep Learning Book 2/Deep Learning Book 2-p0011-img01-a3c796f3e1e2.jpeg",
+              "page_number": 11,
+              "width": 2040,
+              "height": 1530,
+              "exists": true
+            }
+          ],
+          "chunk_chars": 564,
+          "chunk_preview": "2. Hyperparameter for Specific Models 1. Hyperparameter for Optimization * The process of selecting the best hyperparameters to use is known as hyperparameter tuning, and the tuning Process is also known as hyperparameter Optimization, Optimization parameters are used for Optimizing the  model. Hype"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "5b8419edcf0a96d4f822",
+          "source_type": "book",
+          "source_filename": "Deep Learning Book 2.pdf",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Books/Deep Learning Book 2.pdf",
+          "topic": "Deep Learning (Nirali, AI & Data Science, Sem VIII)",
+          "page_number": 11,
+          "similarity": 0.604061,
+          "distance": 0.655461,
+          "keyword_group_hits": [
+            true,
+            false,
+            false
+          ],
+          "keyword_group_count": 1,
+          "keyword_coverage": 0.3333,
+          "source_hit": true,
+          "content_relevant": false,
+          "authoritative_relevant": false,
+          "duplicate_of_rank": null,
+          "image_count": 1,
+          "images": [
+            {
+              "asset_path": "data/rag_assets/IT/BE/Sem-7/Deep Learning/Deep Learning Book 2/Deep Learning Book 2-p0011-img01-a3c796f3e1e2.jpeg",
+              "page_number": 11,
+              "width": 2040,
+              "height": 1530,
+              "exists": true
+            }
+          ],
+          "chunk_chars": 544,
+          "chunk_preview": "internal to the model, and a model learns them on its own.  * For example, W Weights or Coefficients of independent variables in the linear regression model or Weights or Coefficients of independent variables in SVM, weight,  and biases of a neural network, cluster centroid in clustering.  In Machin"
+        }
+      ]
+    },
+    {
+      "id": "Q19",
+      "category": "hyperparameters",
+      "query": "How does early stopping work?",
+      "notes": "Expect validation monitoring and halting/restoring the best model.",
+      "status": "ok",
+      "count": 5,
+      "metrics": {
+        "top1_authoritative_relevant": true,
+        "top1_content_relevant": true,
+        "any_authoritative_relevant_at_5": true,
+        "any_content_relevant_at_5": true,
+        "source_hit_at_1": true,
+        "source_hit_at_5": true,
+        "first_authoritative_rank": 1,
+        "first_content_rank": 1,
+        "authoritative_relevant_at_5": 3,
+        "content_relevant_at_5": 3,
+        "average_keyword_coverage": 0.8,
+        "duplicate_pairs": 0,
+        "same_page_groups": 1,
+        "image_linked_results": 0,
+        "image_files_missing": 0
+      },
+      "issues": [
+        {
+          "type": "same_page_crowding",
+          "message": "2 top-5 chunks come from Deep Learning Book 1.pdf, page 264.",
+          "ranks": [
+            2,
+            3
+          ]
+        },
+        {
+          "type": "source_hit_chunk_off_topic",
+          "message": "Expected source appeared, but the chunk did not satisfy the concept groups.",
+          "rank": 2,
+          "source_filename": "Deep Learning Book 1.pdf",
+          "page_number": 264,
+          "keyword_group_hits": [
+            true,
+            false
+          ]
+        },
+        {
+          "type": "source_hit_chunk_off_topic",
+          "message": "Expected source appeared, but the chunk did not satisfy the concept groups.",
+          "rank": 4,
+          "source_filename": "Deep Learning Book 1.pdf",
+          "page_number": 266,
+          "keyword_group_hits": [
+            true,
+            false
+          ]
+        }
+      ],
+      "results": [
+        {
+          "rank": 1,
+          "chunk_id": "6a16e6350b9c51e3d7fb",
+          "source_type": "book",
+          "source_filename": "Deep Learning Book 1.pdf",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Books/Deep Learning Book 1.pdf",
+          "topic": "Deep Learning",
+          "page_number": 268,
+          "similarity": 0.592319,
+          "distance": 0.688281,
+          "keyword_group_hits": [
+            true,
+            true
+          ],
+          "keyword_group_count": 2,
+          "keyword_coverage": 1.0,
+          "source_hit": true,
+          "content_relevant": true,
+          "authoritative_relevant": true,
+          "duplicate_of_rank": null,
+          "image_count": 0,
+          "images": [],
+          "chunk_chars": 479,
+          "chunk_preview": "Early stopping is of course more than the mere restriction of the trajectory length; instead, early stopping typically involves monitoring the validation set error in order to stop the trajectory at a particularly good point in space. Early stopping therefore has the advantage over weight decay that"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "ab41552e7a3c8702aa5c",
+          "source_type": "book",
+          "source_filename": "Deep Learning Book 1.pdf",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Books/Deep Learning Book 1.pdf",
+          "topic": "Deep Learning",
+          "page_number": 264,
+          "similarity": 0.541252,
+          "distance": 0.847568,
+          "keyword_group_hits": [
+            true,
+            false
+          ],
+          "keyword_group_count": 1,
+          "keyword_coverage": 0.5,
+          "source_hit": true,
+          "content_relevant": false,
+          "authoritative_relevant": false,
+          "duplicate_of_rank": null,
+          "image_count": 0,
+          "images": [],
+          "chunk_chars": 596,
+          "chunk_preview": "This means that it is easy to use early stopping without damaging the learning dynamics. This is in contrast to weight decay, where one must be careful not to use too much weight decay and trap the network in a bad local minimum corresponding to a solution with pathologically small weights. Early st"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "5ab9b90aa64280493ad3",
+          "source_type": "book",
+          "source_filename": "Deep Learning Book 1.pdf",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Books/Deep Learning Book 1.pdf",
+          "topic": "Deep Learning",
+          "page_number": 264,
+          "similarity": 0.538657,
+          "distance": 0.856467,
+          "keyword_group_hits": [
+            true,
+            true
+          ],
+          "keyword_group_count": 2,
+          "keyword_coverage": 1.0,
+          "source_hit": true,
+          "content_relevant": true,
+          "authoritative_relevant": true,
+          "duplicate_of_rank": null,
+          "image_count": 0,
+          "images": [],
+          "chunk_chars": 462,
+          "chunk_preview": "Early stopping requires a validation set, which means some training data is not fed to the model. To best exploit this extra data, one can perform extra training after the initial training with early stopping has completed. In the second, extra training step, all of the training data is included. Th"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "e23238abfe2adb154647",
+          "source_type": "book",
+          "source_filename": "Deep Learning Book 1.pdf",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Books/Deep Learning Book 1.pdf",
+          "topic": "Deep Learning",
+          "page_number": 266,
+          "similarity": 0.526374,
+          "distance": 0.899789,
+          "keyword_group_hits": [
+            true,
+            false
+          ],
+          "keyword_group_count": 1,
+          "keyword_coverage": 0.5,
+          "source_hit": true,
+          "content_relevant": false,
+          "authoritative_relevant": false,
+          "duplicate_of_rank": null,
+          "image_count": 0,
+          "images": [],
+          "chunk_chars": 487,
+          "chunk_preview": "This updates . θ  J , ← (θ X( ) subtrain , y( ) subtrain ) while J , (θ X(valid), y(valid)) > do Train on X( ) train and y( ) train for steps. n end while is the actual mechanism by which early stopping regularizes the model? Bishop ( ) and ( ) argued that early stopping has the eﬀect of 1995a Sjö"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "dbfdf7a68dca8cab1280",
+          "source_type": "book",
+          "source_filename": "Deep Learning Book 1.pdf",
+          "source_path": "RAG/Knowledge_Base/IT/BE/Sem-7/Deep Learning/Books/Deep Learning Book 1.pdf",
+          "topic": "Deep Learning",
+          "page_number": 293,
+          "similarity": 0.522377,
+          "distance": 0.914326,
+          "keyword_group_hits": [
+            true,
+            true
+          ],
+          "keyword_group_count": 2,
+          "keyword_coverage": 1.0,
+          "source_hit": true,
+          "content_relevant": true,
+          "authoritative_relevant": true,
+          "duplicate_of_rank": null,
+          "image_count": 0,
+          "images": [],
+          "chunk_chars": 389,
+          "chunk_preview": "Instead, a machine learning algorithm usually minimizes a surrogate loss function but halts when a convergence criterion based on early stopping (section ) is satisﬁed. Typically the early stopping criterion is based 7.8 on the true underlying loss function, such as 0-1 loss measured on a validation"
+        }
+      ]
+    }
+  ]
+}

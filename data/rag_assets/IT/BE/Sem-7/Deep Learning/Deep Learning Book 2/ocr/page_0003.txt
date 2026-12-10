@@ -1,0 +1,98 @@
+= FOUNDATIONS OF DEEP LEARNING
+
+68
+68
+4.1 WHAT IS MACHINE LEARNING AND
+6.10 DEEP LEARNING?
+6.10 * Machine Learning and Deep Learning are the two main
+612 concepts of Data Science and the subsets of Artificial
+Intelligence. Most of the people think the machine
+6.12 learning, deep learning and as well as artificial
+6.16 intelligence as the same buzzwords. But in actuality, all
+; these terms are different but related to each other.
+6.17 e In this module, we will learn how machine learning is
+6.20 different from deep learning? But before learning the
+differences, lets first have a brief introduction of
+6.23 machine learning and deep learning.
+6.28
+6.36 Artificial intelligence
+&
+Machine learning
+P.1-P.1
+P.2-P.2
+
+Deep learning
+
+Fig. 1.1
+
+1.1.1 Introduction of Machine Learning
+
+¢ Machine learning is a part of artificial intelligence and
+growing technology that enables machines to learn
+from past data and perform a given task automatically.
+
+* Machine Leaning allows the computers to learn from
+the experiences by its own, use statistical methods to
+improve the performance and predict the output
+without being explicitly programmed.
+
+The Popular Applications of ML
+* Email spam filtering
+
+* Product recommendations
+
+°
+
+(25 + 8 - SR
+
+Some Useful ML Algorithms
+
+Decision tree algorithm
+Naive Bayes
+
+Random Forest
+K-means clustering
+KNN algorithm
+
+Apriori algorithm, etc.
+
+How Does Machine Learning Work?
+
+The working of machine learning models can be
+
+understood by the example of identifying the image of
+a cat or dog. To identify this, the ML model takes
+
+images of both cat and dog as input, extracts the
+
+different features of images such as shape, height,
+nose, eyes, etc., applies the classification algorithm, and
+predict the output. Consider the below Fig. 1.2.
+
+Input Feature Classification Output
+extraction
+
+Fig. 1.2
+
+1.1.2 Introduction of Deep Learning
+
+* Online fraud detection, etc.
+
+Deep Learning is the subset of machine learning or can
+be said as a special kind of machine learning. It works
+technically in the same way as machine learning does,
+but with different capabilities and approaches.
+
+It is inspired by the functionality of human brain cells,
+which are called neurons, and leads to the concept of
+artificial neural networks, It is also called a deep neural
+network or deep neural learning.
+
+¢ In deep learning, models use different layers to learn
+
+and discover insights from the data,
+
+¢ Some popular applications of deep learning are self-
+
+driving cars, language translation, natural language
+processing, etc.

@@ -1,0 +1,242 @@
+DEEP LEARNING
+
+FOUNDATIONS OF DEEP LEARNINg
+
+3. Iterative Training gation algorithm. It Is the central algorithm in deen
+
+fi ‘ learning.
+The weights of the network are assigned Fandom
+values at the start. Therefore the network on
+implements a series of random transformations, jt
+output is away from what it should ideally be. The og,
+
+score is accordingly very high
+
+The training process is iterative, with multiple
+| Passes through the dataset to refine the model's
+Parameters.
+
+,
+| AS the model leams, it adjusts the weights to
+| Improve its ability to make accurate predictions
+
+1.4.4 How Deep Learning Works? «The loss score decreases as the weights are adjusted
+i tion, This ti
+
+| We understand that machine learning is about mapping little in, the Sai a AP ee a
+
+inputs to targets. This is done by observing many examples repeated a suffich Yields
+
+nimize the loss function
+at Of input and targets. We also know that deep neural weight values that mir
+
+networks do this input-to-target mapping via a deep
+Sequence of simple data transformations. These are layers
+that these data transformations are learned by exposure to
+examples
+
+Kernel Methods
+
+* Kernel methods are a group of, classification
+algorithms. These are best known to the Suppor
+Vector Machine) SVM. SVMs aim is to solve
+classification problems by finding good decision
+boundaries between two sets of points belonging to
+two different categories.
+
+How Does this Learning Happen?
+* What a layer does to its input data specification is
+stored in the layers weights. The layer's weights in
+essence are a bunch of numbers, We would say that
+the transformation implemented by 2 layer is
+parameterized by its weights
+© Sometimes the weights are called parameters of layers.
+Leeming has to mean finding a set of values for the
+weights of all layers in a network. For instance, the
+network will correctly map example inputs to their
+associated targets
+
+* A decision boundary may be thought of as a line or
+surface separating our training data into two spaces
+corresponding to two categories. We just need to
+check which side of the decision boundary they fall on
+to classify new data points.
+
+* SVMs proceed to find these boundaries in two Steps:
+Step 1: The data is mapped to a new high-dimensiona|
+representation where the decision boundary may be
+expressed as a hyperplane.
+
+Step 2: A good decision boundary (a separation
+hyperplane) is computed by trying to maximize the
+distance between the hyperplane and the closest data
+points from each class
+
+This step is called maximizing the margin. This allows
+the boundary to generalize well to new samples
+outside of the training data set.
+
+° A kernel function is a computationally tractable
+operation that maps any two points in our initial space
+to the distance between these points in our target
+representation space completely bypassing the explicit
+computation of the new representation.
+
+* Typically, Kernel functions are crafted by hand rather
+than learned from data - in the case of an SVM, only
+the separation hyperplane is learned. At the time they
+were developed SVMs exhibited state-of-the-art
+Performance on simple classification problems and
+were one of the few machine learning methods backed
+by extensive theory and amenable to serious
+mathematical analysis making them well understood
+
+and easily interpretable.
+
+* A deep neural network may contain tens of millions of
+parameters. It is a difficult task to find the correct value
+for all of them. To modify the value of one parameter
+
+will affect the behavior of all the others.
+
+* First we need to be able to observe it, to control
+something. We need to be able to measure how far
+this output is from what we expected to control the
+Output of a neural network
+
+Objective Function
+
+* The objective function is the Job of the loss function of
+the network. This is also called the objective function:
+The predictions are being taken by the loss function of
+the network and the true target.
+
+* It computes a distance score, what we wanted the
+
+network to output by capturing how well the network
+has done on this Specific example. The basic trick in
+deep learning is to utilize this score as a feedback
+signal to adjust the value of the weights.
+
+This adjustment is the Job of the optimizer. The
+optimizer implements what's called the Back Ppropa-
+
+DEEP LEARNING FOUNDATIONS OF
+SVMs became extremely popular in the field for a long ] 7
+
+. time due to these useful properties, SVMs are to be
+proved hard to scale to large datasets and did not
+provide good results for perceptual problems such as
+image classification. E
+
+Connectionist architectures have existed for more than
+
+70 years, but new architectures and i
+Processing Units (GPUs) brought them to the forefront
+
+Of artificial intelligence. Deep leaming is not a single
+approach but rather 3 class of algorithms and
+topologies that you can apply to a broad spectrum of
+problems.
+
+* While deep learning is certainly not new, it is
+experiencing explosive growth because of the
+intersection of deeply layered neural networks and the
+use of GPUs to accelerate their execution. Sig data has
+also fed this growth
+
+Applying an SVM to perceptual problems requires first
+extracting useful representations manually because an
+SVM is a shallow method that is difficult and brittle.
+
+Decision Trees
+Decision trees let us classify input data points or predict
+output values given inputs. These are flowchart-like
+structures. They are easy to visualize and interpret.
+
+Random Forest
+
+This algorithm introduced a robust, practical take on
+Because deep learning relies on training neural
+networks with example data and rewarding them based
+on their success, the more data the better to build
+these deep learning structures.
+
+decision-tree learning. It involves building a large number | +
+of specialized decision trees and then ensemble their
+outputs. Random forests are applicable to a big range of
+problems.
+
+* The number of architectures and algorithms th
+used in deep learning is wide and varied. This secti
+explores six of the deep learning architectures
+spanning the past 20 years.
+
+Notably,
+
+Gradient Boosting Machines
+
+¢ These are much like a random forest and are a
+machine-learning technique based on ensembling
+
+long Short-Term Memory (LSTM) and
+Convolutional Neural Networks (CNNs) are two of the
+
+oldest approaches inthis list but also two of the most |
+
+weak prediction models generally decision trees :
+
+* Gradient boosting is being used that is a way to
+improve any machine learning model by iteratively
+training new models that specialize in addressing the
+weak points of the previous models.
+
+used in various applications
+
+Deep learning
+architecture (Neural network)
+
+—— Se
+
+¢ Applied to decision trees the use of the gradient
+
+boosting technique results in models that strictly Supervised
+
+outperform random forests*most of the time while leaming
+
+having similar properties. It May be one of the best y “
+gorithms for dealing with non-perceptual data today a mi
+ne q Palco % Convolutional] | Recurrent
+
+Alongside deep learning, it is one of the most
+commonly used techniques in Kaggle competitions.
+
+neural
+network
+
+Neural
+network
+
+Long
+short-term memory
+
+* This article classifies deep learning architectures into
+supervised and unsupervised learning and introduces
+several popular deep learning architectures:
+
+(i) Convolutional Neural Networks (CNN)
+(ii) Recurrent Neural Networks (RNNs)
+
+Autoencoders|
+
+Seif
+organizing
+maps
+
+Hidden layer
+
+Fig. 1.9
+
+Fig. 1.8
+
+(ili) Long Short-Term Memory (LSTM)

@@ -1,0 +1,204 @@
+DEEP LEARNING (2.2)
+
+= DEEP NEURAL NETWORKS.
+
+e m t rites carry the signal to the | These are as follows,
+be tah lghts Net Input Activation
+i j “ that the ® @)
+2.2 THE PERCEPT
+
+What is the Perceptron Model in Machine Learning? prim
+
+y Machine Learning algorithm for | the initial data into the system for further processing, gE,
+9 Of various binary classification | input node contains a real numerical value
+task | (b) Wight and Bias
+rs ih = 5 as an Artificial | Weight parameter represents the strength of th,
+Neuron or helps to detect | connection between units. This is another most import,
+certain input in_business | parameter of Per ptron components. Weight is direct),
+
+and |
+
+rf
+
+d as one of the b
+
+the line of intercept in a linear equation.
+
+Antificial Neural networks. Howeve
+
+| (©) Activation Function
+
+gorithm of binary classifiers.
+
+it as @ single-layer neural | These are the final and important components th
+
+eters, i.e, input v
+
+alues,
+activation function.
+| Types of Activation Functions
+
+sum, and aj
+
+What is Binary Classifier in Machine Learning?
+
+¢ Sign function * Step function and
+
+* In Machine Learning, binary classifiers are defined as |
+* Sigmoid function
+the function that
+
+s in deciding wh
+
+ther input data
+
+can be represented as vecto
+
+to some specific class
+
+* Binary classifiers can be considered as linear classifiers,
+
+In simple words, we can understand it as a classification
+
+algorithm that can predict linear predictor function in ik
+Step function Sign function
+terms of weight and feature vectors
+
+of numbers and belong + +f “it
+
+component of perceptron which accep
+
+| proportional to the strength of the associated input neuro,
+| 9
+
+in deciding the output. Further, Bias can’ be considered
+
+t help t
+
+determine whether the neuron will fire or not. Activatior
+Function can be considered primarily as a step function
+
+Sigmoid functio
+
+. Fig. 2.4
+2.2.1 Basic Components of Perceptron
+
+es * The data scientist Uses the activation function to take
+Mr. Frank Rosenblatt invented the perceptron model as a subjective decision based on Various _probler
+
+binary classifier which contains three main in. components,
+
+statements and forms the desired outputs,
+
+LON Ns
+
+ep EARNING re (2.3
+
+jon function may differ es
+
+pativatio (eg, si te
+
++ Siamoid) 19 Perceptron models by thee ie ibe
+the fearing process r has an fi me
+exploding gradients a
+
+does Perceptron Work?
+Ww
+
+DEEP MEURAL
+
+Step 2 + In the second step, an activation function is
+applied with the above-mentioned weighted sum, which
+Gives us output either in binary form or 3 continuous
+as follows:
+
+value
+
+¥ = flax + 6)
+Machine Learning, Perceptron j
+
+In is considered as
+
+* single-layer neural network that consists of te 3% 2 | 2.2.2 Types of Perceptron Models
+parameters named input values dnout nog, w') | Based’ on the layers, Perceptron models are derided into
+and Bias, net SUM, and an activation unction | two types. These are as follows:
+
+The perceptron model begins with the mu Plication of | 1. Single-layer Perceptron Model
+
+* gil input values and their weights, then adds: thee 2. Multi-layer Perceptron mode!
+
+values together to create the y
+weighted sum is applied
+obtain the desired output. This
+
+1. Single Layer Perceptron Model
+
+ne Of the ea:
+
+giso known as the step function
+
+by’.
+
+forward network and
+
+ingle layer per
+
+-
+@-
+@-
+Om
+
+function fant " [ : _ |
+eptron rule | the output value as +
+Fig. 2.5 me as §
+| hen the performance o tite
+« This step function or Activatio; faysvarnit satiesiedisnchwelantctemene ee >»
+Je in ensuring that output a
+eet Es ) : Detweer ° Hi r, this model consists of a
+required values (0,1) or (~ 1,1) : ;
+ric 1 multi inputs val a
+S
++ It is important to note that the weight i model. Hence, to fir cast
+indicative of the strength of de. S Tinitnize errces came cana aaa
+input's bias value gives the ability to shift t . the apt =(ty
+function curve up or do Single et ai ys
+Patte “et
+
+Perceptron model works in two imp
+
+2. Multi-Layered Perceptron Model
+Step 1: In the first step first, mult
+
+nput values with
+
+then add
+
++ Like a single
+
+\, layer perc tron model, a mult
+corresponding weight values and them to ¥ Pp
+
+perceptron model also has the same model s
+determine the weighted sum, Mathematically t
+
+but has a greater number of hidden layers.
+calculate the weighted sum as follows:
+
+* The multi-layer perceptron model is also known as the
+
+Dwi = xatwi + xotwo tacwatx | Backpropagation algorithm, which executes in
+
+| stages as follows
+Add a special term called bias 'b' to
+
+this weighted sum
+
+|
+
+| (i) Forward Stage
+| the input layer in the forward stage and terminate
+Zwix, +b | on the output layer
+
+Activation functions start from
+
+improve the model's performance.

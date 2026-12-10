@@ -1,0 +1,45 @@
+DEEP LEARNING
+
+(2.22)
+
+DEEP NEURAL NETWORKS Onn,
+
+ne j
+loss function we use to train the autoencoder is
+
+highly dependent on the type of input and output we
+santane autoencoder to adapt to. If we are working
+with image data, the Most popular loss functions for
+reconstruction are MSE Loss and L1 Loss.
+
+In case the inputs and Outputs are within the range
+[0,1], as in MNIST, we can also make use of Binary
+Cross Entropy as the reconstruction loss,
+
+1. Explain biological neuron.
+2. What is Multilayer Feed Forward Network?
+
+3. Explain in brief backpropagation.
+
+2.7.4 Los i
+j S Functions for Reconstruction 4. Write short note on Forward Propagation.
+
+5. Explain Activation functions:
+
+(a) Linear
+
+(b) Sigmoid
+
+(c) Tanh
+
+(d) Hard Tanh
+
+(e) Softmax
+
+(f) Rectified Linear
+
+What are loss functions?
+
+oR ek
+
+. commel

@@ -1,0 +1,146 @@
+(1.26) FOUNDATIONS OF DEEP LEAs
+
+adients of the loss with respect to the We have already seen sigmoid units as Sia UNITS, Use
+meters and updates them in the direction that to predict the probabiity that binary verieblejis:
+the loss. The efficiency of Dackpropaciation |<, icidels satuvate across Test Or dota:
+sneends on the network's architecture, including the
+atrang and size of hidden layers
+Challenges and Considerations
+
+Whil
+
+FOUNDATIONS OF Deep
+
+Using chain rule, the error sf
+Omputed tcing the
+
+A ‘ayer. From the diagram above
+
+Sate) fod Wer) z is Very Posinye 2) 0 Wier ai ei {=tea6i ae 23
+
+the cross-entropy loss for binary classi
+cross Entropy Loss :
+
+igral for the peeve
+
+ous layer
+
+TOF signal of the <
+
+-log (1~¥ =
+very negative. BEY) iy
+
+-ent j Z
+Suanah sensitive to IpeUt whenit ie near The <cross-entropy loss associated with multi class
+ene’: categorization is as follows
+
+* nédden units contribute significantly to the power of | °
+
+n dient-learning difficult.
+“cep leaming models, they also introduce challenges. The | » saturation makes gra:
+
+oss Entropy Loss ; -
+e lems may arise - ent typically performs better than logigy, (e
+Ng gradient problem y Hyperbolic tangent typically
+
+especially in deep networks. See Torre leteserab les, the identy func ee closely
+
+Shae Tee | bacatoar anh is Gini foitreroestinaeen aah
+rn
+
+dering weight updates and impeding learning
+
+early layers. Exploding gradients, on the other hand, lead to
+
+y large gradients, causing instability during
+
+* Note how the error sign
+
+layer is obtained by taking a vy
+
+training a deep neural network ¥ =wTtanh(UTtanhivry
+
+= m error signals
+
+Each tralning iteration of NN has two main stages Previous aye fe, Seite,
+
+resembles training a linear model J =WTUTVTx so long .
+
+the activations of the network can be kept small
+
+‘ 1. Forward pass/propagation
+Interpescablrty ahd Bick Bor hate 1.7.3 Cost Functions eens
+
+iden | 2 BP T y its call
+- chical and distributed nature of hidden | jon in Fecdierwen ral Network
+he hierarchical and distri Cost Function in Feedforward Neural Netwo}
+
+representations often results in the black box nature of
+
+The BP stage has the following step
+
+t 3 that E, / da, is a ,
+Understanding how and why a | © The cost function is an important factor of inion : |
+specific predictions can be feedforward neural network. Generally, mi, ¢ Evaluate e 1 aver
+ers and practitioners are actively | adjustments to weights and biases have little effect «Use the error signal to compute error gradients * As before and in gene =
+Plo ner ere ennance the een ac: | Pithe categorized data points. + Update layer parameters using the error gradients wit Ree LS
+deep learning madels, making them more accessible and Cita si ate op a, i a cain eae
+
+trustworthy in various applications
+
+Performance by making minor adjustments to wei i The idea here is the network estim ates a target
+Default Activation Function with MLP and CNN
+
+and biases using a smooth cost function, during the forward pass. Then
+One disadvantages to rectified linear units is that they |
+
+* The mean square error cost function is defineq estimates are from the actual tar
+
+cannot learn via gradient based methods on examples for
+
+al 6). Finally we compute the Palau, . 3 aS e
+which their activation is zero, follows see WSS), :
+the previous layers recursive! y.
+Three generalizations of rectified, linear uni 5 1 >) 2 r b
+C(w, b) = lye = all rane! "1 act .
+using 2 non-zero slope a when z < ( 3 ! Given an error func 28 the root mean square, error | Nae ; -
+= max(0,z) + (0,2) gradients of the an be found 1 4 3
+max(0,.z) + a, min(0,2 ie W = weights collected in the network are g f er are us
+ifferentiatic
+@ Absolute value rectification fixes a, = -1 to obtain P os revlon Ene .
+= biases p
+j 9(2) = 2}. Itis used for object recognition from images 2 : : rye j
+F @) A leaky ReLU fixes a, to a small value like 0.01 n= number of training inputs ectorize and later im e
+| 0€ oF y
+(ii). Parametric ReLU treats a, as a learnable parameter @ = output vectors aes E t * Weare goin =
+Logistic Sigmoid and Hyperbolic Tangent Xx = input x Qn can be used f
+Most neural networks used the logistic sigmoid activation = usual length of vector v wig, Woke bre) 2 5 . y 5 .
+function prior to rectified linear units, So, OF a layer K
+Loss Function in Feedforward Neural Network * Note that h'(a,) = 1 for a linear activat na as (Pxk)
+G(Z) = o(z) of this (dE, / oy) JE, / da,). The i dex n v
+* A neural network's loss function is used to identif ‘
+
+or the hyperbolic tangent activation function
+
+Ignored to keep the equation uncluttered
+
+the learning process needs to be adjusted. faliisicalled thee: . i a
+9(2) = tanh(z) (Yn = the) is called the error signal, a, for the last
+* As many neurons as there are classes in the outp.
+
+layer. To show the difference between the predi
+and actual distributions Of probabilities,
+
+Orward propagation step an be seen ir
+
+layer the diagram. Bias, init alized as (K t i
+These activation functions are closely related because
+
+* Therefore, gradient for the pararr Decause it is
+
+linking
+
+articular ery jal an ut signal product ¢ output
+tanh(z) = 2 0(2z)-1 Pi Tor signal and input signal is a Product of
+
+the input Signal and the error signal.

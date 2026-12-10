@@ -1,0 +1,65 @@
+Hour
+
+MODEL QUESTION PAPERS
+In-Semester Examination
+
+Max. Marks: 30
+
+rime: } _
+
+yctions to the candidates:
+ti
+
+nswer Q.1 or Q.2, Q.3 or Q4.
+
+Ins
+(1) A
+@ Figures to the right side indicate full marks.
+
+@) Neat diagrams must be drawn wherever necessary,
+
+(a) Assume suitable data, if necessary.
+
+(a) Explain what is machine learning?
+(b) Explain difference between the machine learning and deep learni
+ng
+
+(c) Write short note on deep learning.
+
+OR
+
+2. (a) Writea note on Unsupervised learning.
+(b) Write short note on:
+(1) Learning Rate (ONeMomentan
+(c) Explain Optimization algorithm.
+3, (a) Explain biological neuron.
+(b) What is Multilayer feed forward network?
+(c) Write short note on Forward Propagation.
+OR
+4. (a) What are loss functions?
+(b) Explain Activation functions:
+(1) Linear
+(2) Sigmoid
+(3) Tanh
+(c) Write short note on:
+
+(1) AND
+
+(3) NOT
+
+(5)
+(5)
+(5)
+
+(5)
+(5)
+
+G)
+()
+(5)
+(5)
+
+(5)
+(5)
+
+(5)

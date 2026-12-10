@@ -1,0 +1,284 @@
+DEEP LEARNING
+——
+
+One
+
+constant default value.
+
+—
+
+also builds speed ang Quickens con
+
+may want to Use simulated anneal
+overshoot the Minima.
+
+Coeffici
+
+‘ent of momentum j i
+Of and ee S initialized at
+eee 9 ¥ annealed to 0.9 over Multiple
+6 Sparsity
+eee
+
+—
+Of the concepts that can improve
+
+Machine Learning (Mt) method,
+
+Sparsity in its design
+
+Definition
+
+A set of numbers (€9. vector, matrix, etc), is considered
+sparse
+
+when a high per
+
+Advantages of Sparsity
+
+Reduced Space: When dataset is known to be sparse,
+amount
+
+Of required memory an be
+
+substantially Using a sparse representation.
+
+vergence but you
+"Mg in case you
+
+effectiveness of a
+is the consideration of
+
+‘Centage of the values are assigned a
+
+Reduced Runtime: When many numbers have the
+same default value, corresponding calculations can be
+done only once to reduce runtime.
+* Reduced Generalization Error: Sonimigiess seers is
+@ favorable property for a portion Sot Mode)
+(e.g. the parameters, an intermediate rep y ).
+This may be due to a principal A Gai anes
+es ie: Fda wee model will reducg
+IN is a library I designed providing the first two
+wares bove in the context of Artificial Neuray
+ean This was initially designed for protein
+i problem described in our deep model where
+input data is substantially sparse.
+I defined a type of ANN module called SparseBlock fo,
+when particular blocks of data are known to be sparse. A,
+in Fig. 1.21, the sparse representation of input contains the
+non-zero blocks each with corresponding row id.
+
+reduced
+
+Peptide
+
+scores
+
+Protein 2 Protein 3
+
+Protein 1
+1 FET
+
+Protein 3
+TTT. ]
+
+Normal fi
+
+|
+
+2
+3
+representation 4
+95% to 99% a
+arse
+spars 6
+8
+
+|
+LT] =
+
+| L
+y
+Sparse
+representation
+
+~98 fold lel
+reduced memory
+overhead
+
+Fig. 1.21
+
+i. 7 DEEP FEEDFORWARD NETWORKS
+
+] * The single-layer perceptron is a popular feed-forward
+
+° Inits most basic form, a Feed-Forward Neural Network
+perceptron. A sequence of inputs enter
+
+isa single layer
+
+the layer and
+
+model. The
+
+are multiplied by the weights in this
+weighted input values are then summed
+
+together to form a total,
+
+If the sum of
+threshold, whi
+value is usuall
+threshold the ot
+
+the values is more than a predetermined
+lich is normally set at zero the Output
+lly 1, and if the sum is less than the
+Utput value is usually — 1.
+
+neural network model that is frequently used for
+classification, Single-layer perceptrons can also contain
+machine learning features.
+
+* The neural network can compare the outputs of its
+nodes with the desired values using a Property known
+as the delta rule allowing the network to alter its
+weights through training to create more accurate
+Output values. This training and learning procedure
+results in gradient descent,
+
+IS OF DEEP LEARNT;
+FOUNDATIONS OF DEEP LEARNINg,
+
+EARNING
+
+peer
+
+Inputs
+
++The technique of updating weights in multi-layered
+perceptrons is virtually the same however, the
+
+Process
+is referred to as back-propagation
+
+no
+of
++ In such circumstances, the output values provided by
+the final layer are used to alter each hidden layer inside
+the network Pe
+
+1.7.1 _“Exlusive Or” Function nt
+What is the “Exlusive or” function?
+
+Or Statement
+
+While a regular “or” has'a truth table 1.1 like this
+
+Table 1.1
+
+|__ Statement B
+
+False False
+
+Exclusive Or Statement
+
+An “exclusive or" has a truth table 1.2 like this
+Table 1.2
+Statement A Statementa | avg +
+True False
+Te _
+Fase |
+False False
+
+If we translate this to a matrix we get the in;
+
+Input:
+Comih eth tea
+bi 10 4
+Output [0 1 1 gy!
+
+put and output
+
+* Before we Specify exactly which model, cost function
+optimization procedure and data. Let us review some
+
+that we adapt to make f as similar as Possible to f
+our main task, in order to accomplish this task we wil
+
+t0'a few mini lessons and sub-tasks. Let us find out what
+the inputs or the xs are.
+
+Inputs
+
+* know how it works. Now Let us +:
+the XOR function, and it looks like this:
+
+y= (K-28
+
+Our function, the theta represents all the para
+
+Our version
+
+es
+This is
+IN jump
+
+There can only be 4 inputs, the truth
+A and B inside one vector, in set
+
+value of statement
+Notation it looks like:
+
+Li}
+
+We call our set of inputs fancy capital X We can not
+get a statistic generalization on such a small input
+Space, all we can do is to fit the
+
+dataset.
+
+Cost Function
+
+We use a MSE for the cost function because it has a simpler
+math. But you can use more different types of functions.
+For our Dataset we get
+
+1(6) =3 Lele (
+
+=$) =a
+
+x58
+
+)-4(
+
+Remember that our number of examples m
+that we are trying to minimize the distance
+the actual Outputs and the predicted outputs.
+
+* Next we choose our model,
+the f will be.
+
+Model
+
+}
+y)
+
+= 4 and
+between
+
+specifically what function
+
+Let us say we choose a linear model, again this Part is
+interchangeable with Many other functions but we start
+
+basics, nearly all deep learning algorithms Consist of a
+few parts.
+
+with a simple one.
+
+Chena
+
+=
+wtb

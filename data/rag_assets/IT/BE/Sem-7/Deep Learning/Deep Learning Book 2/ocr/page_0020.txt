@@ -1,0 +1,88 @@
+DEEP
+DEEP LEARNING
+
+- - (1.34)
+— FOUNDATIONS OF DEEP LEARN
+Python —__ Founparions oF os 6
+@staticmethod model layers(index} welght = (alpha/(npisqrt
+Henne (Vdw_corrs te — 08))) * mdw_corr
+ie ir 2
+hae ses Semmal, gammaz, dw, db, maw, mdb, model, layers[index}.bias = (alphs / (np-S4rt(Vab con,
+“ Currentepech, alpha) * le ~ 08))) * mdb_ corr
+mdw = cammat “mdws (2 ~gmmat) * dy
+mdb = gammi * mdb « (1 . ERCISE
+(2~gammat) * dt EX! ; GA INTRODUCTION To NEURAL NETWORKS 5 Poke
+1. Explain what is machine learning Neural PeWOMS are ang ee 1 Biological Neuron
+vdw = gamma2 * veiw « 1 gmmaz2) * dy a» 3 deep learning? « tioning Of the human by, We the: Basic | She Basic computational unit of the brain is a
+gt )* dw" 2 2. Whatis deep hice func , ain and are inspired by Ay ately 26 bill im Be found
+= gammaz2 * + = m en the machine learning ap, the human brain inter " i y Pproximnatel Nihon: neurons can be found in the
+= 2 * vdb = (= gmmaz)= dp = 5 3. Blain difference betwe d how Prets information human nervous. system and thiey are: conrectet ain
+mdw_corr = mdw / (1 MP.power (gammt deep learning. Seer Iris used to ie Various real-time tasks betausetar ts approximately 10 — 10° synacces
+renti +. < lee} rr
+a rentepach +1 — "P-power (gamma, currentepoch + ine astaks ion i ini een OM Putations WwicKIY and its fase |=! the Fig. 22 below shows 3 carson deaw ing of 3
+») 5. Explain in brief supervised learning. responses. biological neuron (left) and a common mathematical
+mdw_corr = mdb / (1 — Np.power (gammi 6. Write a note on Unsupervised learning OM model right)
+auxer +0) 7. Write history of Deep Learning. as impulses carried Branches
+Yew_corr = vdw / (1 — np power Gammaz, 8 What are advantages and disadvantages of dog, % ‘toward call body oF axon ror
+\ lemme
+Currentepech + 1)) jastring? 4 li aoe eos
+vdb_corr = vbd/(1 ~ np power (gamma2, 10, Whats over and underfitting? ce
+Currentepoch + 1) Asingle neuron shown with x inputs with theie Nucleus 4
+ey Fespective weights W, ang
+a bias term and applied Activation f 7 impulses carried
+2K oe os Cell body ~ away from call bedty
+Fig. 2.1
+% Wo
+«An Artificial ig Network model contains various | Axon froma es va
+its that ars iT wg
+components e inspired by the biological nervous neuron Dendrtee®
+system.
+
+Artificial Neural Network has
+interconnected Processing elem,
+Nodes. These nodes are connec
+
+huge number of
+ents, also known as
+
+the Trained Neural Network.
+
+This process is called Training of Neur:
+
+‘al Networks, This
+trained neural network
+
+is used
+
+to solve specific
+problems as defined in the Problem,
+
+statement,
+Types of tasks that can be solved using an artificial
+
+neural network include Classification Problems, Pattern
+Matching, Data Clustering, etc.
+
+Fig. 2.2: Biological Neuron (left) and
+Common Mathematical Model (right)
+The basic unit of computation in a neural
+the neuron, often called a node or
+input from some other
+
+ceives
+nodes,
+Source and computes an output
+
+Each input has an associated
+
+The idea is that the synai
+are learnable and contro}
+its direction: excitary
+
+iPtC strengths (the weights w)
+I the strength of influence and
+(positive weight) or inhibitory
+
+(2.1)
+
+(negative Weight) of one neuron on another.

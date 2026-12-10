@@ -1,0 +1,227 @@
+DEEP LEARNING _
+
+NETWORKS ]
+
+[2.5 TRAINING NEURAL
+2.5.1 Backpropagation
+
+Backpropagation is the essence of neural network training
+This is the practice of fine-tuning the weights of a neural
+network based on the error rate (ie. loss) found in the
+Previous epoch (ie. iteration). Properly adjusting the
+weights ensures lower error rates and higher model
+reliability, thereby increasing the model's confidence in
+generalization.
+
+Advantages
+
+* No prior knowledge of neural networks is required,
+making it easier to implement
+
+* Easy to program because there are no parameters
+other than input
+
+* Processing is faster because you do not have to
+remember what the functions do.
+
+* The simplicity of the model makes it flexible and
+applicable to many scenarios,
+
+Disadvantages
+
+* Training data can affect model performance, so high
+Quality data is essential
+* Noisy data can also affect backpropagation and distort
+
+its results.
+* Backpropagation models can take some time to train
+and get up to speed.
+Backpropagation requires a matrix-based approach,
+which can lead to other problems
+2.5.2 Forward Propagation
+
+* Forward propagation involves passing input data
+forward through a network to produce an output. Data
+'s accepted by the hidden layer, processed according to
+the activation function, and moved to’ subsequent
+layers. Forward data flow is intended to prevent data
+from Moving in circular motions that produce no
+
+output
+
+° During forward Propagation, reactivation and
+activation occur at each node in the hidden and output
+layers of the neural network. The preactivation function
+is a weighted sum calculation, The activation function is
+applied based on a weighted sum and uses a bias to
+
+make the flow of the neural network nonlinear,
+
+DEEP NEURAL NETWORKS (ONNs)
+
+What Does Forward Propagation Have to Do With Back
+
+Propagation?
+
+* Training a neural network relies on both forward ang
+backward propagation, Backpropagation is used j,
+Machine learning and data mining to improv,
+Prediction accuracy through the corals computeg
+by backpropagation. Backpropagation is oe res of
+moving from the right (output layer) to the left (inpy
+layer). Forward propagation is how sate Meese from
+left (input layer) to right (output layer) within a ney)
+
+network
+A neural network can be understood as a collection og,
+
+connected input and output nodes. The accuracy of ,
+node is expressed as a loss function or error rat,
+Backpropagation calculates the slope of the og,
+
+function for other weights in the neural network.
+[26 ACTIVATION FUNCTIONS __]|
+
+2.6.1 Linear a
+* tis a simple straight line activation function where
+function is directly proportional to the weighted sum of
+neurons of input. Linear activation functions are better jn,
+
+ur
+
+giving a wide range of activations and a line of ,
+Positive slope may increase the firing rate as the input
+rate increases.
+
+* In binary, either a neuron is firing or not. If you know
+gradient descent in deep learning then you would
+notice that in this function derivative is constant
+
+Y= mz
+
+Where derivative with respect to Z is constant Mm. The
+
+meaning gradient is also constant and it has Nothing to
+
+do with Z In this, if the changes made
+backpropagation will be constant and not dependent on
+
+Zo this will not be good for learning,
+
+In this, our second layer is the output of a linear
+function of previous layers input. Wait a minute, what
+have we learned in this that if we compare our all the
+layers and remove all the layers except the first and last
+then also we can only get an output which is a linear
+function of the first layer.
+
+in
+
+Equation : Linear function has the equation similar to
+as of a straight line that is, y=x
+
+No matter how many layers we have, if all are linear in
+nature, the final activation function of last layer is
+
+nothing but just a linear function of the input of first
+layer,
+
+ING
+
+ANI
+ee ioitnt (2.13) DEEP NEURAL NETWORKS (DNs)
+ez inf to
+pang ae
+yes: Linear activation function ig Used at ; 2.6.3 tanh
+Gs ie. output layer, t just one = i
+plact ee * In tanh function the disadvantage we saw in sigmoid
+pesues + If we will differentiate jineay function to bring function is addressed (not entirely), here the only
+
+difference with sigmoid function is the curve is symetric
+
+-linearity, Fesult Will no more ce
+no!
+across the origin with values ranging from -1 to 1.
+
+Pend on input «
+function will become Constant, j lest
+an ’
+
+it willl Not int
+ay ground-breaking behavior 6 ou gue
+2
+
+igmoid hs=
+
+26.2 Si = ae
+
+he sigmoid function is a mathematica jy
+a characteristic “S" shaped curye, Which tr;
+values between the range 0 ang 1
+
+ction having
+‘ansforms the
+
+the sigmoid function also called the
+
+sigmoidal curve or
+jogistic function. It is one of the mos
+
+“widely Used non,
+Jinear activation function,
+ji
+
+The mathematical expression for sigmoig
+
+j i
+Y~ ite
+4104
+It has derivative,
+
+d
+oe = [1~y(x)] yor) Fig. 2.20 : Dotted line shows tanh function
+
+oe * The formula for hyperbolic tangent (tanh) can be given
+Cee as ey
+as follows:
+
+and indefinite integral
+fy =x+Inagse
+
+= In (14 ey
+
+Graph tanh(x)
+
+*» This does not however mean that tanh is devoid of the
+i persists
+
+vanishing or exploding gradient problem,
+even in the case of tanh but unlike sigmoid as it is
+centered at Zero, it is more Optimal than Sigmoid
+
+Function.
+
+Therefore other functions are employed more often
+
+°
+
+which we will see below for machine learning
+
+2.6.4 Hard tanh
+
+'s an activation function used for neural
+
+Hard tanh
+networks,
+
+Fig. 2.19 : Graph of sigmoid function
+
+In the above Fig, 2.19, if the value of x goes to positive f(X) = -1 if x<-1f@ = xif -1<x< 1f0) = Lifxs2
+infinity then the predicted value of y will become 1 and if it
+908s to negative infinity then the predicted value of y will
+
+become 0.
+
+It is a cheaper and more computationally efficient version
+
+of the tanh activation.

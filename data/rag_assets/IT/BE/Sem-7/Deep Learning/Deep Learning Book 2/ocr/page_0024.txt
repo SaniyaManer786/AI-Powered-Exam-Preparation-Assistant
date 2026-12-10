@@ -1,0 +1,212 @@
+DESELSARNES ie
+print(“OR(O, 0) = 0% format(O, 1.
+OR_logicFunction(test!)))
+print(“OR(O. 0) = 0" format(l. 1,
+‘OR_logicFunction(test2)))
+print("OR(O, 0) = 0" format(0, 0.
+OR_logicFunction(test3)))
+print(‘OR(O. 0) = O".format(1, 0,
+OR_logicFunction(test4)))
+
+ate
+
+Output:
+
+ORO, 1)=1
+
+OR(L D=1
+
+OR(O, 0) = 0
+
+OR(L 0) = 1
+
+Here. the model predicted output (y) for each of the test
+inputs are exactly matched with the OR logic gate
+conventional output (y) according to the truth table for
+2-bit binary input
+Hence. it is verified that the perceptron algorithm for OR
+logic gate is correctly implemented.
+
+we get,
+
+(1) - 1
+Passing the first row of the NOT logic Table 2.5 (x, = 0),
+f | we get,
+ff 0-1=-1
+
+From the Perceptron rule, if Wx + b < 0, then y’ = 0. This
+row is incorrect, as the output is 1 for the NOT gate.
+
+2.2.5 NOT _ _
+NOT (Inverter)
+Input A —>e— Output B
+Fig. 2.12: NOT Gate
+Table 2.5 2.
+From the Fig. 212, the output of a NOT gate is the inverse
+of a single input. So, following the steps listed above;
+Row 1
+From wx; + b, initializing w; as 1 (since single input), and
+bas-1
+The
+
+We first simplify the boolean expression,
+
+DEEP NEURAL NETWORKS (ON),
+)
+
+So we want values that will make input %1 = 0 to give y,
+value of 1. If we change b to 1
+we have
+
+O+121
+
+i ks.
+
+From the Perceptron rule, this wor
+Row 2
+Passing (x: = 2)
+we get
+
+i412
+
+le, if Wx +b > 0, theny'=7 5
+Perceptron ru A.
+
+aT Done as the output is 0 for the NOT gate
+row is so inco i
+So we want values that will make Input *: = 1 to give y,
+value of 0. If we change wi to-1, We have,
+
+-141 = 0
+ptron rule, if Wx + b < 0, then y'. 5
+
+Perce}
+From tne is works (for both row 1 and row 2),
+
+Therefore, this w
+an conclude that the model to achieve
+
+re, we
+eretel tron algorithm is,
+
+NOT gate, using the Percep'
+x +1
+1
+
+2.6 XOR_
+
+Fig. 2.14: XOR Gate
+Table 2.6
+
+boolean representation of an XOR gate is,
+
+XX + XyX2
+
+Kiko # MAK, HX + GK
+Xy(%j +X) + Xa(Xy + x3)
+(x1 + X2)(%, + Xp)
+
+(X_ + %2)(%%2)'
+
+pe 7 29 DEEP NEURAL NETWORKS (DFINs)
+1 ot an OR gate Ga say aa tet the xOR
+cane d an AND gate (x; + x)- 1.5) gate x —%,
+e means we will have to Combine 2 perceptions
+(2% + 2x;-1)
+ae
+Ano (1 + %-1)
+
+Fig. 2.16
+
+¥ There can be multiple hidden layers which depend on what
+kind of data you are dealing with. The number of hidden
+layers is known as the depth of the neural network The
+deep neural network can learn from more functions. Input
+layer first provides the neural network with data and the
+
+ions on that data which
+
+output layer then make predi
+based on a series of functions. ReLU Function is the mo:
+commonly used activation function in the deep neural
+
+] | network
+
+Fig. 2.15
+
+[23 DEEP FORWARD NETWORK
+
+Now, we know how with the
+
+To gain a solid understanding of the feed-forward process,
+
+let's see this mathematically.
+
+combination of lines with
+different weight and biases can result in non-linear models
+How does 2 neural network know what weight and biased | 1
+values to have in each layer? It is no different from how we
+did it for the single based perceptron model
+
+The first input is fed to the network wh
+
+represented as matrix x, xz and one
+
+one
+bias value.
+
+We are still making use of a gradient descent optimization
+algorithm which acts to minimize the error of our model by
+iteratively moving in the direction with the steepest
+descent, the direction which updates the Parameters of our
+model while ensuring the minimal error. It updates the
+weight of every model in every single layer. We will talk
+more about optimization algorithms and backpropagation
+later.
+
+ihm
+
+2. Each input is multiplied by weight with respect to the
+first and second model to obtain their probability of
+being in the positive region in each model
+
+So, we will multiply our inputs by a matrix of
+using matrix multiplication.
+
+Wu
+
+Wx Wr I
+
+weight
+
+Wa
+
+= [score score]
+It is important to recognize the subsequent training of our :
+
+neural network. Recognition is done by dividing our data 3
+samples through some decision boundary.
+
+After that, we will take the sigmoid of our scores and
+gives us the probability of the point being in the
+
+"The process of receiving an input to produce some kind of
+output to make some kind of prediction is known as Feed
+Forward." Feed Forward neural network is the core of many
+other important neural networks such as convolution
+neural network.
+
+In the feed-forward neural network, there are not any
+feedback loops or connections in the network. Here is
+
+simply an input layer, a hidden layer, and an output layer.
+
+Positive region in both madels.
+Bh
+
+ie [score score] = probability
+
+4. We multiply the probability which we have obtained
+from the previous step with the second set of weights.
+We always include a bias of one whenever taking a
+combination of inputs.

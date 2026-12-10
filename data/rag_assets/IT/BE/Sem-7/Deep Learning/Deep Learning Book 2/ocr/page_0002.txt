@@ -1,0 +1,58 @@
+SYLLABUS
+
+06 Hours
+
+a Foundations of Deep Learning
+What is machine learning and deep learning? History of deep learning, Advantage and challenges of deep learning.
+
+Learning representations from data , Understanding how deep learning works in three figures(input, hidden layer, output),
+
+Common Architectural Principles of Deep Network, Architecture Design, Applications of Deep learning, Hyperparameters :
+Learning Rate, Regularization, Momentum, Sparsity, Hidden Units, cost functions, error back propagation, Gradient-Based
+Learning, Implementing Gradient Descent, vanishing and Exploding gradient descent, Optimization algorithm(SGD,
+
+AdaGrad, RMSProp, adam).
+06 Hours
+
+Unit I: Deep Neural Networks (DNNs)
+Introduction to Neural Networks : The Biological Neuron, The Perceptron(AND,OR,NOT,XOR), Deep forward network,
+
+Multilayer Feed-Forward Networks, Training Neural Networks: Backpropagation and Forward propagation Activation
+Functions: Linear ,Sigmoid, Tannh, Hard Tanh, Softmax, Rectified Linear, Loss Functions: Loss Function Notation , Loss
+
+Functions for Regression , Loss Functions for Classification, Loss Functions for Reconstruction.
+06 Hours
+
+Unit II: Convolution Neural Network (CNN)
+Introduction, CNN architecture overview, The Basic Structure of a Convolutional Network- Padding, Strides, Typical
+
+Settings, the ReLU layer, Pooling, Fully Connected Layers, The Interleaving between Layers, Local Response Normalization,
+
+Training a Convolutional Network.
+06 Hours
+
+Unit IV: Recurrent Neural Network (RNN)
+Recurrent and Recursive Nets: Unfolding Computational Graphs, Recurrent Neural Networks, Bidirectional RNNs,
+
+Encoder-Decoder Sequence-to-Sequence Architectures, Deep Recurrent Networks, Recursive Neural Networks, The
+Challenge of Long-Term Dependencies, Echo State Networks, Leaky Units and Other Strategies for Multiple Time Scales,
+
+The Long Short-Term Memory and Other Gated RNNs, Optimization for Long-Term Dependencies, Explicit Memory.
+
+Practical Methodology: Performance Metrics, Default Baseline Models, Determining Whether to Gather More Data,
+
+Selecting Hyper parameters.
+08 Hours
+
+Unit V: Deep Generative Models
+Introduction to deep generative model, Boltzmann Machine, Deep Belief Networks, Generative adversarial network (GAN),
+
+discriminator network, generator network, types of GAN, Applications of GAN networks.
+06 Hours
+
+Unit VI: Reinforcement Learning
+Introduction of deep reinforcement learning, Markov Decision Process, basic framework of reinforcement learning,
+
+challenges of reinforcement learning, Dynamic programming algorithms for reinforcement learning, Q Learning and Deep
+
+Q-Networks, Deep Q recurrent networks, Simple reinforcement learning for Tic-Tac-Toe.

@@ -1,0 +1,73 @@
+DEEP LEARNING (24)
+
+DEEP NEURAL NETWORKS (ony,
+
+i) Backw a (sy DEEP NEURAL NETWORKS (DNs)
+(i Backward Stage : In the backward stage Weight ; ficient ts. @utom:
+| re modified as per the mek * In Perceptron, the weight coefficie atical, 5 In the field of Machine Learning, the Perceptron is a
+dified as per the model's
+| ge, the error between actual learned olole supervised learning algorithm for binary oaree The
+manded Sara it feat impl the following function:
+° emanded originated backward on the | « Initially, weights are multiplied with input features, a, 214) 0 Perceptron model implements 3
+{ nd ended on the input layer | the decision is made whether the neuron is fired oF yoy As bi Y= Otway + Wrer + 1. + Wie + bY
+oe re gcnulttlavered’ perceptron model _h as | fies a step rule to ¢} res.
+nsidered as multi! le hay | * The activation function appl Neck dgfits and Diss op 3
+_ multiple artificial neural networks having | ° Te activa int function is greater than zero. pat are the weights 2nd Bigs for the AND perceptron? wed
+Y ayers in Which activation function does nen | whether the weight func 9 we need t0 understand that the outsut cy fa (eee
+vation function does no i Ne Output of an AND where, O(v) =
+remain linear, similar to,/a\ single layer nercconee | © The linear decision boundary is drawn, enabling tp, First © + only if both inputs (in this ¢ are here, "| 0. otherwise
+7 '3¢ Of linear, activation function can be distinction between the two linearly separable clas. §o, following For a particular choice of ¢
+aul : LU, etc, for deployme olan fore whee b iitialising ws Parameter b, the model predicts output J
+a Lee “r Perceptron model has greater processin If the added sum of all input values is more than q), promi? m2 a8 andibras=1, | corresponding iniplit veces
+‘ f and can process linear and non-linear 3 ie “uci sve ye get Table 22° for
+. Piece BIS | linear and non-linea | threshold value, it must have an output signa, Oe | AND logical! function truth Table 22 for 2
+= = tt can also implement logic gates such | 5 Apis Pee ee peters tn: she ein
+oe XOR. NAND, NOT, XNOR NOR otherwise no output will be show: passing the first row of the AND logic Tabje 21 tc <9 | Variables. ie, the input 6
+: | tron Model roe 0), we get u corresponding output y
+Advantages of Multi-Layer Perceptron | Disadvantages of Percep' ee 1 Table 22
+* A multi-layered perceptron model can be used to solve A perceptron model has disadvantages as follows: 0 " — —— =
+ie Heeret w2 | x x
+-omplex non-linear problems ; Ro’ 4
+ear prob | ¢ The output of a perceptron can only be a bina, from the perceptron rule, Pisa : rs
+2 I with both small and large input data. It paral IIo tacts fuck f ; Waegixe Vy = | |
+see i A number (0 or 1) due to the hard limit transfer function Tnerefore, this row i and. Hovcheed = : 2 as
+obtain quick predictions aft 9 agation ) | E
+Perceptron can only be used to classify the linear) backpropag} | z = 2 |
+S 5 to obtain t =Oandx;=1 0
+sets of input vectors. If input vectors a,, passing (% | |
+as data separable IP
+i on-finear, it is not e: lassify them proper ve get, ie | |
+Disadvantages of Multi-Layer Perceptron non-linear, it is not easy to class y. we g | L :
+ss | o+1-1=0 | Now for the corresponding weigh
+* In Multilayer perceptron, computations are difficult | puyture of Perceptron | sector the:aseocied Percenton
+and time-consuming | : Row 3
+> d wai The future of the Perceptron model is much bright ang Bere tiishiiy =e twee
+* In multi-layer Perceptron, it is difficult to predict how : ae es ety Buns From the Perceptron rule, if W, + ithe an y v b)
+® See f gnificant as it helps to interpret by buildir rect, as the output is 0 forthe an
+. é much the dependent variable affects each independent | 51g ire : 4 hee q row is correct, as the output is 0 1€ AND gate |
+| itive patterns an ing them in the future
+variable 1 iiainure. cers 20 SP BURo From the Perceptron rule, thi (for both row't, row 2. |
+* The model functioning depends on the quality of the | « Machine leaming is a rapidly growing technology of and 3). |
+
+training. Artificial Intelligence that is continuously evolving ar Row 4 |
+
+Perceptron Function in the developing phase hence the future of perceptro,
+
+Passing (%1 = 1 and x; = 1) |
+Perceptron function “f(x)" can be achieved as output by | technology will continue to support and facilitat we get |
+multiplying the input ‘x’ with the learned weight coefficient analytical behavior in machines that will in turn add ¢ cL ee | Fig. 2.8
+w | the efficiency of computers. Niece Pen peace
+Mathematically, we can express it as follows Again, from the perceptron rule, this is still valid Uo NeS ray hag SIsceed
+7 sl a ea * The perceptron model is continuously becoming more Therefore, we can conclude that the model to achieve an | Y= Zand the bias parameter is b = 05
+Pein oprah advanced and working efficiently on complex probler AND gate, using the Perceptron algorithm is Python Implementation
+a with the help of artificial neurons a #
+* 'W represents real-valued weights vector a morte Dyson liorary
+| * 'b’ represents the bias ee AY isi import numpy as np
+* ‘x’ represents a vector Of inputs values From our knowledge of logic gates, we know that an ANE
+istic logic Table 2 i 2
+j Characteristics of Perceptron gic Table 2.1 is given by the Fig. 2.6 below. # define Unit Step Function
+The perceptron model has the following characteristics, 3—[a0)— AB def unitStep(v):
+/ *° Perceptron is a machine learning algorithm for J if v>= 0:
+Supervised learning of binary classifiers Fig. 2.6: AND Gate
+a ia Fig. 2.7 return 1
+> = SS ee

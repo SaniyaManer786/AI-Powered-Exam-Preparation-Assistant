@@ -1,0 +1,240 @@
+DEEP LEARNING
+
+(iv) Gated Recurrent Unit (GRU)
+
+| () Self-Organizing Map (SOM)
+
+) Auto Encod
+
+s (AE)
+
+vii) Restricted Boltzman Machine (RBM).
+
+(ANN) is
+hind deep learning.
+
+of the algorithms
+
+artifical neural networks read
+
+0 deep learning article
+
+refers to the problem
+je target to be predicted
+
+used for training,
+
+* Inth
+
+ection,
+
+nitectures:
+supe
+
+most populai vised deep learning arch
+@ Convolutional neural networks
+
+fi) Recurrent neural netw
+variants
+
+1. Convolutional Neural Networks
+
+was
+
+© A CNN is a multilayer neural network that
+
+inspired by the animal visual cor
+
+biologic
+
+the underlying
+Based on ANN, | ©
+have been
+
+mm about the fundamentals of deep
+the | .
+
+1.5.1 Architecture in Supervised Deep Learning _
+pace
+is clearly labelled
+
+introduce at a high-level two of the
+
+orks as well as some of their
+
+FOUNDATIONS OF DEEP LEARNING
+__ FOUNDATIONS OF DETIESARE
+
+is particularly useful in image processing
+
+architectur
+applications.
+
+The first CNN was created by Yann LeCun at the time,
+ure focused on handwritten character |
+recognition, such as postal code interpretation. As g
+Geep network early layers recognize features such ag
+cages and later layers recombine these features into
+higher-level attributes of the input
+
+the architectt
+
+The LeNet CNN architecture is made up of severa|
+: that implement feature extraction and then
+
+layers
+following Fig. 1.10.
+
+classification the
+
+eis divided into receptive fields that feed into
+
+The imag
+4 convolutional layer, which then extracts features from
+the input image
+
+= The next step is pooling, which reduces the
+dimensionality of the extracted features through down
+sampling while retaining the most important
+
+| information typically, through max pooling. Another
+convolution and pooling step is then performed that
+
+| feeds into a fully connected multilayer perceptron.
+© The final output layer of this network is a set of nodes
+that identify features of the Fig. 1.10 in this case, 3
+node per identified number. You train the network b
+
+| using back-propagation
+
+Input Convolution, Pool; Convolution, Pool, Hidden Output
+Fig. 1.10
+* The use of deep layers of processing, convolutions, | 2. Recurrent Neural Networks
+pooling and a fully connected classification layer | ¢ The RNN is one of the foundational network
+opened the door to various new applications of deep architectures from which other deep learning
+
+learning neural networks. In addition to image
+processing the CNN has been successfully applied to
+video recognition and various tasks within natural
+language processing
+
+Example Applications:
+
+Image recognition
+
+> Video analysis
+
+> Natural language processing
+
+architectures are built.
+
+The primary difference between a typical multilayer
+network and a recurrent network is that rather than
+completely feed-forward connections, a recurrent
+network might have connections that feed back int
+prior layers (or into the same layer).
+
+This feedback allows RNNs to maintain memory of past
+inputs and model problems in time. RNNs consist of a
+rich set of architectures (we'll look at one popular
+topology called LSTM next).
+
+(i)
+
+FOUNDATIONS OF DEEP LEARNING
+
+The key differentiator is feedback within the network
+which could manifest itself from a hidden layer the
+output layer, or some combination thereof RNNs can
+be unfolded in time and trained with standard back
+propagation or by using a variant of back-propagation | «
+that is called Back-Propagation in Time (BPTT)
+Example Applications:
+
+> Speech recognition
+
+> Handwriting recognition |
+LSTM Networks
+
+The LSTM was created in 1997 by Hochreiter and
+Schimdhuber, but it has grown in popularity in recent
+years as an RNN architecture for various applications,
+We will find LSTMs in products that you use every day,
+18M
+Watson® for milestone setting conversational speech
+
+such as smartphones. IBM applied LSTMs in
+
+recognition
+
+The LSTM departed from typical neuron based neural
+network architectures and the
+concept of a memory cell. The memory cell can retain
+its value for a short or long time as a function of its
+inputs, which allows the cell to remember what's
+important and not just its last computed value,
+
+instead introduced
+
+The LSTM memory cell contains three gates that
+control how information flows into or out of the cell.
+The input gate controls when new information can flow
+
+existing piece of information is forgotten, allowing the
+cell to remember new data
+* Finally, the output gate controls when the information
+that is contained in the cell is used in the output from
+the cell. The cell also contains weights, which control
+each gate. The training algorithm, commonly BPTT,
+optimizes these weights based on the resulting
+
+(a2) Wa
+
+network output error.
+Output
+yet
+LSTM memory call
+
+‘Output gate
+
+it hatte
+
+Input
+
+Fig. 1.12
+
+Recent applications of CNNs and LS produc
+
+image and video captioning system
+or video is captioned in
+
+implements the image or v
+
+LSTM is trained to convert the CNN output
+
+anguage
+Example Application:
+
+and Video captioning syster
+
+(ii) GRU Networks
+
+© In 2014, a simplification of the LSTM was introduc
+
+called the gated recurrent unit. This model
+
+gates, getting rid of the output g ant in the
+
+e and a
+
+LSTM model. These gates are an update g:
+
+reset gate.
+
+¢ The update gate indicates how much of the previous
+cell contents to maintain, The reset gate defines how to
+incorporate the new input with the previous cell
+contents. A GRU can model a standard RNN simply by
+setting the reset gate to 1 and the update gate to 0.
+
+into the memory. The forget gate controls when an
