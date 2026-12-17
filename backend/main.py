@@ -47,3 +47,14 @@ app.include_router(answer_generation_router)
 @app.get('/api/health')
 def health() -> dict[str, str]:
     return {'status': 'ok'}
+
+
+@app.get('/')
+def home():
+    return {
+        'message': 'AI-Powered Exam Preparation Assistant',
+        'status': 'running',
+        'version': '0.4.0',
+        'health': '/api/health',
+        'documentation': '/docs'
+    }
